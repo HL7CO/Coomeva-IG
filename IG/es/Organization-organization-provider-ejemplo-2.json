@@ -1,0 +1,25 @@
+{
+  "resourceType" : "Organization",
+  "id" : "organization-provider-ejemplo-2",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/organization-provider-coomeva"]
+  },
+  "language" : "es",
+  "text" : {
+    "status" : "generated"
+  },
+  "identifier" : [{
+    "system" : "https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/organization",
+    "value" : "SYN-IPS-002"
+  },
+  {
+    "system" : "https://fhir.minsalud.gov.co/rda/NamingSystem/DIAN",
+    "value" : "SYN-NIT-002"
+  },
+  {
+    "system" : "https://fhir.minsalud.gov.co/rda/NamingSystem/REPS",
+    "value" : "SYN-REPS-002"
+  }],
+  "active" : true,
+  "name" : "IPS Ejemplo 2"
+}

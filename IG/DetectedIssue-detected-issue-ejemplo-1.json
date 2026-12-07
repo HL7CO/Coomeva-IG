@@ -1,0 +1,26 @@
+{
+  "resourceType" : "DetectedIssue",
+  "id" : "detected-issue-ejemplo-1",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/detected-issue-coomeva"]
+  },
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: Problema-Detectado /ProblemaDetectado detected-issue-ejemplo-1</b></p><a name=\"detected-issue-ejemplo-1\"> </a><a name=\"hcdetected-issue-ejemplo-1\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-detected-issue-coomeva.html\">Alerta clínica - Coomeva</a></p></div><p><b>status</b>: Preliminary</p><p><b>code</b>: <span title=\"Codes:\">Revisión de medición solicitada por regla de ejemplo</span></p><p><b>patient</b>: <a href=\"Patient-patient-ejemplo-1.html\">Ana Ejemplo Prueba (official) Female, DoB: 1980-06-15 ( Cédula ciudadanía)</a></p><p><b>identified</b>: 2026-12-01 09:40:00-0500</p><h3>Evidences</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Detail</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"Observation-observation-remote-monitoring-ejemplo-1.html\">Observation Ritmo cardiaco:No especificado :Punto temporal:NRat:Cuantitativo:</a></td></tr></table><p><b>detail</b>: Evento sintético creado para mostrar trazabilidad; no deriva automáticamente de normalidad o anormalidad.</p></div>"
+  },
+  "status" : "preliminary",
+  "code" : {
+    "text" : "Revisión de medición solicitada por regla de ejemplo"
+  },
+  "patient" : {
+    "reference" : "Patient/patient-ejemplo-1"
+  },
+  "identifiedDateTime" : "2026-12-01T09:40:00-05:00",
+  "evidence" : [{
+    "detail" : [{
+      "reference" : "Observation/observation-remote-monitoring-ejemplo-1"
+    }]
+  }],
+  "detail" : "Evento sintético creado para mostrar trazabilidad; no deriva automáticamente de normalidad o anormalidad."
+}

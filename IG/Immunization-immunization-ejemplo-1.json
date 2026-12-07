@@ -1,0 +1,31 @@
+{
+  "resourceType" : "Immunization",
+  "id" : "immunization-ejemplo-1",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/immunization-coomeva"]
+  },
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: Inmunización immunization-ejemplo-1</b></p><a name=\"immunization-ejemplo-1\"> </a><a name=\"hcimmunization-ejemplo-1\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-immunization-coomeva.html\">Inmunización - Coomeva</a></p></div><p><b>identifier</b>: <code>https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/immunization</code>/SYN-001</p><p><b>status</b>: Completed</p><p><b>vaccineCode</b>: <span title=\"Codes:{http://snomed.info/sct 871751006}\">Hepatitis A virus antigen only vaccine product</span></p><p><b>patient</b>: <a href=\"Patient-patient-ejemplo-1.html\">Ana Ejemplo Prueba (official) Female, DoB: 1980-06-15 ( Cédula ciudadanía)</a></p><p><b>occurrence</b>: 2026-12-01 09:30:00-0500</p><p><b>lotNumber</b>: LOTE-SINTETICO</p><h3>ProtocolApplieds</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>DoseNumber[x]</b></td></tr><tr><td style=\"display: none\">*</td><td>1</td></tr></table></div>"
+  },
+  "identifier" : [{
+    "system" : "https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/immunization",
+    "value" : "SYN-001"
+  }],
+  "status" : "completed",
+  "vaccineCode" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "871751006"
+    }]
+  },
+  "patient" : {
+    "reference" : "Patient/patient-ejemplo-1"
+  },
+  "occurrenceDateTime" : "2026-12-01T09:30:00-05:00",
+  "lotNumber" : "LOTE-SINTETICO",
+  "protocolApplied" : [{
+    "doseNumberPositiveInt" : 1
+  }]
+}

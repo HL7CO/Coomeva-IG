@@ -1,0 +1,73 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "network-type-coomeva",
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: SistemaDeCodigos network-type-coomeva</b></p><a name=\"network-type-coomeva\"> </a><a name=\"hcnetwork-type-coomeva\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p></div><p>This case-sensitive code system <code>https://salud.coomeva.com.co/interoperabilidad/IG/CodeSystem/network-type-coomeva</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">propia<a name=\"network-type-coomeva-propia\"> </a></td><td>Propia</td><td>Vínculo de prestación dentro de la red propia; no implica subordinación societaria.</td></tr><tr><td style=\"white-space:nowrap\">externa<a name=\"network-type-coomeva-externa\"> </a></td><td>Externa</td><td>Vínculo con prestador externo a la red propia.</td></tr><tr><td style=\"white-space:nowrap\">aliada<a name=\"network-type-coomeva-aliada\"> </a></td><td>Aliada</td><td>Vínculo con prestador reconocido como aliado en el acuerdo de red.</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm",
+    "valueInteger" : 1
+  }],
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/CodeSystem/network-type-coomeva",
+  "version" : "0.1.0",
+  "name" : "NetworkTypeCoomevaCS",
+  "title" : "Tipo de relación de red - Coomeva",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-07T08:51:37-05:00",
+  "publisher" : "Coomeva Medicina Prepagada",
+  "contact" : [{
+    "name" : "Coomeva Medicina Prepagada",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://medicinaprepagada.coomeva.com.co/"
+    }]
+  },
+  {
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://medicinaprepagada.coomeva.com.co"
+    }]
+  },
+  {
+    "name" : "HL7 Colombia",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://hl7co.org"
+    },
+    {
+      "system" : "email",
+      "value" : "info@hl7co.org"
+    }]
+  }],
+  "description" : "Catálogo propuesto para tipo de relación de red. Sus códigos son institucionales de este borrador; requieren homologación antes de su uso productivo.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "CO",
+      "display" : "Colombia"
+    }]
+  }],
+  "purpose" : "### Propósito\nCatálogo propuesto para tipo de relación de red. Sus códigos son institucionales de este borrador; requieren homologación antes de su uso productivo.",
+  "copyright" : "Coomeva Medicina Prepagada, CC BY-NC-SA 4.0, 2026+",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "propia",
+    "display" : "Propia",
+    "definition" : "Vínculo de prestación dentro de la red propia; no implica subordinación societaria."
+  },
+  {
+    "code" : "externa",
+    "display" : "Externa",
+    "definition" : "Vínculo con prestador externo a la red propia."
+  },
+  {
+    "code" : "aliada",
+    "display" : "Aliada",
+    "definition" : "Vínculo con prestador reconocido como aliado en el acuerdo de red."
+  }]
+}

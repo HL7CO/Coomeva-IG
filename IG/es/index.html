@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Inicio - Guía de Implementación Coomeva v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+<link href="assets/css/coomeva-mp.css" rel="stylesheet" />
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"1"}
+    h3,h4,h5,h6{--heading-prefix:"1"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+<div id="project-nav" class="coomeva-brand">
+  <a id="project-logo" href="https://medicinaprepagada.coomeva.com.co/" no-external="true">
+    <img src="assets/images/coomeva-mp-horizontal.png"
+         alt="Coomeva Medicina Prepagada" width="501" height="97" />
+  </a>
+</div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación Coomeva</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Colombia bandera" src="../assets/images/col.svg" height="16" title="Colombia"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Inicio</a>
+  </li>
+  <li>
+    <a href="toc.html">Índice</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artefactos</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Inicio</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Guía de Implementación Coomeva - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://salud.coomeva.com.co/interoperabilidad/IG/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Inicio</h2>
+  
+
+
+
+
+  <table class="colstu" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>URL oficial</i>: <span class="copy-text">https://salud.coomeva.com.co/interoperabilidad/IG/ImplementationGuide/salud.coomeva<button title="Haga clic para copiar la URL" class="btn-copy" data-clipboard-text="https://salud.coomeva.com.co/interoperabilidad/IG/ImplementationGuide/salud.coomeva"/></span>
+      </td>
+      <td><i>Versión</i>:
+      <span class="copy-text">0.1.0<button title="Haga clic para copiar la URL versionada" class="btn-copy" data-clipboard-text="https://salud.coomeva.com.co/interoperabilidad/IG/ImplementationGuide/salud.coomeva|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Habilite esto para ver los cambios desde la última versión oficial">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">¿Resaltar los cambios en el texto?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="4">
+        
+          Draft
+          
+
+            a partir de 
+2026-12-07
+.
+          
+        
+      </td>
+
+      <td>
+        <a href="http://hl7.org/fhir/versions.html#maturity">Nivel de madurez</a>: 1
+        
+      </td>
+
+
+
+      <td><i>Nombre computable</i>: <span style="font-family: monospace;">Coomeva</span></td>
+    </tr>
+
+
+
+
+
+    <tr>
+      <td colspan="6" data-fhir="generated"><p><em>Derechos de autor</em>: Coomeva Medicina Prepagada, CC BY-NC-SA 4.0, 2026+</p>
+</td>
+    </tr>
+
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#bienvenido" id="markdown-toc-bienvenido">Bienvenido</a>    <ul>
+      <li><a href="#propósito-y-alcance" id="markdown-toc-propósito-y-alcance">Propósito y alcance</a></li>
+      <li><a href="#qué-es-hl7-fhir" id="markdown-toc-qué-es-hl7-fhir">¿Qué es HL7 FHIR?</a></li>
+      <li><a href="#beneficios" id="markdown-toc-beneficios">Beneficios</a></li>
+      <li><a href="#resumen-de-la-guía-de-implementación" id="markdown-toc-resumen-de-la-guía-de-implementación">Resumen de la Guía de Implementación</a></li>
+      <li><a href="#qué-es-una-guía-de-implementación-fhir" id="markdown-toc-qué-es-una-guía-de-implementación-fhir">¿Qué es una Guía de Implementación FHIR?</a></li>
+      <li><a href="#qué-son-los-perfiles" id="markdown-toc-qué-son-los-perfiles">¿Qué son los perfiles?</a></li>
+      <li><a href="#uso-de-terminologías" id="markdown-toc-uso-de-terminologías">Uso de terminologías</a></li>
+      <li><a href="#por-dónde-empezar" id="markdown-toc-por-dónde-empezar">Por dónde empezar</a></li>
+    </ul>
+  </li>
+</ul>
+
+</div>
+<h1 id="bienvenido">Bienvenido</h1>
+
+<p>Bienvenido a la <strong>Guía de Implementación FHIR de Coomeva Medicina Prepagada</strong>. Este es el punto de partida para comprender cómo representar, organizar y utilizar la información clínica y administrativa del ecosistema de Coomeva con un modelo de datos compartido.</p>
+
+<p>La guía está dirigida a equipos clínicos, responsables de información, arquitectos, desarrolladores, proveedores de tecnología e integradores. Sus definiciones permiten trabajar sobre una misma interpretación de los datos, desde su captura hasta su consulta e intercambio.</p>
+
+<h3 id="propósito-y-alcance">Propósito y alcance</h3>
+
+<p>El propósito de esta guía es establecer las reglas de uso de <strong>HL7 FHIR R4 (4.0.1)</strong> para los escenarios de Coomeva: qué recursos utilizar, cómo relacionarlos, qué información registrar y con qué terminologías codificarla. Estas reglas constituyen una base común para desarrollar aplicaciones, integrar sistemas y organizar un repositorio de datos clínicos.</p>
+
+<p>El alcance comprende la identificación de pacientes y profesionales; la red de prestadores, sedes y servicios; las atenciones ambulatorias, de urgencias y de hospitalización; los antecedentes, diagnósticos, observaciones, procedimientos, resultados y medicamentos; y los procesos de seguimiento, cobertura, coordinación y trazabilidad. También incluye perfiles para monitoreo remoto y resultados reportados por los pacientes, aplicables cuando el escenario y los datos lo requieran.</p>
+
+<p>La versión <strong>0.1.0</strong> se encuentra en estado <strong>borrador</strong>. Reutiliza extensiones y terminologías del Resumen Digital de Atención en Salud (RDA) colombiano, conservando su identidad y autoría. La generación de documentos RDA requiere aplicar y validar los perfiles nacionales correspondientes, además de las reglas operacionales de esta guía.</p>
+
+<h3 id="qué-es-hl7-fhir">¿Qué es HL7 FHIR?</h3>
+
+<p><strong>HL7 FHIR</strong> (<em>Fast Healthcare Interoperability Resources</em>) es un estándar de HL7 International para representar y compartir información de salud. Su unidad básica es el <strong>recurso</strong>: una estructura con elementos, tipos de datos y significado definidos. Por ejemplo, <code class="language-plaintext highlighter-rouge">Patient</code> representa al paciente, <code class="language-plaintext highlighter-rouge">Encounter</code> una atención, <code class="language-plaintext highlighter-rouge">Observation</code> una medición o hallazgo y <code class="language-plaintext highlighter-rouge">MedicationRequest</code> una prescripción. Las referencias entre recursos permiten relacionar esos datos y conservar su contexto. Véase la <a href="https://hl7.org/fhir/R4/overview.html">introducción oficial a FHIR R4</a>.</p>
+
+<h4 id="fhir-como-modelo-de-datos">FHIR como modelo de datos</h4>
+
+<p>FHIR aporta un <strong>modelo de información clínica y administrativa</strong> que puede orientar el diseño de las aplicaciones y la organización de sus datos. Define cómo representar identidades, eventos, resultados, estados, fechas y relaciones, y cómo asociar conceptos codificados a esa información. Los perfiles de Coomeva adaptan este modelo a sus escenarios de uso. Esta separación entre modelo de información e interfaces está descrita en la <a href="https://hl7.org/fhir/R4/overview-arch.html">visión de arquitectura de FHIR R4</a>.</p>
+
+<h4 id="fhir-para-construir-un-cdr">FHIR para construir un CDR</h4>
+
+<p>Como aplicación de ese modelo, FHIR puede servir de base para construir un <strong>repositorio de datos clínicos o CDR</strong> (<em>Clinical Data Repository</em>): un entorno que reúne información de distintas fuentes y permite consultarla de forma longitudinal, alrededor del paciente.</p>
+
+<p>En un CDR basado en FHIR, los datos de origen se transforman y validan contra los perfiles acordados; las observaciones, diagnósticos, tratamientos y resultados se vinculan con el paciente y sus atenciones; y se conserva la procedencia de la información. Así, una misma representación puede alimentar consultas clínicas, seguimiento, analítica y servicios para otras aplicaciones.</p>
+
+<p>La arquitectura del CDR debe definir además la persistencia, la identificación y conciliación de pacientes, el manejo de versiones y duplicados, la calidad de los datos y los controles de acceso. FHIR proporciona el modelo y los mecanismos de intercambio; la tecnología de almacenamiento se elige según las necesidades de la solución.</p>
+
+<h4 id="fhir-y-las-aplicaciones-smart-on-fhir">FHIR y las aplicaciones SMART on FHIR</h4>
+
+<p>Los recursos también pueden ser consumidos por aplicaciones <strong>SMART on FHIR</strong>, como visores clínicos, herramientas de seguimiento o módulos de apoyo a la atención. SMART App Launch define patrones de autorización basados en OAuth 2.0 y mecanismos para iniciar aplicaciones con un contexto, por ejemplo, el paciente seleccionado en una historia clínica electrónica. Consulte la <a href="https://hl7.org/fhir/smart-app-launch/">especificación de SMART App Launch</a>.</p>
+
+<p>Los perfiles de esta guía ofrecen un contrato de datos para desarrollar esas aplicaciones. Su puesta en funcionamiento requiere que la plataforma implemente las capacidades FHIR y SMART necesarias, incluidos el lanzamiento, la autorización y los permisos de acceso.</p>
+
+<h3 id="beneficios">Beneficios</h3>
+
+<ul>
+  <li><strong>Una interpretación compartida:</strong> equipos clínicos y técnicos pueden acordar el significado, la estructura y el contexto de los datos.</li>
+  <li><strong>Continuidad de la información:</strong> las relaciones entre pacientes, atenciones y eventos facilitan construir una visión longitudinal de la atención.</li>
+  <li><strong>Calidad verificable:</strong> los perfiles permiten comprobar campos obligatorios, formatos, referencias, reglas de consistencia y codificaciones.</li>
+  <li><strong>Reutilización del desarrollo:</strong> los mismos recursos pueden servir a integraciones, aplicaciones, servicios del CDR y procesos de análisis.</li>
+  <li><strong>Trazabilidad:</strong> los datos pueden relacionarse con sus autores, fuentes y actividades de registro o revisión.</li>
+  <li><strong>Evolución coordinada:</strong> las versiones de la guía permiten introducir cambios y acordar su adopción entre los participantes.</li>
+</ul>
+
+<h3 id="resumen-de-la-guía-de-implementación">Resumen de la Guía de Implementación</h3>
+
+<p>La versión 0.1.0 define <strong>52 perfiles, 11 extensiones propias y 15 artefactos terminológicos propios</strong>, estos últimos distribuidos en <strong>11 conjuntos de valores (ValueSet)</strong> y <strong>4 sistemas de códigos (CodeSystem)</strong>. Los perfiles comprenden 39 del inventario principal y 13 de apoyo, cuya aplicación depende del escenario.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tipo de artefacto</th>
+      <th style="text-align: right">Propios de Coomeva</th>
+      <th style="text-align: right">Reutilizados del RDA 1.0.3</th>
+      <th style="text-align: right">Total incluido</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Perfiles de recursos</td>
+      <td style="text-align: right">52</td>
+      <td style="text-align: right">0</td>
+      <td style="text-align: right">52</td>
+    </tr>
+    <tr>
+      <td>Extensiones</td>
+      <td style="text-align: right">11</td>
+      <td style="text-align: right">11</td>
+      <td style="text-align: right">22</td>
+    </tr>
+    <tr>
+      <td>Conjuntos de valores (ValueSet)</td>
+      <td style="text-align: right">11</td>
+      <td style="text-align: right">24</td>
+      <td style="text-align: right">35</td>
+    </tr>
+    <tr>
+      <td>Sistemas de códigos (CodeSystem)</td>
+      <td style="text-align: right">4</td>
+      <td style="text-align: right">23</td>
+      <td style="text-align: right">27</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>En conjunto se incluyen <strong>62 artefactos terminológicos</strong>: 35 ValueSets y 27 CodeSystems. Esta cantidad corresponde a definiciones de artefactos, no al número de códigos ni de vocabularios independientes. Los conteos distinguen los recursos propios de las 58 definiciones reutilizadas del RDA y excluyen los recursos aportados por los paquetes base de FHIR y las demás dependencias.</p>
+
+<p>La guía incorpora además <strong>104 ejemplos sintéticos</strong>, dos por perfil, y <strong>13 reglas de consistencia propias</strong>, denominadas invariantes. El <a href="artifacts.html">catálogo de artefactos</a> permite consultar las definiciones y sus ejemplos.</p>
+
+<!-- Conteos verificados contra input/fsh, fsh-generated/resources e input/vendor/rda-1.0.3. Actualizar este resumen cuando cambie el inventario. -->
+
+<h3 id="qué-es-una-guía-de-implementación-fhir">¿Qué es una Guía de Implementación FHIR?</h3>
+
+<p>Una <strong>Guía de Implementación</strong>, o <strong>IG</strong> por sus siglas en inglés, reúne las decisiones necesarias para aplicar FHIR en un contexto concreto. Combina explicaciones para las personas con definiciones que las herramientas pueden procesar: perfiles, extensiones, terminologías, reglas y ejemplos. De esta manera, los participantes cuentan con una referencia común para construir y validar sus soluciones. La <a href="https://hl7.org/fhir/R4/implementationguide.html">especificación de ImplementationGuide</a> describe cómo se organiza ese conjunto.</p>
+
+<p>En Coomeva, la guía concreta el modelo de datos institucional y documenta las condiciones de uso de sus recursos. Para implementar un escenario, es necesario revisar tanto el perfil principal como los recursos relacionados y las terminologías que utiliza.</p>
+
+<h4 id="por-qué-es-necesaria-una-guía-de-implementación-fhir-si-ya-existe-la-especificación-hl7-fhir">¿Por qué es necesaria una Guía de Implementación FHIR si ya existe la especificación HL7 FHIR?</h4>
+
+<p>La especificación HL7 FHIR ha sido diseñada como un estándar internacional de propósito general, capaz de responder a las necesidades de diferentes sistemas de salud, marcos regulatorios, modelos de atención, organizaciones y soluciones tecnológicas. Por esta razón, proporciona un alto grado de flexibilidad en la representación de la información y en los mecanismos para su intercambio y utilización.</p>
+
+<p>Esta flexibilidad, que constituye una de las principales fortalezas del estándar, implica que un mismo concepto o escenario de implementación pueda ser representado de diferentes maneras, todas ellas potencialmente válidas respecto a la especificación base. Sin embargo, el hecho de que dos sistemas utilicen HL7 FHIR no garantiza, por sí mismo, que puedan intercambiar, interpretar y utilizar la información de manera consistente.</p>
+
+<p>Una <strong>Guía de Implementación FHIR</strong> permite establecer acuerdos explícitos sobre la forma en que debe utilizarse el estándar en un contexto determinado. Estos acuerdos definen los recursos que deben utilizarse, sus elementos de información, las relaciones entre ellos, las restricciones, las terminologías, las reglas de validación y, cuando corresponda, las interacciones y capacidades que deben soportar los sistemas de información.</p>
+
+<p>De esta manera, una Guía de Implementación transforma la flexibilidad de la especificación base en un conjunto de reglas de implementación compartidas, documentadas y verificables, reduciendo la ambigüedad y facilitando la interoperabilidad sintáctica y semántica.</p>
+
+<p><strong>Una Guía de Implementación no sustituye ni modifica el estándar HL7 FHIR; especializa su utilización para responder a las necesidades de un contexto específico</strong>, preservando la conformidad con la especificación internacional.</p>
+
+<h4 id="por-qué-es-necesaria-una-guía-de-implementación-fhir-de-coomeva-si-ya-existe-la-guía-de-implementación-fhir-rda">¿Por qué es necesaria una Guía de Implementación FHIR de Coomeva si ya existe la Guía de Implementación FHIR RDA?</h4>
+
+<p>La <a href="https://vulcano.ihcecol.gov.co">Guía de Implementación FHIR del Resumen Digital de Atención en Salud (RDA)</a> responde a uno de los escenarios de implementación reglamentarios definidos por el Ministerio de Salud y Protección Social de Colombia, en el marco de la estrategia nacional de Interoperabilidad de la Historia Clínica Electrónica (IHCE). En el futuro, el Ministerio podrá definir nuevos escenarios reglamentarios de interoperabilidad, acompañados de sus respectivas Guías de Implementación FHIR.</p>
+
+<p>Las Guías de Implementación FHIR de alcance reglamentario nacional tienen como propósito responder a necesidades de interés común para el sector salud. Sin embargo, por la naturaleza de su alcance, no pretenden cubrir la totalidad de las necesidades de información e interoperabilidad particulares de las instituciones prestadoras de servicios de salud, los pagadores, las compañías de medicina prepagada, los proveedores de soluciones tecnológicas y demás organizaciones del sector.</p>
+
+<p>Los ecosistemas digitales de las organizaciones del sector salud requieren gestionar grandes volúmenes y una amplia diversidad de datos clínicos y administrativos que deben estar disponibles, de manera oportuna, estructurada y consistente, para soportar sus actividades y procesos asistenciales. Estas necesidades trascienden el intercambio de información requerido para el cumplimiento de las disposiciones reglamentarias y comprenden, entre otros, la continuidad asistencial, la coordinación del cuidado, la gestión del riesgo en salud, el seguimiento de los pacientes y el apoyo a la toma de decisiones clínicas.</p>
+
+<p>Por esta razón, es necesario establecer especificaciones que permitan representar, compartir y utilizar la información de manera consistente entre los diferentes sistemas de información, aplicaciones, servicios y actores que conforman el ecosistema digital de cada organización, tanto en su ámbito interno como en el de sus redes integradas de atención en salud.</p>
+
+<p>La <strong>Guía de Implementación FHIR de Coomeva Medicina Prepagada</strong> responde a estas necesidades mediante la definición de un modelo de datos clínicos y administrativos compartido, basado en el estándar HL7 FHIR, que sirve como fundamento para la interoperabilidad de sus sistemas de información, la construcción de repositorios de datos clínicos (CDR), el desarrollo de aplicaciones y la reutilización de la información en los diferentes procesos institucionales.</p>
+
+<p>Esta aproximación cuenta con antecedentes en Colombia. Organizaciones como SURA, Keralty y Ecopetrol han desarrollado sus propias Guías de Implementación FHIR para responder a las necesidades particulares de sus ecosistemas de información en salud, más allá de los escenarios de interoperabilidad definidos por las autoridades nacionales.</p>
+
+<p>La Guía de Implementación FHIR de Coomeva mantiene como principio de diseño la armonización con las especificaciones nacionales, procurando la reutilización de perfiles, extensiones y terminologías cuando sean aplicables. Esta estrategia busca facilitar tanto el cumplimiento de los requerimientos reglamentarios actuales como la incorporación progresiva de nuevos escenarios nacionales de interoperabilidad, sin limitar la evolución del ecosistema digital corporativo. El cumplimiento de cada escenario reglamentario deberá verificarse respecto a su correspondiente Guía de Implementación.</p>
+
+<p><strong>La interoperabilidad no debe limitarse al cumplimiento de requerimientos reglamentarios. Debe constituir una capacidad institucional que permita compartir y utilizar la información de manera efectiva, al servicio de los procesos asistenciales, la continuidad del cuidado y la toma de decisiones.</strong></p>
+
+<p>En consecuencia, la Guía de Implementación FHIR de Coomeva Medicina Prepagada no sustituye ni compite con la Guía de Implementación FHIR RDA. Ambas responden a necesidades y ámbitos de aplicación diferentes, pero complementarios, sustentados en un mismo estándar internacional: HL7 FHIR.</p>
+
+<p><img src="./diagrama-ambitos-fhir-coomeva.png" alt="Ámbitos de uso de HL7 FHIR" style="width: 100%; max-width: 800px; height: auto; display: block; margin: 20px auto;" /></p>
+
+<h3 id="qué-son-los-perfiles">¿Qué son los perfiles?</h3>
+
+<p>Un <strong>perfil</strong> adapta un recurso FHIR a un caso de uso mediante reglas expresadas en una <code class="language-plaintext highlighter-rouge">StructureDefinition</code>. Puede precisar qué elementos son obligatorios, cuántas veces pueden aparecer, qué tipos de datos y referencias se admiten, qué códigos se utilizan y qué condiciones deben cumplirse. También puede especificar el uso de extensiones. Estas adaptaciones mantienen las reglas del recurso base; véase la <a href="https://hl7.org/fhir/R4/profiling.html">documentación de perfiles de FHIR R4</a>.</p>
+
+<p>Por ejemplo, el <a href="StructureDefinition-patient-coomeva.html">perfil de paciente de Coomeva</a> define la identificación, la información demográfica y los contactos del paciente. Una instancia es un registro concreto que debe cumplir esas reglas.</p>
+
+<p>Al leer un perfil, revise especialmente la <strong>cardinalidad</strong> y la marca <strong>Must Support (MS)</strong>. La cardinalidad indica cuántas ocurrencias admite un elemento: <code class="language-plaintext highlighter-rouge">0..1</code> permite omitirlo y <code class="language-plaintext highlighter-rouge">1..1</code> exige una. En esta guía, Must Support exige capacidad de captura e intercambio cuando el dato existe; por sí sola, esta marca no lo convierte en obligatorio.</p>
+
+<p>Las <strong>extensiones</strong> permiten representar información adicional que no tiene un elemento adecuado en el recurso base. Cada extensión define su significado, tipo de dato y contexto permitido; debe utilizarse según esa definición.</p>
+
+<h3 id="uso-de-terminologías">Uso de terminologías</h3>
+
+<p>Las terminologías permiten que los sistemas interpreten los conceptos codificados de manera consistente. Un <strong>CodeSystem</strong> define códigos y sus significados; un <strong>ValueSet</strong> selecciona los códigos de uno o varios sistemas que se pueden utilizar en un contexto. El <strong>enlace terminológico</strong>, o <em>binding</em>, relaciona un elemento del perfil con un ValueSet y establece el grado de exigencia de esa selección.</p>
+
+<p>En un enlace <code class="language-plaintext highlighter-rouge">required</code>, debe emplearse una codificación del conjunto indicado; en uno <code class="language-plaintext highlighter-rouge">extensible</code>, debe utilizarse un concepto del conjunto cuando exista uno aplicable. Un enlace <code class="language-plaintext highlighter-rouge">preferred</code> recomienda el conjunto y uno <code class="language-plaintext highlighter-rouge">example</code> ilustra el tipo de conceptos esperado. Los detalles dependen del tipo de dato, como explica la <a href="https://hl7.org/fhir/R4/terminologies.html">especificación de terminologías de FHIR R4</a>.</p>
+
+<p>Según el elemento, esta guía utiliza LOINC para pruebas y mediciones, SNOMED CT para conceptos clínicos y UCUM para unidades. También reutiliza catálogos nacionales, entre ellos CIE-10, CUPS, identificadores de medicamentos CUM e IUM, DIVIPOLA y tipos de identificación. La selección aplicable debe consultarse en cada perfil y ValueSet.</p>
+
+<p>Al implementar una codificación, conserve el sistema de origen y el código, junto con la versión cuando corresponda. El texto descriptivo ayuda a su lectura, pero no sustituye una codificación exigida. Los cuatro CodeSystems propios —canal de contacto, calidad técnica de la medición, tipo de relación de red y complejidad del servicio— son propuestas del borrador que requieren homologación institucional antes de su adopción productiva.</p>
+
+<h3 id="por-dónde-empezar">Por dónde empezar</h3>
+
+<ol>
+  <li><strong>Identifique el escenario que necesita implementar.</strong> Delimite los actores, los datos disponibles y el proceso: por ejemplo, registrar una atención, consultar resultados o incorporar mediciones al CDR.</li>
+  <li><strong>Explore el <a href="artifacts.html">catálogo de artefactos</a>.</strong> Comience por <a href="StructureDefinition-patient-coomeva.html">Paciente</a> y <a href="StructureDefinition-encounter-coomeva.html">Encuentro asistencial</a>, y continúe con los perfiles del escenario, como <a href="StructureDefinition-observation-coomeva.html">Observación clínica</a>.</li>
+  <li><strong>Revise las reglas y relaciones.</strong> Consulte las cardinalidades, Must Support, extensiones, invariantes, perfiles referenciados y enlaces terminológicos. Incluya los perfiles de apoyo cuando el proceso los requiera.</li>
+  <li><strong>Estudie los ejemplos del perfil.</strong> Utilícelos para entender la representación de los datos y preparar el mapeo desde sus sistemas de origen. Los ejemplos contienen datos sintéticos.</li>
+  <li><strong>Construya y valide sus recursos.</strong> Use un validador compatible con FHIR R4 y las definiciones de esta versión de la guía. Compruebe estructura, terminologías, referencias y coherencia clínica con los equipos responsables.</li>
+  <li><strong>Acuerde la operación de la solución.</strong> Defina con los participantes la versión que adoptarán, las capacidades de los servicios, los permisos y el tratamiento de errores. Para aplicaciones SMART on FHIR, revise también las capacidades SMART de la plataforma de destino.</li>
+</ol>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://medicinaprepagada.coomeva.com.co/">Coomeva Medicina Prepagada</a>.  
+          Paquete salud.coomeva#0.1.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generado 
+  <span title="2026-12-07 08:51:00 -0500">
+    2026-12-07
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Enlaces: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Tabla de contenidos</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Informe de control de calidad</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

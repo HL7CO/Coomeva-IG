@@ -1,0 +1,2023 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>CodeSystem: CIUO-88 A.C. - Guía de Implementación Coomeva v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+<link href="assets/css/coomeva-mp.css" rel="stylesheet" />
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.112"}
+    h3,h4,h5,h6{--heading-prefix:"2.112"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+<div id="project-nav" class="coomeva-brand">
+  <a id="project-logo" href="https://medicinaprepagada.coomeva.com.co/" no-external="true">
+    <img src="assets/images/coomeva-mp-horizontal.png"
+         alt="Coomeva Medicina Prepagada" width="501" height="97" />
+  </a>
+</div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación Coomeva</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Colombia bandera" src="../assets/images/col.svg" height="16" title="Colombia"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Inicio</a>
+  </li>
+  <li>
+    <a href="toc.html">Índice</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artefactos</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Resumen de artefactos</b></a></li><li><b>CodeSystem: CIUO-88 A.C.</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-codesystem -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Guía de Implementación Coomeva - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://salud.coomeva.com.co/interoperabilidad/IG/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Contenido narrativo</a>
+  </li>
+
+
+
+
+  
+    <li>
+      <a href="CodeSystem-CIUO88AC.json.html">JSON</a>
+    </li>
+  
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+
+  <h2 id="root">CodeSystem: CodeSystem: CIUO-88 A.C.
+
+  </h2>
+
+  <table class="colstu" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>URL oficial</i>: <span class="copy-text">https://fhir.minsalud.gov.co/rda/CodeSystem/CIUO88AC<button title="Haga clic para copiar la URL" class="btn-copy" data-clipboard-text="https://fhir.minsalud.gov.co/rda/CodeSystem/CIUO88AC"/></span>
+      </td>
+      <td><i>Versión</i>:
+      <span class="copy-text">0.1.0<button title="Haga clic para copiar la URL versionada" class="btn-copy" data-clipboard-text="https://fhir.minsalud.gov.co/rda/CodeSystem/CIUO88AC|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Habilite esto para ver los cambios desde la última versión oficial">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">¿Resaltar los cambios en el texto?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="4">
+        
+          Active
+          
+
+            a partir de 
+2024-11-19
+.
+          
+        
+      </td>
+
+      <td>
+        <a href="http://hl7.org/fhir/versions.html#maturity">Nivel de madurez</a>: 1
+        
+      </td>
+
+
+
+      <td><i>Nombre computable</i>: <span style="font-family: monospace;">CIUO88AC</span></td>
+    </tr>
+
+
+
+
+
+    <tr>
+      <td colspan="6" data-fhir="generated"><p><em>Derechos de autor</em>: DANE, CC-BY-4.0 2005+</p>
+</td>
+    </tr>
+
+  </table>
+
+<div data-fhir="generated">
+<p>Clasificación Internacional Uniforme de Ocupaciones Adaptada para Colombia (CIUO-88 A.C.).</p>
+
+</div>
+
+<div data-fhir="generated">
+
+
+</div>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>Se hace referencia a este sistema de códigos en la definición de los siguientes conjuntos de valores:</p>
+
+  
+<ul>
+ <li><a href="ValueSet-CIUO88ACCodes.html">ValueSet: CIUO88AC Codes</a></li>
+</ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es" data-fhir="generated"><p class="res-header-id"></p><a name="CIUO88AC"> </a><a name="hcCIUO88AC"> </a>
+<div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: es</p></div><p>This case-sensitive code system <code>https://fhir.minsalud.gov.co/rda/CodeSystem/CIUO88AC</code> defines the following codes in an undefined hierarchy:</p>
+<table class="codes" data-fhir="generated"><tr><td><b>Lvl</b></td><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">0<a name="CIUO88AC-0"> </a></td>
+<td>FUERZA PÚBLICA</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;01<a name="CIUO88AC-01"> </a></td>
+<td>FUERZAS MILITARES (EJÉRCITO,  ARMADA  Y FUERZA AÉREA)</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;011<a name="CIUO88AC-011"> </a></td>
+<td>OFICIALES DE LAS FUERZAS MILITARES</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0110<a name="CIUO88AC-0110"> </a></td>
+<td>Oficiales de las Fuerzas Militares</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;012<a name="CIUO88AC-012"> </a></td>
+<td>Suboficiales de las Fuerzas Militares</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0120<a name="CIUO88AC-0120"> </a></td>
+<td>Suboficiales de las Fuerzas Militares</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;013<a name="CIUO88AC-013"> </a></td>
+<td>Soldados de las Fuerzas Militares</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0130<a name="CIUO88AC-0130"> </a></td>
+<td>Soldados de las Fuerzas Militares</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;02<a name="CIUO88AC-02"> </a></td>
+<td>POLICÍA NACIONAL</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;021<a name="CIUO88AC-021"> </a></td>
+<td>Oficiales de la Policía Nacional</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0210<a name="CIUO88AC-0210"> </a></td>
+<td>Oficiales de la Policía Nacional</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;022<a name="CIUO88AC-022"> </a></td>
+<td>Suboficiales de la Policía Nacional</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0220<a name="CIUO88AC-0220"> </a></td>
+<td>Suboficiales de la Policía Nacional</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;023<a name="CIUO88AC-023"> </a></td>
+<td>Agentes de la Policía Nacional</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0230<a name="CIUO88AC-0230"> </a></td>
+<td>Agentes de la Policía Nacional</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;024<a name="CIUO88AC-024"> </a></td>
+<td>Auxiliares de la Policía Nacional</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0240<a name="CIUO88AC-0240"> </a></td>
+<td>Auxiliares de la Policía Nacional</td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">1<a name="CIUO88AC-1"> </a></td>
+<td>MIEMBROS DEL PODER EJECUTIVO, DE LOS CUERPOS LEGISLATIVOS Y PERSONAL DIRECTIVO DE LA ADMINISTRACIÓN PÚBLICA Y DE EMPRESAS</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;11<a name="CIUO88AC-11"> </a></td>
+<td>MIEMBROS DEL PODER EJECUTIVO, DE LOS CUERPOS LEGISLATIVOS Y PERSONAL DIRECTIVO DE LA ADMINISTRACIÓN PÚBLICA</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;111<a name="CIUO88AC-111"> </a></td>
+<td>Miembros del Poder Ejecutivo y de los cuerpos legislativos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1110<a name="CIUO88AC-1110"> </a></td>
+<td>Miembros del Poder Ejecutivo y de los cuerpos legislativos</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;112<a name="CIUO88AC-112"> </a></td>
+<td>Directores generales, de regionales,  sucursales, oficinas y afines de la administración pública</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1121<a name="CIUO88AC-1121"> </a></td>
+<td>Directores generales, de empresas o entidades de la administración pública</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1122<a name="CIUO88AC-1122"> </a></td>
+<td>Directores de regionales, sucursales, oficinas y afines de la administración pública</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;113<a name="CIUO88AC-113"> </a></td>
+<td>Jefes de comunidades indígenas, etnias especiales y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1130<a name="CIUO88AC-1130"> </a></td>
+<td>Jefes de comunidades indígenas, etnias especiales y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;114<a name="CIUO88AC-114"> </a></td>
+<td>Dirigentes y administradores de  partidos políticos, sindicatos y organizaciones especializadas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1141<a name="CIUO88AC-1141"> </a></td>
+<td>Dirigentes y administradores de partidos políticos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1142<a name="CIUO88AC-1142"> </a></td>
+<td>Dirigentes y administradores de organizaciones de empleadores, de trabajadores y de otras de interés socioeconómico</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1143<a name="CIUO88AC-1143"> </a></td>
+<td>Dirigentes y administradores de organizaciones humanitarias y de otras organizaciones especializadas</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;12<a name="CIUO88AC-12"> </a></td>
+<td>DIRECTORES Y GERENTES GENERALES DE EMPRESAS PRIVADAS</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;121<a name="CIUO88AC-121"> </a></td>
+<td>Directores generales, de regionales, sucursales, oficinas y afines de empresas privadas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1211<a name="CIUO88AC-1211"> </a></td>
+<td>Directores y gerentes generales de empresas privadas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1212<a name="CIUO88AC-1212"> </a></td>
+<td>Directores de regionales, sucursales, oficinas y afines de empresas privadas</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;13<a name="CIUO88AC-13"> </a></td>
+<td>DIRECTORES DE DEPARTAMENTOS PÚBLICOS Y PRIVADOS</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;131<a name="CIUO88AC-131"> </a></td>
+<td>Directores de departamentos de producción y operaciones</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1311<a name="CIUO88AC-1311"> </a></td>
+<td>Directores de departamentos de producción y operaciones en agricultura, ganaderia, silvicultura, caza y pesca</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1312<a name="CIUO88AC-1312"> </a></td>
+<td>Directores de departamentos de producción y operaciones en industrias manufactureras y extractivas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1313<a name="CIUO88AC-1313"> </a></td>
+<td>Directores de departamentos de producción y operaciones en construcción y obras públicas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1314<a name="CIUO88AC-1314"> </a></td>
+<td>Directores de departamentos de producción y operaciones en comercio mayorista y minorista</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1315<a name="CIUO88AC-1315"> </a></td>
+<td>Directores de departamentos de producción y operaciones en restaurantes, hoteles y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1316<a name="CIUO88AC-1316"> </a></td>
+<td>Directores de departamentos de producción y operaciones en transporte, almacenamiento y comunicaciones</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1317<a name="CIUO88AC-1317"> </a></td>
+<td>Directores de departamentos de producción y operaciones en empresas de intermediación financiera y servicios a empresas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1318<a name="CIUO88AC-1318"> </a></td>
+<td>Directores de departamentos de producción y operaciones en servicios de salud, educación y recreación</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1319<a name="CIUO88AC-1319"> </a></td>
+<td>Directores de departamentos de producción y operaciones, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;132<a name="CIUO88AC-132"> </a></td>
+<td>Otros directores de departamentos, públicos y privados</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1321<a name="CIUO88AC-1321"> </a></td>
+<td>Directores de departamentos financieros y administrativos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1322<a name="CIUO88AC-1322"> </a></td>
+<td>Directores de departamentos de personal y de relaciones laborales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1323<a name="CIUO88AC-1323"> </a></td>
+<td>Directores de departamentos de ventas y comercialización</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1324<a name="CIUO88AC-1324"> </a></td>
+<td>Directores de departamentos de publicidad y de relaciones públicas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1325<a name="CIUO88AC-1325"> </a></td>
+<td>Directores de departamentos de abastecimiento y distribución</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1326<a name="CIUO88AC-1326"> </a></td>
+<td>Directores de departamentos de servicios de informática</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1327<a name="CIUO88AC-1327"> </a></td>
+<td>Directores de departamentos de investigaciones y desarrollo</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1329<a name="CIUO88AC-1329"> </a></td>
+<td>Otros directores de departamentos públicos y privados, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;14<a name="CIUO88AC-14"> </a></td>
+<td>COORDINADORES Y SUPERVISORES EN MANDOS MEDIOS DE EMPRESAS PÚBLICAS Y PRIVADAS</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;141<a name="CIUO88AC-141"> </a></td>
+<td>Coordinadores y supervisores en mandos medios administrativos, comerciales y de servicios de empresas públicas y privadas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1411<a name="CIUO88AC-1411"> </a></td>
+<td>Coordinadores y supervisores financieros y administrativos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1412<a name="CIUO88AC-1412"> </a></td>
+<td>Coordinadores y supervisores de  ventas y comercialización</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1413<a name="CIUO88AC-1413"> </a></td>
+<td>Coordinadores y supervisores de publicidad, información, relaciones públicas y servicio al cliente</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1414<a name="CIUO88AC-1414"> </a></td>
+<td>Coordinadores y supervisores de  almacenamiento, abastecimiento y distribución</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1415<a name="CIUO88AC-1415"> </a></td>
+<td>Coordinadores y supervisores de informática,  investigación y desarrollo</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1416<a name="CIUO88AC-1416"> </a></td>
+<td>Coordinadores y supervisores de servicios sociales, educación y salud</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1419<a name="CIUO88AC-1419"> </a></td>
+<td>Otros coordinadores y supervisores en mandos medios de empresas administrativos, comerciales y de servicios de empresas públicas y privadas, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;142<a name="CIUO88AC-142"> </a></td>
+<td>Coordinadores y supervisores en mandos medios de producción y operaciones de empresas publicas y privadas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1421<a name="CIUO88AC-1421"> </a></td>
+<td>Coordinadores y supervisores de producción y operaciones en aprovechamiento agrícola, pecuario y silvícola</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1422<a name="CIUO88AC-1422"> </a></td>
+<td>Coordinadores y supervisores de producción y operaciones en explotación procesamiento y transporte de minerales, petróleo y gas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1423<a name="CIUO88AC-1423"> </a></td>
+<td>Coordinadores y supervisores de producción y operaciones en  procesamiento, fabricación y ensamble</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1424<a name="CIUO88AC-1424"> </a></td>
+<td>Coordinadores y supervisores de  producción y operaciones en construcción y obras públicas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1425<a name="CIUO88AC-1425"> </a></td>
+<td>Coordinadores y supervisores de producción y operaciones en  instalación, mantenimiento y reparación mecánica, eléctrica y electrónica</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1426<a name="CIUO88AC-1426"> </a></td>
+<td>Coordinadores y supervisores de  producción y operaciones en restaurantes, hoteles hospitales y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1427<a name="CIUO88AC-1427"> </a></td>
+<td>Coordinadores y supervisores de producción y operaciones  en transporte y comunicaciones</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1428<a name="CIUO88AC-1428"> </a></td>
+<td>Coordinadores y supervisores de producción y operaciones en cuidados personales, limpieza y servicios similares</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1429<a name="CIUO88AC-1429"> </a></td>
+<td>Coordinadores y supervisores  en mandos medios de producción y operaciones en empresas públicas y privadas, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">2<a name="CIUO88AC-2"> </a></td>
+<td>PROFESIONALES UNIVERSITARIOS, CIENTÍFICOS E INTELECTUALES</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;21<a name="CIUO88AC-21"> </a></td>
+<td>PROFESIONALES DE LAS CIENCIAS FÍSICAS, QUÍMICAS, MATEMÁTICAS Y DE LA INGENIERÍA</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;211<a name="CIUO88AC-211"> </a></td>
+<td>Físicos, químicos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2111<a name="CIUO88AC-2111"> </a></td>
+<td>Físicos y astrónomos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2112<a name="CIUO88AC-2112"> </a></td>
+<td>Meteorólogos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2113<a name="CIUO88AC-2113"> </a></td>
+<td>Químicos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2114<a name="CIUO88AC-2114"> </a></td>
+<td>Geólogos y geofísicos</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;212<a name="CIUO88AC-212"> </a></td>
+<td>Matemáticos, estadísticos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2121<a name="CIUO88AC-2121"> </a></td>
+<td>Matemáticos y actuarios</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2122<a name="CIUO88AC-2122"> </a></td>
+<td>Estadísticos</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;213<a name="CIUO88AC-213"> </a></td>
+<td>Profesionales de la informática</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2130<a name="CIUO88AC-2130"> </a></td>
+<td>Profesionales de la informática</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;214<a name="CIUO88AC-214"> </a></td>
+<td>Arquitectos, ingenieros y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2141<a name="CIUO88AC-2141"> </a></td>
+<td>Arquitectos y urbanistas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2142<a name="CIUO88AC-2142"> </a></td>
+<td>Ingenieros civiles, ingenieros de transporte y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2143<a name="CIUO88AC-2143"> </a></td>
+<td>Ingenieros eléctricos, ingenieros electrónicos, de telecomunicaciones y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2144<a name="CIUO88AC-2144"> </a></td>
+<td>Ingenieros mecánicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2145<a name="CIUO88AC-2145"> </a></td>
+<td>Ingenieros industriales y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2146<a name="CIUO88AC-2146"> </a></td>
+<td>Ingenieros químicos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2147<a name="CIUO88AC-2147"> </a></td>
+<td>Ingenieros de minas, ingenieros metalúrgicos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2148<a name="CIUO88AC-2148"> </a></td>
+<td>Ingenieros catastrales, ingenieros geógrafos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2149<a name="CIUO88AC-2149"> </a></td>
+<td>Arquitectos, ingenieros y afines, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;22<a name="CIUO88AC-22"> </a></td>
+<td>PROFESIONALES DE LAS CIENCIAS BIOLÓGICAS, LA MEDICINA Y LA SALUD</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;221<a name="CIUO88AC-221"> </a></td>
+<td>Profesionales en ciencias biológicas y otras disciplinas relativas a los seres orgánicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2211<a name="CIUO88AC-2211"> </a></td>
+<td>Biólogos, botánicos, zoólogos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2212<a name="CIUO88AC-2212"> </a></td>
+<td>Patólogos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2213<a name="CIUO88AC-2213"> </a></td>
+<td>Agrónomos y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;222<a name="CIUO88AC-222"> </a></td>
+<td>Médicos, profesionales en ciencias de la salud y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2221<a name="CIUO88AC-2221"> </a></td>
+<td>Médicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2222<a name="CIUO88AC-2222"> </a></td>
+<td>Odontólogos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2223<a name="CIUO88AC-2223"> </a></td>
+<td>Médicos veterinarios y zootecnistas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2224<a name="CIUO88AC-2224"> </a></td>
+<td>Optómetras</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2225<a name="CIUO88AC-2225"> </a></td>
+<td>Fonoaudiólogos, fisioterapeutas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2226<a name="CIUO88AC-2226"> </a></td>
+<td>Enfermeros(as) profesionales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2227<a name="CIUO88AC-2227"> </a></td>
+<td>Nutricionistas y dietistas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2229<a name="CIUO88AC-2229"> </a></td>
+<td>Médicos, profesionales en ciencias de la salud y afines, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;23<a name="CIUO88AC-23"> </a></td>
+<td>PROFESIONALES DE LA EDUCACIÓN</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;231<a name="CIUO88AC-231"> </a></td>
+<td>Profesores y docentes en educación formal</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2311<a name="CIUO88AC-2311"> </a></td>
+<td>Profesores de universidades y otros establecimientos de educación superior</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2312<a name="CIUO88AC-2312"> </a></td>
+<td>Profesores de educación secundaria</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2313<a name="CIUO88AC-2313"> </a></td>
+<td>Profesores de educación  primaria</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2314<a name="CIUO88AC-2314"> </a></td>
+<td>Profesores de educación preescolar</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;232<a name="CIUO88AC-232"> </a></td>
+<td>Profesores e instructores de educación especial</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2320<a name="CIUO88AC-2320"> </a></td>
+<td>Profesores e instructores de educación especial</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;233<a name="CIUO88AC-233"> </a></td>
+<td>Otros profesionales de la educación</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2331<a name="CIUO88AC-2331"> </a></td>
+<td>Especialistas en métodos pedagógicos y material didáctico</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2332<a name="CIUO88AC-2332"> </a></td>
+<td>Inspectores de la educación</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2333<a name="CIUO88AC-2333"> </a></td>
+<td>Consejeros educativos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2339<a name="CIUO88AC-2339"> </a></td>
+<td>Otros profesionales de la educación, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;24<a name="CIUO88AC-24"> </a></td>
+<td>OTROS PROFESIONALES CIENTÍFICOS E INTELECTUALES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;241<a name="CIUO88AC-241"> </a></td>
+<td>Profesionales en organización, administración de empresas, análisis financiero y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2411<a name="CIUO88AC-2411"> </a></td>
+<td>Contadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2412<a name="CIUO88AC-2412"> </a></td>
+<td>Especialistas en políticas, servicios de personal y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2413<a name="CIUO88AC-2413"> </a></td>
+<td>Analistas y agentes financieros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2419<a name="CIUO88AC-2419"> </a></td>
+<td>Profesionales en organización, administración de empresas, análisis financiero y afines, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;242<a name="CIUO88AC-242"> </a></td>
+<td>Profesionales del derecho</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2421<a name="CIUO88AC-2421"> </a></td>
+<td>Abogados</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2422<a name="CIUO88AC-2422"> </a></td>
+<td>Jueces</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2429<a name="CIUO88AC-2429"> </a></td>
+<td>Profesionales del derecho, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;243<a name="CIUO88AC-243"> </a></td>
+<td>Catalogadores, bibliotecarios, documentalistas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2431<a name="CIUO88AC-2431"> </a></td>
+<td>Catalogadores de piezas de museos, archivos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2432<a name="CIUO88AC-2432"> </a></td>
+<td>Bibliotecarios, documentalistas y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;244<a name="CIUO88AC-244"> </a></td>
+<td>Profesionales en ciencias económicas, sociales y humanas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2441<a name="CIUO88AC-2441"> </a></td>
+<td>Economistas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2442<a name="CIUO88AC-2442"> </a></td>
+<td>Sociólogos, antropólogos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2443<a name="CIUO88AC-2443"> </a></td>
+<td>Filósofos, historiadores y especialistas en ciencias políticas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2444<a name="CIUO88AC-2444"> </a></td>
+<td>Filólogos, traductores e intérpretes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2445<a name="CIUO88AC-2445"> </a></td>
+<td>Psicólogos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2446<a name="CIUO88AC-2446"> </a></td>
+<td>Trabajadores sociales y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2449<a name="CIUO88AC-2449"> </a></td>
+<td>Profesionales en ciencias económicas, sociales y humanas no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;245<a name="CIUO88AC-245"> </a></td>
+<td>Escritores, artistas creativos y ejecutantes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2451<a name="CIUO88AC-2451"> </a></td>
+<td>Escritores, periodistas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2452<a name="CIUO88AC-2452"> </a></td>
+<td>Escultores, pintores y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2453<a name="CIUO88AC-2453"> </a></td>
+<td>Compositores, músicos y cantantes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2454<a name="CIUO88AC-2454"> </a></td>
+<td>Coreógrafos y bailarines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2455<a name="CIUO88AC-2455"> </a></td>
+<td>Actores y directores de cine, radio, teatro, televisión y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2456<a name="CIUO88AC-2456"> </a></td>
+<td>Publicistas y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;246<a name="CIUO88AC-246"> </a></td>
+<td>Sacerdotes y religiosos de distintas doctrinas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2460<a name="CIUO88AC-2460"> </a></td>
+<td>Sacerdotes y religiosos de distintas doctrinas</td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">3<a name="CIUO88AC-3"> </a></td>
+<td>TÉCNICOS, POSTSECUNDARIOS NO UNIVERSITARIOS Y ASISTENTES</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;31<a name="CIUO88AC-31"> </a></td>
+<td>TÉCNICOS Y POSTSECUNDARIOS NO UNIVERSITARIOS DE LAS CIENCIAS FÍSICAS, QUÍMICAS, LA INGENIERÍA Y AFINES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;311<a name="CIUO88AC-311"> </a></td>
+<td>Técnicos y postsecundarios no universitarios en ciencias físicas, químicas e ingeniería</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3111<a name="CIUO88AC-3111"> </a></td>
+<td>Técnicos y postsecundarios no universitarios en ciencias físicas, químicas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3112<a name="CIUO88AC-3112"> </a></td>
+<td>Técnicos y postsecundarios no universitarios en ingeniería civil, arquitectura, agrimensores y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3113<a name="CIUO88AC-3113"> </a></td>
+<td>Electrotécnicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3114<a name="CIUO88AC-3114"> </a></td>
+<td>Técnicos y postsecundarios no universitarios en electrónica y telecomunicaciones</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3115<a name="CIUO88AC-3115"> </a></td>
+<td>Técnicos y postsecundarios no universitarios en mecánica y construcción mecánica</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3116<a name="CIUO88AC-3116"> </a></td>
+<td>Técnicos y postsecundarios no universitarios en ingeniería  industrial y química industrial</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3117<a name="CIUO88AC-3117"> </a></td>
+<td>Técnicos y postsecundarios no universitarios en ingeniería de minas y metalurgia</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3118<a name="CIUO88AC-3118"> </a></td>
+<td>Delineantes y dibujantes técnicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3119<a name="CIUO88AC-3119"> </a></td>
+<td>Técnicos y postsecundarios no universitarios en ciencias físicas, químicas e ingenierías, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;312<a name="CIUO88AC-312"> </a></td>
+<td>Técnicos en programación y control informáticos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3121<a name="CIUO88AC-3121"> </a></td>
+<td>Analistas de sistemas informáticos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3122<a name="CIUO88AC-3122"> </a></td>
+<td>Técnicos en programación informática</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3123<a name="CIUO88AC-3123"> </a></td>
+<td>Técnicos en control de equipos informáticos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3124<a name="CIUO88AC-3124"> </a></td>
+<td>Técnicos en control de robots industriales</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;313<a name="CIUO88AC-313"> </a></td>
+<td>Operadores de equipos ópticos y electrónicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3131<a name="CIUO88AC-3131"> </a></td>
+<td>Fotógrafos y operadores de equipos de grabación de imagen y sonido</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3132<a name="CIUO88AC-3132"> </a></td>
+<td>Operadores de equipos de radiodifusión, televisión y telecomunicaciones</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3133<a name="CIUO88AC-3133"> </a></td>
+<td>Operadores de aparatos de diagnóstico y tratamiento médicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3139<a name="CIUO88AC-3139"> </a></td>
+<td>Operadores de equipos ópticos y electrónicos, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;314<a name="CIUO88AC-314"> </a></td>
+<td>Técnicos en navegación marítima y aeronáutica</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3141<a name="CIUO88AC-3141"> </a></td>
+<td>Oficiales maquinistas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3142<a name="CIUO88AC-3142"> </a></td>
+<td>Capitanes, oficiales de cubierta y prácticos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3143<a name="CIUO88AC-3143"> </a></td>
+<td>Pilotos de aviación y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3144<a name="CIUO88AC-3144"> </a></td>
+<td>Controladores de tráfico aéreo y marítimo</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3145<a name="CIUO88AC-3145"> </a></td>
+<td>Técnicos en seguridad aeronáutica</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;315<a name="CIUO88AC-315"> </a></td>
+<td>Inspectores de obras, seguridad y salud y control de calidad</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3151<a name="CIUO88AC-3151"> </a></td>
+<td>Inspectores de edificios y de prevención e investigación de incendios</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3152<a name="CIUO88AC-3152"> </a></td>
+<td>Inspectores de seguridad y salud y control de calidad</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;32<a name="CIUO88AC-32"> </a></td>
+<td>TÉCNICOS Y POSTSECUNDARIOS NO UNIVERSITARIOS DE LAS CIENCIAS BIOLÓGICAS, LA MEDICINA Y LA SALUD</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;321<a name="CIUO88AC-321"> </a></td>
+<td>Técnicos y postsecundarios no universitarios en ciencias biológicas, agronomía, zootecnia y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3211<a name="CIUO88AC-3211"> </a></td>
+<td>Técnicos en ciencias biológicas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3212<a name="CIUO88AC-3212"> </a></td>
+<td>Técnicos en agronomía, zootecnia y silvicultura</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;322<a name="CIUO88AC-322"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes de la medicina moderna y la salud (excepto el personal de partería)</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3221<a name="CIUO88AC-3221"> </a></td>
+<td>Practicantes y asistentes médicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3222<a name="CIUO88AC-3222"> </a></td>
+<td>Higienistas y promotores de salud</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3223<a name="CIUO88AC-3223"> </a></td>
+<td>Técnicos en optometría y ópticos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3224<a name="CIUO88AC-3224"> </a></td>
+<td>Técnicos e higienistas dentales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3225<a name="CIUO88AC-3225"> </a></td>
+<td>Técnicos terapeutas, quiroprácticos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3226<a name="CIUO88AC-3226"> </a></td>
+<td>Técnicos y asistentes veterinarios</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3227<a name="CIUO88AC-3227"> </a></td>
+<td>Técnicos y asistentes en farmacia</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3229<a name="CIUO88AC-3229"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes de la medicina moderna y la salud (excepto el personal de partería), no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;323<a name="CIUO88AC-323"> </a></td>
+<td>Practicantes de la medicina tradicional y curanderos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3231<a name="CIUO88AC-3231"> </a></td>
+<td>Practicantes de la medicina tradicional</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3232<a name="CIUO88AC-3232"> </a></td>
+<td>Curanderos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3233<a name="CIUO88AC-3233"> </a></td>
+<td>Parteras</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;33<a name="CIUO88AC-33"> </a></td>
+<td>ASISTENTES DE ENSEÑANZA E INSTRUCTORES DE EDUCACIÓN FORMAL, ESPECIAL Y VOCACIONAL</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;331<a name="CIUO88AC-331"> </a></td>
+<td>Asistentes de enseñanza en educación formal (superior, media, básica y preescolar)</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3311<a name="CIUO88AC-3311"> </a></td>
+<td>Asistentes de enseñanza en educación  superior, secundaria y primaria</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3312<a name="CIUO88AC-3312"> </a></td>
+<td>Asistentes de enseñanza en educación preescolar</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;332<a name="CIUO88AC-332"> </a></td>
+<td>Asistentes de educación especial</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3320<a name="CIUO88AC-3320"> </a></td>
+<td>Asistentes de educación especial</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;333<a name="CIUO88AC-333"> </a></td>
+<td>Instructores de educación no formal, vocacional y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3331<a name="CIUO88AC-3331"> </a></td>
+<td>Instructores de educación vocacional artística y técnica</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3332<a name="CIUO88AC-3332"> </a></td>
+<td>Instructores de educación vocacional artesanal</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3333<a name="CIUO88AC-3333"> </a></td>
+<td>Instructores medios de transporte y afines</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;34<a name="CIUO88AC-34"> </a></td>
+<td>OTROS TÉCNICOS, POSTSECUNDARIOS NO UNIVERSITARIOS Y ASISTENTES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;341<a name="CIUO88AC-341"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes en operaciones comerciales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3411<a name="CIUO88AC-3411"> </a></td>
+<td>Agentes de seguros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3412<a name="CIUO88AC-3412"> </a></td>
+<td>Agentes inmobiliarios</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3413<a name="CIUO88AC-3413"> </a></td>
+<td>Agentes de viajes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3414<a name="CIUO88AC-3414"> </a></td>
+<td>Representantes comerciales y técnicos de ventas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3415<a name="CIUO88AC-3415"> </a></td>
+<td>Compradores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3416<a name="CIUO88AC-3416"> </a></td>
+<td>Tasadores y subastadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3419<a name="CIUO88AC-3419"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes en operaciones comerciales, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;342<a name="CIUO88AC-342"> </a></td>
+<td>Agentes comerciales y corredores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3421<a name="CIUO88AC-3421"> </a></td>
+<td>Agentes de compras, intermediarios y consignatarios</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3422<a name="CIUO88AC-3422"> </a></td>
+<td>Asistentes de comercio exterior</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3423<a name="CIUO88AC-3423"> </a></td>
+<td>Agentes públicos y privados de colocación y contratistas de mano de obra</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3429<a name="CIUO88AC-3429"> </a></td>
+<td>Agentes comerciales y corredores, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;343<a name="CIUO88AC-343"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes de servicios de administración</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3431<a name="CIUO88AC-3431"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes de servicios administrativos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3432<a name="CIUO88AC-3432"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes del derecho y servicios legales y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3433<a name="CIUO88AC-3433"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes de servicios financieros, contables y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3434<a name="CIUO88AC-3434"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes de servicios estadísticos, matemáticos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3439<a name="CIUO88AC-3439"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes de servicios de administración, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;344<a name="CIUO88AC-344"> </a></td>
+<td>Agentes de la administración publica en aduanas, impuestos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3441<a name="CIUO88AC-3441"> </a></td>
+<td>Agentes de aduana e inspectores de fronteras</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3442<a name="CIUO88AC-3442"> </a></td>
+<td>Funcionarios del fisco</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3443<a name="CIUO88AC-3443"> </a></td>
+<td>Funcionarios de servicios de seguridad social</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3444<a name="CIUO88AC-3444"> </a></td>
+<td>Funcionarios de servicios de expedición de licencias y permisos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3449<a name="CIUO88AC-3449"> </a></td>
+<td>Agentes de la administración pública en aduanas, impuestos y afines, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;345<a name="CIUO88AC-345"> </a></td>
+<td>Inspectores de policía, detectives y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3450<a name="CIUO88AC-3450"> </a></td>
+<td>Inspectores de policía, detectives y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;346<a name="CIUO88AC-346"> </a></td>
+<td>Asistentes en trabajo social y comunitario</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3460<a name="CIUO88AC-3460"> </a></td>
+<td>Asistentes en trabajo social y comunitario</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;347<a name="CIUO88AC-347"> </a></td>
+<td>Técnicos, postsecundarios no universitarios y asistentes de actividades artísticas, espectáculos y deportes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3471<a name="CIUO88AC-3471"> </a></td>
+<td>Técnicos en diseño y decoradores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3472<a name="CIUO88AC-3472"> </a></td>
+<td>Locutores de radio, televisión y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3473<a name="CIUO88AC-3473"> </a></td>
+<td>Músicos, cantantes y bailarines callejeros, de cabaret y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3474<a name="CIUO88AC-3474"> </a></td>
+<td>Recreadores, payasos, acróbatas, prestidigitadores y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3475<a name="CIUO88AC-3475"> </a></td>
+<td>Atletas, deportistas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3476<a name="CIUO88AC-3476"> </a></td>
+<td>Asistentes de cine, teatro, televisión y artes escénicas</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;348<a name="CIUO88AC-348"> </a></td>
+<td>Auxiliares laicos de los cultos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3480<a name="CIUO88AC-3480"> </a></td>
+<td>Auxiliares laicos de los cultos</td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">4<a name="CIUO88AC-4"> </a></td>
+<td>EMPLEADOS DE OFICINA</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;41<a name="CIUO88AC-41"> </a></td>
+<td>OFICINISTAS</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;411<a name="CIUO88AC-411"> </a></td>
+<td>Secretarios y operadores de máquinas de oficina</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4111<a name="CIUO88AC-4111"> </a></td>
+<td>Mecanógrafos, transcriptores de textos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4112<a name="CIUO88AC-4112"> </a></td>
+<td>Operadores de calculadoras y entrada de datos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4113<a name="CIUO88AC-4113"> </a></td>
+<td>Secretarios(as)</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;412<a name="CIUO88AC-412"> </a></td>
+<td>Auxiliares contables, estadísticos, administrativos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4121<a name="CIUO88AC-4121"> </a></td>
+<td>Auxiliares de contabilidad y cálculo de costos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4122<a name="CIUO88AC-4122"> </a></td>
+<td>Auxiliares de servicios estadísticos y financieros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4123<a name="CIUO88AC-4123"> </a></td>
+<td>Auxiliares administrativos y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;413<a name="CIUO88AC-413"> </a></td>
+<td>Encargados del registro de materiales y de transportes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4131<a name="CIUO88AC-4131"> </a></td>
+<td>Encargados de control de abastecimientos e inventario</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4132<a name="CIUO88AC-4132"> </a></td>
+<td>Encargados de servicios de apoyo a la producción</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4133<a name="CIUO88AC-4133"> </a></td>
+<td>Encargados de servicios de transporte</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;414<a name="CIUO88AC-414"> </a></td>
+<td>Empleados de bibliotecas, servicios de correo y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4141<a name="CIUO88AC-4141"> </a></td>
+<td>Empleados de bibliotecas y archivos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4142<a name="CIUO88AC-4142"> </a></td>
+<td>Empleados de servicios de correo</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4143<a name="CIUO88AC-4143"> </a></td>
+<td>Codificadores de datos, correctores de pruebas de imprenta y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4144<a name="CIUO88AC-4144"> </a></td>
+<td>Escribientes públicos y afines</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;42<a name="CIUO88AC-42"> </a></td>
+<td>EMPLEADOS DE TRATO DIRECTO CON EL PÚBLICO</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;421<a name="CIUO88AC-421"> </a></td>
+<td>Cajeros, taquilleros y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4211<a name="CIUO88AC-4211"> </a></td>
+<td>Cajeros y expendedores de billetes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4212<a name="CIUO88AC-4212"> </a></td>
+<td>Taquilleros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4213<a name="CIUO88AC-4213"> </a></td>
+<td>Receptores de apuestas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4214<a name="CIUO88AC-4214"> </a></td>
+<td>Prestamistas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4215<a name="CIUO88AC-4215"> </a></td>
+<td>Cobradores y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;422<a name="CIUO88AC-422"> </a></td>
+<td>Empleados de servicios de información a clientes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4221<a name="CIUO88AC-4221"> </a></td>
+<td>Empleados de servicios de líneas de viajes aéreas, marítimas y terrestres</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4222<a name="CIUO88AC-4222"> </a></td>
+<td>Recepcionistas, empleados de información y servicio al cliente</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4223<a name="CIUO88AC-4223"> </a></td>
+<td>Empleados telefonistas y de servicios de internet</td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">5<a name="CIUO88AC-5"> </a></td>
+<td>TRABAJADORES DE LOS SERVICIOS Y VENDEDORES</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;51<a name="CIUO88AC-51"> </a></td>
+<td>TRABAJADORES DE LOS SERVICIOS PERSONALES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;511<a name="CIUO88AC-511"> </a></td>
+<td>Personal al servicio directo de los pasajeros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5111<a name="CIUO88AC-5111"> </a></td>
+<td>Personal de servicio a pasajeros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5112<a name="CIUO88AC-5112"> </a></td>
+<td>Revisores, guardas y cobradores de los servicios de transporte</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5113<a name="CIUO88AC-5113"> </a></td>
+<td>Guías</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;512<a name="CIUO88AC-512"> </a></td>
+<td>Personal de servicios de restaurantes, alimentos y bebidas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5121<a name="CIUO88AC-5121"> </a></td>
+<td>Cocineros y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5122<a name="CIUO88AC-5122"> </a></td>
+<td>Meseros, taberneros y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;513<a name="CIUO88AC-513"> </a></td>
+<td>Trabajadores de los cuidados personales y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5131<a name="CIUO88AC-5131"> </a></td>
+<td>Niñeras y cuidadoras infantiles</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5132<a name="CIUO88AC-5132"> </a></td>
+<td>Auxiliares de enfermería y odontología</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5139<a name="CIUO88AC-5139"> </a></td>
+<td>Trabajadores de los cuidados personales y afines, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;514<a name="CIUO88AC-514"> </a></td>
+<td>Otros trabajadores de servicios personales a particulares</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5141<a name="CIUO88AC-5141"> </a></td>
+<td>Peluqueros, especialistas en tratamientos de belleza y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5142<a name="CIUO88AC-5142"> </a></td>
+<td>Acompañantes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5143<a name="CIUO88AC-5143"> </a></td>
+<td>Personal de pompas fúnebres y embalsamadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5149<a name="CIUO88AC-5149"> </a></td>
+<td>Otros trabajadores de servicios personales a particulares, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;515<a name="CIUO88AC-515"> </a></td>
+<td>Astrólogos, adivinadores, quirománticos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5150<a name="CIUO88AC-5150"> </a></td>
+<td>Astrólogos, adivinadores, quirománticos y afines</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;52<a name="CIUO88AC-52"> </a></td>
+<td>PERSONAL DE LOS SERVICIOS DE PROTECCIÓN Y SEGURIDAD</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;521<a name="CIUO88AC-521"> </a></td>
+<td>Personal de los servicios de protección y seguridad</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5211<a name="CIUO88AC-5211"> </a></td>
+<td>Bomberos y rescatistas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5212<a name="CIUO88AC-5212"> </a></td>
+<td>Agentes y policías de transito</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5213<a name="CIUO88AC-5213"> </a></td>
+<td>Guardianes de prisión</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5219<a name="CIUO88AC-5219"> </a></td>
+<td>Personal de los servicios de protección y seguridad, no clasificado bajo otros epígrafes</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;53<a name="CIUO88AC-53"> </a></td>
+<td>MODELOS, VENDEDORES Y DEMOSTRADORES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;531<a name="CIUO88AC-531"> </a></td>
+<td>Modelos de modas, arte y publicidad</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5310<a name="CIUO88AC-5310"> </a></td>
+<td>Modelos de modas, arte y publicidad</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;532<a name="CIUO88AC-532"> </a></td>
+<td>Vendedores y demostradores de tiendas, almacenes y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5320<a name="CIUO88AC-5320"> </a></td>
+<td>Vendedores y demostradores de tiendas, almacenes y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;533<a name="CIUO88AC-533"> </a></td>
+<td>Vendedores en quioscos y puestos fijos de mercado</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5330<a name="CIUO88AC-5330"> </a></td>
+<td>Vendedores en quioscos y puestos fijos de mercado</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;534<a name="CIUO88AC-534"> </a></td>
+<td>Vendedores ambulantes, a domicilio y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5341<a name="CIUO88AC-5341"> </a></td>
+<td>Vendedores ambulantes</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5342<a name="CIUO88AC-5342"> </a></td>
+<td>Vendedores a domicilio y por teléfono</td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">6<a name="CIUO88AC-6"> </a></td>
+<td>AGRICULTORES, TRABAJADORES Y OBREROS AGROPECUARIOS, FORESTALES Y PESQUEROS</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;61<a name="CIUO88AC-61"> </a></td>
+<td>AGRICULTORES Y TRABAJADORES FORESTALES, PECUARIOS Y PESQUEROS</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;611<a name="CIUO88AC-611"> </a></td>
+<td>Agricultores, trabajadores forestales y agropecuarios</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6111<a name="CIUO88AC-6111"> </a></td>
+<td>Agricultores de cultivos transitorios</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6112<a name="CIUO88AC-6112"> </a></td>
+<td>Agricultores de cultivos permanentes (plantaciones de árboles y arbustos)</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6113<a name="CIUO88AC-6113"> </a></td>
+<td>Trabajadores de huertas, invernaderos, viveros y jardines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6114<a name="CIUO88AC-6114"> </a></td>
+<td>Trabajadores forestales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6115<a name="CIUO88AC-6115"> </a></td>
+<td>Trabajadores agropecuarios</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;612<a name="CIUO88AC-612"> </a></td>
+<td>Trabajadores pecuarios, avicultores, criadores de insectos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6121<a name="CIUO88AC-6121"> </a></td>
+<td>Criadores de ganado y trabajadores de la cría de animales domésticos diversos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6122<a name="CIUO88AC-6122"> </a></td>
+<td>Avicultores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6123<a name="CIUO88AC-6123"> </a></td>
+<td>Criadores de insectos, apicultores, sericicultores y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6129<a name="CIUO88AC-6129"> </a></td>
+<td>Trabajadores pecuarios, avicultores, criadores de insectos y afines, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;613<a name="CIUO88AC-613"> </a></td>
+<td>Pescadores, cazadores y tramperos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6131<a name="CIUO88AC-6131"> </a></td>
+<td>Criadores de especies acuáticas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6132<a name="CIUO88AC-6132"> </a></td>
+<td>Pescadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6133<a name="CIUO88AC-6133"> </a></td>
+<td>Cazadores y tramperos</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;62<a name="CIUO88AC-62"> </a></td>
+<td>OBREROS Y PEONES AGROPECUARIOS, FORESTALES, PESQUEROS Y AFINES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;621<a name="CIUO88AC-621"> </a></td>
+<td>Obreros y peones agropecuarios, forestales, pesqueros y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6211<a name="CIUO88AC-6211"> </a></td>
+<td>Obreros y peones agropecuarios de labranza y de invernadero</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6212<a name="CIUO88AC-6212"> </a></td>
+<td>Obreros forestales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6213<a name="CIUO88AC-6213"> </a></td>
+<td>Obreros de pesca, caza y trampa</td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">7<a name="CIUO88AC-7"> </a></td>
+<td>OFICIALES, OPERARIOS, ARTESANOS Y TRABAJADORES DE LA INDUSTRIA MANUFACTURERA, DE LA CONSTRUCCIÓN Y DE LA MINERÍA</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;71<a name="CIUO88AC-71"> </a></td>
+<td>OFICIALES Y OPERARIOS DE LA INDUSTRIA EXTRACTIVA</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;711<a name="CIUO88AC-711"> </a></td>
+<td>Mineros, canteros, pegadores y labrantes de piedra</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7111<a name="CIUO88AC-7111"> </a></td>
+<td>Mineros y canteros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7112<a name="CIUO88AC-7112"> </a></td>
+<td>Pegadores cargas explosivas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7113<a name="CIUO88AC-7113"> </a></td>
+<td>Tronzadores, labrantes y grabadores de piedra</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;72<a name="CIUO88AC-72"> </a></td>
+<td>OFICIALES Y OPERARIOS DE LA CONSTRUCCIÓN</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;721<a name="CIUO88AC-721"> </a></td>
+<td>Oficiales y operarios de la construcción en obra negra y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7211<a name="CIUO88AC-7211"> </a></td>
+<td>Albañiles, mamposteros y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7212<a name="CIUO88AC-7212"> </a></td>
+<td>Operarios en cemento armado, enfoscadores y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7213<a name="CIUO88AC-7213"> </a></td>
+<td>Carpinteros de armar y de blanco</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7219<a name="CIUO88AC-7219"> </a></td>
+<td>Oficiales y operarios de la construcción en obra negra y afines, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;722<a name="CIUO88AC-722"> </a></td>
+<td>Oficiales y operarios de la construcción en trabajos de acabado y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7221<a name="CIUO88AC-7221"> </a></td>
+<td>Techadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7222<a name="CIUO88AC-7222"> </a></td>
+<td>Parqueteros y colocadores de suelos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7223<a name="CIUO88AC-7223"> </a></td>
+<td>Instaladores de material aislante y de insonorización</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7224<a name="CIUO88AC-7224"> </a></td>
+<td>Cristaleros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7225<a name="CIUO88AC-7225"> </a></td>
+<td>Fontaneros e instaladores de tuberías</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7226<a name="CIUO88AC-7226"> </a></td>
+<td>Electricistas de obras y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;723<a name="CIUO88AC-723"> </a></td>
+<td>Revocadores, pintores, limpiadores de fachada y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7231<a name="CIUO88AC-7231"> </a></td>
+<td>Revocadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7232<a name="CIUO88AC-7232"> </a></td>
+<td>Pintores, empapeladores y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7233<a name="CIUO88AC-7233"> </a></td>
+<td>Limpiadores de fachadas y deshollinadores</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;73<a name="CIUO88AC-73"> </a></td>
+<td>OPERARIOS DE LA METALURGIA Y AFINES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;731<a name="CIUO88AC-731"> </a></td>
+<td>Moldeadores, soldadores, chapistas, caldereros, montadores de estructuras metálicas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7311<a name="CIUO88AC-7311"> </a></td>
+<td>Moldeadores y macheros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7312<a name="CIUO88AC-7312"> </a></td>
+<td>Soldadores y oxicortadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7313<a name="CIUO88AC-7313"> </a></td>
+<td>Chapistas y caldereros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7314<a name="CIUO88AC-7314"> </a></td>
+<td>Montadores de estructuras metálicas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7315<a name="CIUO88AC-7315"> </a></td>
+<td>Aparejadores y empalmadores de cables</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7316<a name="CIUO88AC-7316"> </a></td>
+<td>Pintores,  barnizadores y enlacadores de artículos metálicos y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;732<a name="CIUO88AC-732"> </a></td>
+<td>Herreros, herramentistas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7321<a name="CIUO88AC-7321"> </a></td>
+<td>Herreros y forjadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7322<a name="CIUO88AC-7322"> </a></td>
+<td>Herramentistas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7323<a name="CIUO88AC-7323"> </a></td>
+<td>Pulidores de metales y afiladores de herramientas</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;74<a name="CIUO88AC-74"> </a></td>
+<td>MECÁNICOS Y AJUSTADORES DE MAQUINAS Y EQUIPOS</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;741<a name="CIUO88AC-741"> </a></td>
+<td>Mecánicos y ajustadores de máquinas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7411<a name="CIUO88AC-7411"> </a></td>
+<td>Mecánicos y ajustadores de vehículos de motor</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7412<a name="CIUO88AC-7412"> </a></td>
+<td>Mecánicos y ajustadores de motores de avión</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7413<a name="CIUO88AC-7413"> </a></td>
+<td>Mecánicos y ajustadores de máquinas agrícolas e industriales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7414<a name="CIUO88AC-7414"> </a></td>
+<td>Mecánicos y ajustadores de máquinas herramientas</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;742<a name="CIUO88AC-742"> </a></td>
+<td>Mecánicos y ajustadores de equipos eléctricos y electrónicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7421<a name="CIUO88AC-7421"> </a></td>
+<td>Mecánicos y ajustadores eléctricos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7422<a name="CIUO88AC-7422"> </a></td>
+<td>Mecánicos, reparadores y ajustadores de aparatos electrónicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7423<a name="CIUO88AC-7423"> </a></td>
+<td>Instaladores y reparadores de telégrafos, teléfonos y líneas electricas</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;75<a name="CIUO88AC-75"> </a></td>
+<td>MECÁNICOS DE PRECISIÓN, OPERARIOS DE LAS ARTES GRAFICAS Y AFINES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;751<a name="CIUO88AC-751"> </a></td>
+<td>Mecánicos de precisión en metales y materiales similares</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7511<a name="CIUO88AC-7511"> </a></td>
+<td>Mecánicos y reparadores de instrumentos de precisión</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7512<a name="CIUO88AC-7512"> </a></td>
+<td>Fabricantes y afinadores de instrumentos musicales</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;752<a name="CIUO88AC-752"> </a></td>
+<td>Oficiales y operarios de las artes graficas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7521<a name="CIUO88AC-7521"> </a></td>
+<td>Cajistas, tipógrafos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7522<a name="CIUO88AC-7522"> </a></td>
+<td>Estereotipistas y galvanotipistas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7523<a name="CIUO88AC-7523"> </a></td>
+<td>Grabadores de imprenta y fotograbadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7524<a name="CIUO88AC-7524"> </a></td>
+<td>Operarios de la fotografía y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7525<a name="CIUO88AC-7525"> </a></td>
+<td>Encuadernadores y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7526<a name="CIUO88AC-7526"> </a></td>
+<td>Impresores de sericigrafía y estampadores a la plancha y en textiles</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;76<a name="CIUO88AC-76"> </a></td>
+<td>ARTESANOS</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;761<a name="CIUO88AC-761"> </a></td>
+<td>Alfareros, operarios de cristalerías y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7611<a name="CIUO88AC-7611"> </a></td>
+<td>Alfareros y afines (barro, arcilla y abrasivos)</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7612<a name="CIUO88AC-7612"> </a></td>
+<td>Sopladores, modeladores, laminadores, cortadores y pulidores de vidrio</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7613<a name="CIUO88AC-7613"> </a></td>
+<td>Grabadores de vidrio</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7614<a name="CIUO88AC-7614"> </a></td>
+<td>Pintores decoradores de vidrio, cerámica y otros materiales</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;762<a name="CIUO88AC-762"> </a></td>
+<td>Artesanos de la madera</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7621<a name="CIUO88AC-7621"> </a></td>
+<td>Cesteros, bruceros y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7622<a name="CIUO88AC-7622"> </a></td>
+<td>Artesanos de la madera y materiales similares</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;763<a name="CIUO88AC-763"> </a></td>
+<td>Artesanos de los tejidos y bordadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7631<a name="CIUO88AC-7631"> </a></td>
+<td>Artesanos de los tejidos, el cuero y materiales similares</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7632<a name="CIUO88AC-7632"> </a></td>
+<td>Bordadores y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;764<a name="CIUO88AC-764"> </a></td>
+<td>Otros artesanos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7641<a name="CIUO88AC-7641"> </a></td>
+<td>Joyeros, orfebres y plateros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7642<a name="CIUO88AC-7642"> </a></td>
+<td>Floristas y arreglistas florales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7649<a name="CIUO88AC-7649"> </a></td>
+<td>Otros artesanos, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;77<a name="CIUO88AC-77"> </a></td>
+<td>OPERARIOS DE ALIMENTOS, TEXTILES, PIELES, MADERAS Y AFINES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;771<a name="CIUO88AC-771"> </a></td>
+<td>Operarios del procesamiento de alimentos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7711<a name="CIUO88AC-7711"> </a></td>
+<td>Carniceros, pescaderos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7712<a name="CIUO88AC-7712"> </a></td>
+<td>Panaderos, pasteleros y confiteros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7713<a name="CIUO88AC-7713"> </a></td>
+<td>Operarios de la elaboración de productos lácteos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7714<a name="CIUO88AC-7714"> </a></td>
+<td>Operarios de la conservación de frutas, legumbres, verduras y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7715<a name="CIUO88AC-7715"> </a></td>
+<td>Catadores y clasificadores de alimentos y bebidas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7716<a name="CIUO88AC-7716"> </a></td>
+<td>Preparadores y elaboradores de tabaco y sus productos</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;772<a name="CIUO88AC-772"> </a></td>
+<td>Operarios de los textiles y de la confección y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7721<a name="CIUO88AC-7721"> </a></td>
+<td>Preparadores de fibras</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7722<a name="CIUO88AC-7722"> </a></td>
+<td>Tejedores con telares o de tejidos de punto y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7723<a name="CIUO88AC-7723"> </a></td>
+<td>Sastres, modistos costureros, sombrereros y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7724<a name="CIUO88AC-7724"> </a></td>
+<td>Peleteros y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7725<a name="CIUO88AC-7725"> </a></td>
+<td>Tapiceros, colchoneros y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;773<a name="CIUO88AC-773"> </a></td>
+<td>Operarios de pieles, cuero y calzado</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7731<a name="CIUO88AC-7731"> </a></td>
+<td>Apelambradores, pellejeros y curtidores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7732<a name="CIUO88AC-7732"> </a></td>
+<td>Zapateros y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;774<a name="CIUO88AC-774"> </a></td>
+<td>Operarios de la madera</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7741<a name="CIUO88AC-7741"> </a></td>
+<td>Operarios del tratamiento de la madera</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7742<a name="CIUO88AC-7742"> </a></td>
+<td>Ebanistas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7743<a name="CIUO88AC-7743"> </a></td>
+<td>Ajustadores y operadores de máquinas de labrar madera</td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">8<a name="CIUO88AC-8"> </a></td>
+<td>OPERADORES DE INSTALACIONES, DE MÁQUINAS Y ENSAMBLADORES</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;81<a name="CIUO88AC-81"> </a></td>
+<td>OPERADORES DE INSTALACIONES FIJAS Y AFINES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;811<a name="CIUO88AC-811"> </a></td>
+<td>Operadores de instalaciones mineras y de extracción y procesamiento de minerales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8111<a name="CIUO88AC-8111"> </a></td>
+<td>Operadores de instalaciones mineras</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8112<a name="CIUO88AC-8112"> </a></td>
+<td>Operadores de instalaciones de procesamiento de minerales y rocas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8113<a name="CIUO88AC-8113"> </a></td>
+<td>Perforadores y sondistas de pozos y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;812<a name="CIUO88AC-812"> </a></td>
+<td>Operadores de instalaciones de procesamiento de metales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8121<a name="CIUO88AC-8121"> </a></td>
+<td>Operadores de hornos de minerales y de hornos de primera fusión de metales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8122<a name="CIUO88AC-8122"> </a></td>
+<td>Operadores de hornos de segunda fusión, máquinas de colar y moldear metales y trenes de laminación</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8123<a name="CIUO88AC-8123"> </a></td>
+<td>Operadores de instalaciones de tratamiento térmico de metales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8124<a name="CIUO88AC-8124"> </a></td>
+<td>Operadores de máquinas trefiladoras y estiradoras de metales</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;813<a name="CIUO88AC-813"> </a></td>
+<td>Operadores de instalaciones de vidriería, cerámica y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8131<a name="CIUO88AC-8131"> </a></td>
+<td>Operadores de mezcladoras, de hornos de vidriería  y máquinas afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8132<a name="CIUO88AC-8132"> </a></td>
+<td>Operadores de mezcladoras, de  hornos de cerámica y máqinas afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8139<a name="CIUO88AC-8139"> </a></td>
+<td>Operadores de instalaciones de vidriería, cerámica y afines, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;814<a name="CIUO88AC-814"> </a></td>
+<td>Operadores de instalaciones de procesamiento de la madera y de la fabricación de papel</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8141<a name="CIUO88AC-8141"> </a></td>
+<td>Operadores de instalaciones de procesamiento de la madera</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8142<a name="CIUO88AC-8142"> </a></td>
+<td>Operadores de instalaciones para la preparación de pasta o pulpa de papel</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8143<a name="CIUO88AC-8143"> </a></td>
+<td>Operadores de instalaciones para la fabricación de papel</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;815<a name="CIUO88AC-815"> </a></td>
+<td>Operadores de instalaciones de tratamientos químicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8151<a name="CIUO88AC-8151"> </a></td>
+<td>Operadores de instalaciones quebrantadoras, trituradoras y mezcladoras de sustancias químicas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8152<a name="CIUO88AC-8152"> </a></td>
+<td>Operadores de instalaciones de tratamiento químico térmico</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8153<a name="CIUO88AC-8153"> </a></td>
+<td>Operadores de equipos de filtración y separación de sustancias químicas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8154<a name="CIUO88AC-8154"> </a></td>
+<td>Operadores de equipos de destilación y de reacción química (excepto petróleo y gas natural)</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8155<a name="CIUO88AC-8155"> </a></td>
+<td>Operadores de instalaciones de refinación de petróleo y gas natural</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8159<a name="CIUO88AC-8159"> </a></td>
+<td>Operadores de instalaciones de tratamientos químicos, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;816<a name="CIUO88AC-816"> </a></td>
+<td>Operadores de instalaciones de producción de energía, incineradores, refrigeración  y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8161<a name="CIUO88AC-8161"> </a></td>
+<td>Operadores de instalaciones de producción de energía</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8162<a name="CIUO88AC-8162"> </a></td>
+<td>Operadores de máquinas de vapor y calderas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8163<a name="CIUO88AC-8163"> </a></td>
+<td>Operadores de incineradores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8164<a name="CIUO88AC-8164"> </a></td>
+<td>Operadores de instalaciones de tratamiento de agua y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8165<a name="CIUO88AC-8165"> </a></td>
+<td>Operadores de instalaciones de refrigeración, calefacción y ventilación</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;817<a name="CIUO88AC-817"> </a></td>
+<td>Operadores de cadenas de montaje automatizadas, instalaciones mecánicas y de robots industriales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8170<a name="CIUO88AC-8170"> </a></td>
+<td>Operadores de cadenas de montaje automatizadas e instalaciones mecánicas y de robots industriales</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;82<a name="CIUO88AC-82"> </a></td>
+<td>OPERADORES DE MÁQUINAS Y ENSAMBLADORES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;821<a name="CIUO88AC-821"> </a></td>
+<td>Operadores de máquinas para trabajar metales y productos minerales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8211<a name="CIUO88AC-8211"> </a></td>
+<td>Operadores de máquinas herramientas y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8212<a name="CIUO88AC-8212"> </a></td>
+<td>Operadores de máquinas para fabricar productos de cemento y otros productos minerales</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;822<a name="CIUO88AC-822"> </a></td>
+<td>Operadores de máquinas para fabricar productos químicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8221<a name="CIUO88AC-8221"> </a></td>
+<td>Operadores de máquinas para fabricar productos farmacéuticos y cosméticos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8222<a name="CIUO88AC-8222"> </a></td>
+<td>Operadores de máquinas para fabricar municiones y explosivos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8223<a name="CIUO88AC-8223"> </a></td>
+<td>Operadores de máquinas pulidoras, galvanizadoras y recubridoras de metales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8229<a name="CIUO88AC-8229"> </a></td>
+<td>Operadores de máquinas para fabricar productos químicos, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;823<a name="CIUO88AC-823"> </a></td>
+<td>Operadores de máquinas para fabricar productos de caucho y de plástico</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8231<a name="CIUO88AC-8231"> </a></td>
+<td>Operadores de máquinas para fabricar productos de caucho</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8232<a name="CIUO88AC-8232"> </a></td>
+<td>Operadores de máquinas para fabricar productos de plástico</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;824<a name="CIUO88AC-824"> </a></td>
+<td>Operadores de máquinas para fabricar productos de madera</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8240<a name="CIUO88AC-8240"> </a></td>
+<td>Operadores de máquinas para fabricar productos de madera</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;825<a name="CIUO88AC-825"> </a></td>
+<td>Operadores de máquinas de imprenta, encuadernación y fabricación de productos de papel</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8251<a name="CIUO88AC-8251"> </a></td>
+<td>Operadores de máquinas de imprenta, reproducción fotográfica y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8252<a name="CIUO88AC-8252"> </a></td>
+<td>Operadores de máquinas de encuadernación</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8253<a name="CIUO88AC-8253"> </a></td>
+<td>Operadores de máquinas para fabricar productos de papel y afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;826<a name="CIUO88AC-826"> </a></td>
+<td>Operadores de máquinas para fabricar productos textiles y artículos de piel y cuero</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8261<a name="CIUO88AC-8261"> </a></td>
+<td>Operadores de máquinas de preparación de fibras, hilado y devanado</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8262<a name="CIUO88AC-8262"> </a></td>
+<td>Operadores de telares y otras máquinas tejedoras</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8263<a name="CIUO88AC-8263"> </a></td>
+<td>Operadores de máquinas para coser</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8264<a name="CIUO88AC-8264"> </a></td>
+<td>Operadores de máquinas de blanqueo, teñido y tintura</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8265<a name="CIUO88AC-8265"> </a></td>
+<td>Operadores de máquinas de tratamiento de pieles y cueros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8266<a name="CIUO88AC-8266"> </a></td>
+<td>Operadores de máquinas para la fabricación de calzado y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8267<a name="CIUO88AC-8267"> </a></td>
+<td>Patronistas, cortadores de tela, cuero y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8269<a name="CIUO88AC-8269"> </a></td>
+<td>Operadores de máquinas para fabricar productos textiles y artículos de piel y cuero, no clasificados bajo otros epígrafes</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;827<a name="CIUO88AC-827"> </a></td>
+<td>Operadores de máquinas para elaborar o procesar alimentos y productos afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8271<a name="CIUO88AC-8271"> </a></td>
+<td>Operadores de máquinas para procesar carne, pescado y mariscos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8272<a name="CIUO88AC-8272"> </a></td>
+<td>Operadores de máquinas para elaborar productos lácteos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8273<a name="CIUO88AC-8273"> </a></td>
+<td>Operadores de máquinas para moler cereales y especias</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8274<a name="CIUO88AC-8274"> </a></td>
+<td>Operadores de máquinas para procesar cereales, productos de panadería, repostería y confitería</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8275<a name="CIUO88AC-8275"> </a></td>
+<td>Operadores de máquinas para procesar frutos húmedos, secos y hortalizas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8276<a name="CIUO88AC-8276"> </a></td>
+<td>Operadores de máquinas para fabricar azúcares</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8277<a name="CIUO88AC-8277"> </a></td>
+<td>Operadores de máquinas para elaborar té, café y cacao</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8278<a name="CIUO88AC-8278"> </a></td>
+<td>Operadores de máquinas para elaborar cerveza, vinos y otras bebidas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8279<a name="CIUO88AC-8279"> </a></td>
+<td>Operadores de máquinas para elaborar productos del tabaco</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;828<a name="CIUO88AC-828"> </a></td>
+<td>Ensambladores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8281<a name="CIUO88AC-8281"> </a></td>
+<td>Ensambladores de mecanismos y elementos mecánicos de máquinas</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8282<a name="CIUO88AC-8282"> </a></td>
+<td>Ensambladores de equipos eléctricos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8283<a name="CIUO88AC-8283"> </a></td>
+<td>Ensambladores de equipos electrónicos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8284<a name="CIUO88AC-8284"> </a></td>
+<td>Ensambladores de productos metálicos, de caucho y plástico</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8285<a name="CIUO88AC-8285"> </a></td>
+<td>Ensambladores de productos de madera y materiales afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8286<a name="CIUO88AC-8286"> </a></td>
+<td>Ensambladores de productos de cartón, textiles y materiales afines</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;829<a name="CIUO88AC-829"> </a></td>
+<td>Otros operadores de máquinas y ensambladores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8290<a name="CIUO88AC-8290"> </a></td>
+<td>Otros operadores de máquinas y ensambladores</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;83<a name="CIUO88AC-83"> </a></td>
+<td>CONDUCTORES DE VEHÍCULOS Y OPERADORES DE EQUIPOS PESADOS MÓVILES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;831<a name="CIUO88AC-831"> </a></td>
+<td>Maquinistas de vehículos por riel y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8311<a name="CIUO88AC-8311"> </a></td>
+<td>Maquinistas de vehículos por riel</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8312<a name="CIUO88AC-8312"> </a></td>
+<td>Guardafrenos, guardagujas y agentes de maniobras</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;832<a name="CIUO88AC-832"> </a></td>
+<td>Conductores de vehículos de motor</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8321<a name="CIUO88AC-8321"> </a></td>
+<td>Conductores de camionetas y vehículos livianos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8322<a name="CIUO88AC-8322"> </a></td>
+<td>Conductores de taxis</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8323<a name="CIUO88AC-8323"> </a></td>
+<td>Conductores de buses, microbuses y colectivos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8324<a name="CIUO88AC-8324"> </a></td>
+<td>Conductores de camiones y vehículos pesados</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;833<a name="CIUO88AC-833"> </a></td>
+<td>Operadores de maquinaria agrícola móvil y de otras máquinas móviles</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8331<a name="CIUO88AC-8331"> </a></td>
+<td>Operadores de maquinaria agrícola y forestal motorizada</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8332<a name="CIUO88AC-8332"> </a></td>
+<td>Operadores de máquinas de movimiento de tierras, construcción vías y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8333<a name="CIUO88AC-8333"> </a></td>
+<td>Operadores de grúas, de aparatos elevadores y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8334<a name="CIUO88AC-8334"> </a></td>
+<td>Operadores de carretillas elevadoras</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;834<a name="CIUO88AC-834"> </a></td>
+<td>Marineros de cubierta y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8340<a name="CIUO88AC-8340"> </a></td>
+<td>Marineros de cubierta y afines</td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">9<a name="CIUO88AC-9"> </a></td>
+<td>TRABAJADORES NO CALIFICADOS</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;91<a name="CIUO88AC-91"> </a></td>
+<td>TRABAJADORES NO CALIFICADOS DE SERVICIOS (EXCEPTO EL PERSONAL DOMÉSTICO Y AFINES)</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;911<a name="CIUO88AC-911"> </a></td>
+<td>Ayudantes de mecánica</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9111<a name="CIUO88AC-9111"> </a></td>
+<td>Ayudante de taller, mecánica, vehículos de motor y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9112<a name="CIUO88AC-9112"> </a></td>
+<td>Ayudantes en reparación y mecánica en general (excepto vehículos de motor)</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;912<a name="CIUO88AC-912"> </a></td>
+<td>Limpiabotas y otros trabajadores callejeros</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9120<a name="CIUO88AC-9120"> </a></td>
+<td>Limpiabotas y otros trabajadores callejeros</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;913<a name="CIUO88AC-913"> </a></td>
+<td>Mensajeros, porteros, conserjes, vigilantes y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9131<a name="CIUO88AC-9131"> </a></td>
+<td>Mensajeros, porteadores y repartidores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9132<a name="CIUO88AC-9132"> </a></td>
+<td>Porteros , conserjes y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9133<a name="CIUO88AC-9133"> </a></td>
+<td>Vigilantes y celadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9134<a name="CIUO88AC-9134"> </a></td>
+<td>Recolectores y surtidores de aparatos automáticos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9135<a name="CIUO88AC-9135"> </a></td>
+<td>Lectores de medidores</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;914<a name="CIUO88AC-914"> </a></td>
+<td>Recolectores de basura y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9141<a name="CIUO88AC-9141"> </a></td>
+<td>Recolectores de basura</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9142<a name="CIUO88AC-9142"> </a></td>
+<td>Barrenderos y afines</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9143<a name="CIUO88AC-9143"> </a></td>
+<td>Recolectores de material reciclable</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;92<a name="CIUO88AC-92"> </a></td>
+<td>PERSONAL DOMÉSTICO, ASEADORES, LAVANDEROS, PLANCHADORES Y AFINES</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;921<a name="CIUO88AC-921"> </a></td>
+<td>Personal doméstico</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9210<a name="CIUO88AC-9210"> </a></td>
+<td>Personal doméstico</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;922<a name="CIUO88AC-922"> </a></td>
+<td>Aseadores, lavanderos y planchadores</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9221<a name="CIUO88AC-9221"> </a></td>
+<td>Aseadores y fumigadores de oficinas, hoteles y otros establecimientos</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9222<a name="CIUO88AC-9222"> </a></td>
+<td>Lavanderos y planchadores manuales</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9223<a name="CIUO88AC-9223"> </a></td>
+<td>Lavadores de vehículos, ventanas y afines</td></tr>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;93<a name="CIUO88AC-93"> </a></td>
+<td>OBREROS DE LA MINERÍA, LA CONSTRUCCIÓN, LA INDUSTRIA MANUFACTURERA Y EL TRANSPORTE</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;931<a name="CIUO88AC-931"> </a></td>
+<td>Obreros de la minería y la construcción</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9311<a name="CIUO88AC-9311"> </a></td>
+<td>Obreros de minas y canteras</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9312<a name="CIUO88AC-9312"> </a></td>
+<td>Obreros de obras públicas y mantenimiento: carreteras, presas y obras similares</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9313<a name="CIUO88AC-9313"> </a></td>
+<td>Obreros de la construcción de edificios</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;932<a name="CIUO88AC-932"> </a></td>
+<td>Obreros de la industria manufacturera</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9321<a name="CIUO88AC-9321"> </a></td>
+<td>Obreros de ensamble</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9322<a name="CIUO88AC-9322"> </a></td>
+<td>Embaladores manuales y otros obreros de la industria manufacturera</td></tr>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;933<a name="CIUO88AC-933"> </a></td>
+<td>Obreros del transporte</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9331<a name="CIUO88AC-9331"> </a></td>
+<td>Conductores de vehículos accionados a pedal o a brazo</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9332<a name="CIUO88AC-9332"> </a></td>
+<td>Conductores de vehículos de tracción animal</td></tr>
+<tr><td>4</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9333<a name="CIUO88AC-9333"> </a></td>
+<td>Obreros de carga</td></tr></table></div>
+
+  <hr/>
+  <p>
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology">Descripción de los cuadros anteriores</a>.
+  </p>
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://medicinaprepagada.coomeva.com.co/">Coomeva Medicina Prepagada</a>.  
+          Paquete salud.coomeva#0.1.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generado 
+  <span title="2026-12-07 08:51:00 -0500">
+    2026-12-07
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Enlaces: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Tabla de contenidos</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Informe de control de calidad</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

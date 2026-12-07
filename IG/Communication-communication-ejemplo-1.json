@@ -1,0 +1,26 @@
+{
+  "resourceType" : "Communication",
+  "id" : "communication-ejemplo-1",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/communication-coomeva"]
+  },
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: Comunicación communication-ejemplo-1</b></p><a name=\"communication-ejemplo-1\"> </a><a name=\"hccommunication-ejemplo-1\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-communication-coomeva.html\">Comunicación clínica - Coomeva</a></p></div><p><b>status</b>: Completed</p><p><b>subject</b>: <a href=\"Patient-patient-ejemplo-1.html\">Ana Ejemplo Prueba (official) Female, DoB: 1980-06-15 ( Cédula ciudadanía)</a></p><p><b>about</b>: <a href=\"DetectedIssue-detected-issue-ejemplo-1.html\">DetectedIssue </a></p><p><b>sent</b>: 2026-12-01 10:00:00-0500</p><p><b>recipient</b>: <a href=\"Practitioner-practitioner-ejemplo-1.html\">Practitioner Ana Ejemplo Prueba (official)</a></p><h3>Payloads</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Content[x]</b></td></tr><tr><td style=\"display: none\">*</td><td>Aviso sintético de medición disponible para revisión.</td></tr></table></div>"
+  },
+  "status" : "completed",
+  "subject" : {
+    "reference" : "Patient/patient-ejemplo-1"
+  },
+  "about" : [{
+    "reference" : "DetectedIssue/detected-issue-ejemplo-1"
+  }],
+  "sent" : "2026-12-01T10:00:00-05:00",
+  "recipient" : [{
+    "reference" : "Practitioner/practitioner-ejemplo-1"
+  }],
+  "payload" : [{
+    "contentString" : "Aviso sintético de medición disponible para revisión."
+  }]
+}

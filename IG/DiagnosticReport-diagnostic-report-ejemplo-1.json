@@ -1,0 +1,37 @@
+{
+  "resourceType" : "DiagnosticReport",
+  "id" : "diagnostic-report-ejemplo-1",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/diagnostic-report-coomeva"]
+  },
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: InformeDiagnostico diagnostic-report-ejemplo-1</b></p><a name=\"diagnostic-report-ejemplo-1\"> </a><a name=\"hcdiagnostic-report-ejemplo-1\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-diagnostic-report-coomeva.html\">Informe diagnóstico - Coomeva</a></p></div><h2><span title=\"Codes:{http://loinc.org 11502-2}\">Reporte de laboratorio: Paciente:Punto temporal:Tipo:Documento:</span> </h2><table class=\"grid\"><tr><td>Subject</td><td>Ana Ejemplo Prueba (official) Female, DoB: 1980-06-15 ( Cédula ciudadanía)</td></tr><tr><td>Relevant Time</td><td>2026-12-01 09:00:00-0500</td></tr><tr><td>Reported</td><td>2026-12-01 09:40:00-0500</td></tr><tr><td>Performer</td><td> <a href=\"Organization-organization-provider-ejemplo-1.html\">Organization IPS Ejemplo 1</a></td></tr><tr><td>Identifier</td><td> <code>https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/report</code>/diagnostic-report-coomeva-001</td></tr></table><p><b>Report Details</b></p><table class=\"grid\"><tr><td><b>Code</b></td><td><b>Value</b></td><td><b>Reference Range</b></td><td><b>Flags</b></td><td><b>Relevant Time</b></td><td><b>Reported</b></td></tr><tr><td><a href=\"Observation-observation-laboratory-ejemplo-1.html\"><span title=\"Codes:{http://loinc.org 2339-0}\">Glucosa en sangre</span></a></td><td>95 mg/dL<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemg/dL = 'mg/dL')</span></td><td>70 mg/dL<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemg/dL = 'mg/dL')</span> - 100 mg/dL<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemg/dL = 'mg/dL')</span></td><td>Final</td><td>2026-12-01 09:10:00-0500</td><td>2026-12-01 09:30:00-0500</td></tr></table></div>"
+  },
+  "identifier" : [{
+    "system" : "https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/report",
+    "value" : "diagnostic-report-coomeva-001"
+  }],
+  "basedOn" : [{
+    "reference" : "ServiceRequest/service-request-ejemplo-1"
+  }],
+  "status" : "final",
+  "code" : {
+    "coding" : [{
+      "system" : "http://loinc.org",
+      "code" : "11502-2"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/patient-ejemplo-1"
+  },
+  "effectiveDateTime" : "2026-12-01T09:00:00-05:00",
+  "issued" : "2026-12-01T09:40:00-05:00",
+  "performer" : [{
+    "reference" : "Organization/organization-provider-ejemplo-1"
+  }],
+  "result" : [{
+    "reference" : "Observation/observation-laboratory-ejemplo-1"
+  }]
+}

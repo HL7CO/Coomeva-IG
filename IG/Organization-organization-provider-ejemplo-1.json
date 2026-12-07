@@ -1,0 +1,26 @@
+{
+  "resourceType" : "Organization",
+  "id" : "organization-provider-ejemplo-1",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/organization-provider-coomeva"]
+  },
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: Organización organization-provider-ejemplo-1</b></p><a name=\"organization-provider-ejemplo-1\"> </a><a name=\"hcorganization-provider-ejemplo-1\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-organization-provider-coomeva.html\">Organización prestadora - Coomeva</a></p></div><p><b>identifier</b>: <code>https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/organization</code>/SYN-IPS-001, <code>https://fhir.minsalud.gov.co/rda/NamingSystem/DIAN</code>/SYN-NIT-001, <code>https://fhir.minsalud.gov.co/rda/NamingSystem/REPS</code>/SYN-REPS-001</p><p><b>active</b>: true</p><p><b>name</b>: IPS Ejemplo 1</p></div>"
+  },
+  "identifier" : [{
+    "system" : "https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/organization",
+    "value" : "SYN-IPS-001"
+  },
+  {
+    "system" : "https://fhir.minsalud.gov.co/rda/NamingSystem/DIAN",
+    "value" : "SYN-NIT-001"
+  },
+  {
+    "system" : "https://fhir.minsalud.gov.co/rda/NamingSystem/REPS",
+    "value" : "SYN-REPS-001"
+  }],
+  "active" : true,
+  "name" : "IPS Ejemplo 1"
+}

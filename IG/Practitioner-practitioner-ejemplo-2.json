@@ -1,0 +1,46 @@
+{
+  "resourceType" : "Practitioner",
+  "id" : "practitioner-ejemplo-2",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/practitioner-coomeva"]
+  },
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: Practicante / Profesional practitioner-ejemplo-2</b></p><a name=\"practitioner-ejemplo-2\"> </a><a name=\"hcpractitioner-ejemplo-2\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-practitioner-coomeva.html\">Profesional - Coomeva</a></p></div><p><b>identifier</b>: Cédula ciudadanía/SYN-DOC-Practitioner-002, <code>https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/practitioner</code>/SYN-Practitioner-002</p><p><b>active</b>: true</p><p><b>name</b>: Carlos Ejemplo Prueba (Official)</p></div>"
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianPersonIdentifier",
+        "code" : "CC"
+      },
+      {
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "PN"
+      }]
+    },
+    "system" : "https://fhir.minsalud.gov.co/rda/NamingSystem/RNEC",
+    "value" : "SYN-DOC-Practitioner-002"
+  },
+  {
+    "system" : "https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/practitioner",
+    "value" : "SYN-Practitioner-002"
+  }],
+  "active" : true,
+  "name" : [{
+    "use" : "official",
+    "family" : "Ejemplo Prueba",
+    "_family" : {
+      "extension" : [{
+        "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionFathersFamilyName",
+        "valueString" : "Ejemplo"
+      },
+      {
+        "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionMothersFamilyName",
+        "valueString" : "Prueba"
+      }]
+    },
+    "given" : ["Carlos"]
+  }]
+}

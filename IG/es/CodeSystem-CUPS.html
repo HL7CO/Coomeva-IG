@@ -1,0 +1,1205 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>CodeSystem: Unified Classification of Health Procedures - Colombia - Guía de Implementación Coomeva v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+<link href="assets/css/coomeva-mp.css" rel="stylesheet" />
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.132"}
+    h3,h4,h5,h6{--heading-prefix:"2.132"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+<div id="project-nav" class="coomeva-brand">
+  <a id="project-logo" href="https://medicinaprepagada.coomeva.com.co/" no-external="true">
+    <img src="assets/images/coomeva-mp-horizontal.png"
+         alt="Coomeva Medicina Prepagada" width="501" height="97" />
+  </a>
+</div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación Coomeva</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Colombia bandera" src="../assets/images/col.svg" height="16" title="Colombia"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Inicio</a>
+  </li>
+  <li>
+    <a href="toc.html">Índice</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artefactos</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Resumen de artefactos</b></a></li><li><b>CodeSystem: Unified Classification of Health Procedures - Colombia</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-codesystem -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Guía de Implementación Coomeva - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://salud.coomeva.com.co/interoperabilidad/IG/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Contenido narrativo</a>
+  </li>
+
+
+
+
+  
+    <li>
+      <a href="CodeSystem-CUPS.json.html">JSON</a>
+    </li>
+  
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+
+  <h2 id="root">CodeSystem: CodeSystem: Unified Classification of Health Procedures - Colombia
+
+  </h2>
+
+  <table class="colstu" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>URL oficial</i>: <span class="copy-text">https://fhir.minsalud.gov.co/rda/CodeSystem/CUPS<button title="Haga clic para copiar la URL" class="btn-copy" data-clipboard-text="https://fhir.minsalud.gov.co/rda/CodeSystem/CUPS"/></span>
+      </td>
+      <td><i>Versión</i>:
+      <span class="copy-text">0.1.0<button title="Haga clic para copiar la URL versionada" class="btn-copy" data-clipboard-text="https://fhir.minsalud.gov.co/rda/CodeSystem/CUPS|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Habilite esto para ver los cambios desde la última versión oficial">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">¿Resaltar los cambios en el texto?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="4">
+        
+          Active
+          
+
+            a partir de 
+2024-11-19
+.
+          
+        
+      </td>
+
+      <td>
+        <a href="http://hl7.org/fhir/versions.html#maturity">Nivel de madurez</a>: 1
+        
+      </td>
+
+
+
+      <td><i>Nombre computable</i>: <span style="font-family: monospace;">CUPS</span></td>
+    </tr>
+
+
+
+
+
+    <tr>
+      <td colspan="6" data-fhir="generated"><p><em>Derechos de autor</em>: MinSalud Colombia, CC-BY-4.0 2021+</p>
+</td>
+    </tr>
+
+  </table>
+
+<div data-fhir="generated">
+<p>Clasificación Única de Procedimientos en Salud</p>
+
+</div>
+
+<div data-fhir="generated">
+
+
+</div>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>Se hace referencia a este sistema de códigos en la definición de los siguientes conjuntos de valores:</p>
+
+  
+<ul>
+ <li><a href="ValueSet-CUPSProcedureCodes.html">ValueSet: CUPS Procedures</a></li>
+</ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es" data-fhir="generated"><p class="res-header-id"></p><a name="CUPS"> </a><a name="hcCUPS"> </a>
+<div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: es</p></div><p>This case-sensitive code system <code>https://fhir.minsalud.gov.co/rda/CodeSystem/CUPS</code> provides <b>a fragment</b> that includes following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr>
+<tr><td style="white-space:nowrap">2372<a name="CUPS-2372"> </a></td>
+<td>TERAPIAS REGENERATIVAS EN ENDODONCIA</td></tr>
+<tr><td style="white-space:nowrap">2470<a name="CUPS-2470"> </a></td>
+<td>COLOCACION DE ANCLAJE ESQUELETICO</td></tr>
+<tr><td style="white-space:nowrap">3800<a name="CUPS-3800"> </a></td>
+<td>TROMBECTOMIA DE VASOS VIA PERCUTANEA (ENDOVASCULAR)</td></tr>
+<tr><td style="white-space:nowrap">3995<a name="CUPS-3995"> </a></td>
+<td>TERAPIAS DIALITICAS INTERMITENTES</td></tr>
+<tr><td style="white-space:nowrap">6090<a name="CUPS-6090"> </a></td>
+<td>OTROS PROCEDIMIENTOS PERIPROSTATICOS</td></tr>
+<tr><td style="white-space:nowrap">9220<a name="CUPS-9220"> </a></td>
+<td>INSERCION O IMPLANTACION DE DISPOSITIVOS DE MARCACION PARA RADIOTERAPIA</td></tr>
+<tr><td style="white-space:nowrap">9970<a name="CUPS-9970"> </a></td>
+<td>PROCEDIMIENTOS DE HIGIENE ORAL</td></tr>
+<tr><td style="white-space:nowrap">209608<a name="CUPS-209608"> </a></td>
+<td>IMPLANTACION O SUSTITUCION DE DISPOSITIVO AUDITIVO DE TALLO O TRONCO CEREBRAL</td></tr>
+<tr><td style="white-space:nowrap">233201<a name="CUPS-233201"> </a></td>
+<td>RESTAURACION DE DIENTES MEDIANTE INCRUSTACION NO METALICA</td></tr>
+<tr><td style="white-space:nowrap">234106<a name="CUPS-234106"> </a></td>
+<td>COLOCACION O APLICACION DE CORONA PROVISIONAL</td></tr>
+<tr><td style="white-space:nowrap">890<a name="CUPS-890"> </a></td>
+<td>ENTREVISTA, CONSULTA Y EVALUACION [VALORACION]</td></tr>
+<tr><td style="white-space:nowrap">8901<a name="CUPS-8901"> </a></td>
+<td>ENTREVISTA, CONSULTA Y EVALUACION (VISITA) DOMICILIARIA O AL SITIO DE TRABAJO</td></tr>
+<tr><td style="white-space:nowrap">890101<a name="CUPS-890101"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR MEDICINA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890102<a name="CUPS-890102"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR MEDICINA ESPECIALIZADA</td></tr>
+<tr><td style="white-space:nowrap">890103<a name="CUPS-890103"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR ODONTOLOGIA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890105<a name="CUPS-890105"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR ENFERMERIA</td></tr>
+<tr><td style="white-space:nowrap">890106<a name="CUPS-890106"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR NUTRICION Y DIETETICA</td></tr>
+<tr><td style="white-space:nowrap">890108<a name="CUPS-890108"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR PSICOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890109<a name="CUPS-890109"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR TRABAJO SOCIAL</td></tr>
+<tr><td style="white-space:nowrap">890110<a name="CUPS-890110"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR FONIATRIA Y FONOAUDIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890111<a name="CUPS-890111"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR FISIOTERAPIA</td></tr>
+<tr><td style="white-space:nowrap">890112<a name="CUPS-890112"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR TERAPIA RESPIRATORIA</td></tr>
+<tr><td style="white-space:nowrap">890113<a name="CUPS-890113"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR TERAPIA OCUPACIONAL</td></tr>
+<tr><td style="white-space:nowrap">890114<a name="CUPS-890114"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR PROMOTOR DE LA SALUD</td></tr>
+<tr><td style="white-space:nowrap">890115<a name="CUPS-890115"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA, POR EQUIPO INTERDISCIPLINARIO</td></tr>
+<tr><td style="white-space:nowrap">890116<a name="CUPS-890116"> </a></td>
+<td>ATENCION (VISITA) DOMICILIARIA POR OTRO PROFESIONAL DE LA SALUD</td></tr>
+<tr><td style="white-space:nowrap">890120<a name="CUPS-890120"> </a></td>
+<td>ATENCION (VISITA) AL SITIO DE TRABAJO, POR TERAPIA (OCUPACIONAL O FISICA)</td></tr>
+<tr><td style="white-space:nowrap">890125<a name="CUPS-890125"> </a></td>
+<td>ATENCION (VISITA) AL SITIO DE TRABAJO, POR EQUIPO INTERDISCIPLINARIO</td></tr>
+<tr><td style="white-space:nowrap">8902<a name="CUPS-8902"> </a></td>
+<td>CONSULTA DESCRITA COMO GLOBAL O DE PRIMERA VEZ</td></tr>
+<tr><td style="white-space:nowrap">890201<a name="CUPS-890201"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR MEDICINA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890202<a name="CUPS-890202"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR OTRAS ESPECIALIDADES MEDICAS</td></tr>
+<tr><td style="white-space:nowrap">890203<a name="CUPS-890203"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ODONTOLOGIA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890204<a name="CUPS-890204"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR OTRAS ESPECIALIDADES EN ODONTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890205<a name="CUPS-890205"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ENFERMERIA</td></tr>
+<tr><td style="white-space:nowrap">890206<a name="CUPS-890206"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR NUTRICION Y DIETETICA</td></tr>
+<tr><td style="white-space:nowrap">890207<a name="CUPS-890207"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR OPTOMETRIA</td></tr>
+<tr><td style="white-space:nowrap">890208<a name="CUPS-890208"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR PSICOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890209<a name="CUPS-890209"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR TRABAJO SOCIAL</td></tr>
+<tr><td style="white-space:nowrap">890210<a name="CUPS-890210"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR FONOAUDIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890211<a name="CUPS-890211"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR FISIOTERAPIA</td></tr>
+<tr><td style="white-space:nowrap">890212<a name="CUPS-890212"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR TERAPIA RESPIRATORIA</td></tr>
+<tr><td style="white-space:nowrap">890213<a name="CUPS-890213"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR TERAPIA OCUPACIONAL</td></tr>
+<tr><td style="white-space:nowrap">890214<a name="CUPS-890214"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR TERAPIAS ALTERNATIVAS</td></tr>
+<tr><td style="white-space:nowrap">890215<a name="CUPS-890215"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR EQUIPO INTERDISCIPLINARIO</td></tr>
+<tr><td style="white-space:nowrap">890216<a name="CUPS-890216"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN SALUD FAMILIAR Y COMUNITARIA</td></tr>
+<tr><td style="white-space:nowrap">890217<a name="CUPS-890217"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA ORAL</td></tr>
+<tr><td style="white-space:nowrap">890218<a name="CUPS-890218"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ENDODONCIA</td></tr>
+<tr><td style="white-space:nowrap">890219<a name="CUPS-890219"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ESTOMATOLOGIA Y CIRUGIA ORAL</td></tr>
+<tr><td style="white-space:nowrap">890220<a name="CUPS-890220"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ODONTOPEDIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890221<a name="CUPS-890221"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN PERIODONCIA</td></tr>
+<tr><td style="white-space:nowrap">890222<a name="CUPS-890222"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ORTODONCIA</td></tr>
+<tr><td style="white-space:nowrap">890223<a name="CUPS-890223"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN RADIOLOGIA ORAL Y MAXILOFACIAL</td></tr>
+<tr><td style="white-space:nowrap">890224<a name="CUPS-890224"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN REHABILITACION ORAL</td></tr>
+<tr><td style="white-space:nowrap">890225<a name="CUPS-890225"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ALERGOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890226<a name="CUPS-890226"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ANESTESIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890227<a name="CUPS-890227"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ANESTESIOLOGIA CARDIOVASCULAR</td></tr>
+<tr><td style="white-space:nowrap">890228<a name="CUPS-890228"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CARDIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890229<a name="CUPS-890229"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CARDIOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890230<a name="CUPS-890230"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA CARDIOVASCULAR</td></tr>
+<tr><td style="white-space:nowrap">890231<a name="CUPS-890231"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA DE CABEZA Y CUELLO</td></tr>
+<tr><td style="white-space:nowrap">890232<a name="CUPS-890232"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA DE MAMA Y TUMORES DE TEJIDOS BLANDOS</td></tr>
+<tr><td style="white-space:nowrap">890233<a name="CUPS-890233"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA DE TORAX</td></tr>
+<tr><td style="white-space:nowrap">890234<a name="CUPS-890234"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA GASTROINTESTINAL</td></tr>
+<tr><td style="white-space:nowrap">890235<a name="CUPS-890235"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890236<a name="CUPS-890236"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA MAXILOFACIAL</td></tr>
+<tr><td style="white-space:nowrap">890237<a name="CUPS-890237"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA ONCOLOGICA</td></tr>
+<tr><td style="white-space:nowrap">890238<a name="CUPS-890238"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890239<a name="CUPS-890239"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA PLASTICA, ESTETICA Y RECONSTRUCTIVA</td></tr>
+<tr><td style="white-space:nowrap">890240<a name="CUPS-890240"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN CIRUGIA VASCULAR</td></tr>
+<tr><td style="white-space:nowrap">890241<a name="CUPS-890241"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN COLOPROCTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890242<a name="CUPS-890242"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN DERMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890243<a name="CUPS-890243"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN DOLOR Y CUIDADOS PALIATIVOS</td></tr>
+<tr><td style="white-space:nowrap">890244<a name="CUPS-890244"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ENDOCRINOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890245<a name="CUPS-890245"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ENDOCRINOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890246<a name="CUPS-890246"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN GASTROENTEROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890247<a name="CUPS-890247"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN GASTROENTEROLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890248<a name="CUPS-890248"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN GENETICA MEDICA</td></tr>
+<tr><td style="white-space:nowrap">890249<a name="CUPS-890249"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN GERIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890250<a name="CUPS-890250"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN GINECOLOGIA Y OBSTETRICIA</td></tr>
+<tr><td style="white-space:nowrap">890251<a name="CUPS-890251"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN HEMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890252<a name="CUPS-890252"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN HEMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890253<a name="CUPS-890253"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN HEPATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890254<a name="CUPS-890254"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN INFECTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890255<a name="CUPS-890255"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MASTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890256<a name="CUPS-890256"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA AEROESPACIAL</td></tr>
+<tr><td style="white-space:nowrap">890257<a name="CUPS-890257"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA ALTERNATIVA (AYURVEDA)</td></tr>
+<tr><td style="white-space:nowrap">890258<a name="CUPS-890258"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA ALTERNATIVA (HOMEOPATICA)</td></tr>
+<tr><td style="white-space:nowrap">890259<a name="CUPS-890259"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA ALTERNATIVA (MEDICINA TRADICIONAL CHINA)</td></tr>
+<tr><td style="white-space:nowrap">890260<a name="CUPS-890260"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA ALTERNATIVA (NATUROPATIA)</td></tr>
+<tr><td style="white-space:nowrap">890261<a name="CUPS-890261"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA DEL DEPORTE</td></tr>
+<tr><td style="white-space:nowrap">890262<a name="CUPS-890262"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA DEL TRABAJO O SEGURIDAD Y SALUD EN EL TRABAJO</td></tr>
+<tr><td style="white-space:nowrap">890263<a name="CUPS-890263"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA FAMILIAR</td></tr>
+<tr><td style="white-space:nowrap">890264<a name="CUPS-890264"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA FISICA Y REHABILITACION</td></tr>
+<tr><td style="white-space:nowrap">890265<a name="CUPS-890265"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA FORENSE</td></tr>
+<tr><td style="white-space:nowrap">890266<a name="CUPS-890266"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA INTERNA</td></tr>
+<tr><td style="white-space:nowrap">890267<a name="CUPS-890267"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA NUCLEAR</td></tr>
+<tr><td style="white-space:nowrap">890268<a name="CUPS-890268"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN NEFROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890269<a name="CUPS-890269"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN NEFROLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890270<a name="CUPS-890270"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN NEONATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890271<a name="CUPS-890271"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN NEUMOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890272<a name="CUPS-890272"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN NEUMOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890273<a name="CUPS-890273"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN NEUROCIRUGIA</td></tr>
+<tr><td style="white-space:nowrap">890274<a name="CUPS-890274"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN NEUROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890275<a name="CUPS-890275"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN NEUROLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890276<a name="CUPS-890276"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN OFTALMOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890277<a name="CUPS-890277"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ONCOHEMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890278<a name="CUPS-890278"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ONCOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890279<a name="CUPS-890279"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ONCOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890280<a name="CUPS-890280"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ORTOPEDIA Y TRAUMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890281<a name="CUPS-890281"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN ORTOPEDIA Y TRAUMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890282<a name="CUPS-890282"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN OTORRINOLARINGOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890283<a name="CUPS-890283"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN PEDIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890284<a name="CUPS-890284"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN PSIQUIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890285<a name="CUPS-890285"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN PSIQUIATRIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890286<a name="CUPS-890286"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN RADIOLOGIA E IMAGENES DIAGNOSTICAS</td></tr>
+<tr><td style="white-space:nowrap">890287<a name="CUPS-890287"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN RADIOTERAPIA</td></tr>
+<tr><td style="white-space:nowrap">890288<a name="CUPS-890288"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN REUMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890289<a name="CUPS-890289"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN REUMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890290<a name="CUPS-890290"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN SEXOLOGIA CLINICA</td></tr>
+<tr><td style="white-space:nowrap">890291<a name="CUPS-890291"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN TOXICOLOGIA CLINICA</td></tr>
+<tr><td style="white-space:nowrap">890292<a name="CUPS-890292"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN TRASPLANTES</td></tr>
+<tr><td style="white-space:nowrap">890294<a name="CUPS-890294"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN UROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890295<a name="CUPS-890295"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA ALTERNATIVA (OSTEOPATICA)</td></tr>
+<tr><td style="white-space:nowrap">890296<a name="CUPS-890296"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA ALTERNATIVA (NEURALTERAPEUTICA)</td></tr>
+<tr><td style="white-space:nowrap">890297<a name="CUPS-890297"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR OTRAS ESPECIALIDADES DE PSICOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890298<a name="CUPS-890298"> </a></td>
+<td>CONSULTA DE PRIMERA VEZ POR ESPECIALISTA EN MEDICINA ESTETICA</td></tr>
+<tr><td style="white-space:nowrap">8903<a name="CUPS-8903"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO</td></tr>
+<tr><td style="white-space:nowrap">890301<a name="CUPS-890301"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR MEDICINA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890302<a name="CUPS-890302"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR OTRAS ESPECIALIDADES MEDICAS</td></tr>
+<tr><td style="white-space:nowrap">890303<a name="CUPS-890303"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ODONTOLOGIA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890304<a name="CUPS-890304"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR OTRAS ESPECIALIDADES EN ODONTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890305<a name="CUPS-890305"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ENFERMERIA</td></tr>
+<tr><td style="white-space:nowrap">890306<a name="CUPS-890306"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR NUTRICION Y DIETETICA</td></tr>
+<tr><td style="white-space:nowrap">890307<a name="CUPS-890307"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR OPTOMETRIA</td></tr>
+<tr><td style="white-space:nowrap">890308<a name="CUPS-890308"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR PSICOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890309<a name="CUPS-890309"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR TRABAJO SOCIAL</td></tr>
+<tr><td style="white-space:nowrap">890310<a name="CUPS-890310"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR FONOAUDIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890311<a name="CUPS-890311"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR FISIOTERAPIA</td></tr>
+<tr><td style="white-space:nowrap">890312<a name="CUPS-890312"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR TERAPIA RESPIRATORIA</td></tr>
+<tr><td style="white-space:nowrap">890313<a name="CUPS-890313"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR TERAPIA OCUPACIONAL</td></tr>
+<tr><td style="white-space:nowrap">890314<a name="CUPS-890314"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR TERAPIAS ALTERNATIVAS</td></tr>
+<tr><td style="white-space:nowrap">890315<a name="CUPS-890315"> </a></td>
+<td>CONSULTA INTEGRAL DE CONTROL O DE SEGUIMIENTO POR EQUIPO INTERDISCIPLINARIO</td></tr>
+<tr><td style="white-space:nowrap">890316<a name="CUPS-890316"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN SALUD FAMILIAR Y COMUNITARIA</td></tr>
+<tr><td style="white-space:nowrap">890317<a name="CUPS-890317"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA ORAL</td></tr>
+<tr><td style="white-space:nowrap">890318<a name="CUPS-890318"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ENDODONCIA</td></tr>
+<tr><td style="white-space:nowrap">890319<a name="CUPS-890319"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ESTOMATOLOGIA Y CIRUGIA ORAL</td></tr>
+<tr><td style="white-space:nowrap">890320<a name="CUPS-890320"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ODONTOPEDIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890321<a name="CUPS-890321"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN PERIODONCIA</td></tr>
+<tr><td style="white-space:nowrap">890322<a name="CUPS-890322"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ORTODONCIA</td></tr>
+<tr><td style="white-space:nowrap">890323<a name="CUPS-890323"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN RADIOLOGIA ORAL Y MAXILOFACIAL</td></tr>
+<tr><td style="white-space:nowrap">890324<a name="CUPS-890324"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN REHABILITACION ORAL</td></tr>
+<tr><td style="white-space:nowrap">890325<a name="CUPS-890325"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ALERGOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890326<a name="CUPS-890326"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ANESTESIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890327<a name="CUPS-890327"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ANESTESIOLOGIA CARDIOVASCULAR</td></tr>
+<tr><td style="white-space:nowrap">890328<a name="CUPS-890328"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CARDIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890329<a name="CUPS-890329"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CARDIOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890330<a name="CUPS-890330"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA CARDIOVASCULAR</td></tr>
+<tr><td style="white-space:nowrap">890331<a name="CUPS-890331"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA DE CABEZA Y CUELLO</td></tr>
+<tr><td style="white-space:nowrap">890332<a name="CUPS-890332"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA DE MAMA Y TUMORES DE TEJIDOS BLANDOS</td></tr>
+<tr><td style="white-space:nowrap">890333<a name="CUPS-890333"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA DE TORAX</td></tr>
+<tr><td style="white-space:nowrap">890334<a name="CUPS-890334"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA GASTROINTESTINAL</td></tr>
+<tr><td style="white-space:nowrap">890335<a name="CUPS-890335"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890336<a name="CUPS-890336"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA MAXILOFACIAL</td></tr>
+<tr><td style="white-space:nowrap">890337<a name="CUPS-890337"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA ONCOLOGICA</td></tr>
+<tr><td style="white-space:nowrap">890338<a name="CUPS-890338"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890339<a name="CUPS-890339"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA PLASTICA, ESTETICA Y RECONSTRUCTIVA</td></tr>
+<tr><td style="white-space:nowrap">890340<a name="CUPS-890340"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN CIRUGIA VASCULAR</td></tr>
+<tr><td style="white-space:nowrap">890341<a name="CUPS-890341"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN COLOPROCTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890342<a name="CUPS-890342"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN DERMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890343<a name="CUPS-890343"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN DOLOR Y CUIDADOS PALIATIVOS</td></tr>
+<tr><td style="white-space:nowrap">890344<a name="CUPS-890344"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ENDOCRINOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890345<a name="CUPS-890345"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ENDOCRINOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890346<a name="CUPS-890346"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN GASTROENTEROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890347<a name="CUPS-890347"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN GASTROENTEROLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890348<a name="CUPS-890348"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN GENETICA MEDICA</td></tr>
+<tr><td style="white-space:nowrap">890349<a name="CUPS-890349"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN GERIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890350<a name="CUPS-890350"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN GINECOLOGIA Y OBSTETRICIA</td></tr>
+<tr><td style="white-space:nowrap">890351<a name="CUPS-890351"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN HEMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890352<a name="CUPS-890352"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN HEMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890353<a name="CUPS-890353"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN HEPATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890354<a name="CUPS-890354"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN INFECTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890355<a name="CUPS-890355"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MASTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890356<a name="CUPS-890356"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA AEROESPACIAL</td></tr>
+<tr><td style="white-space:nowrap">890357<a name="CUPS-890357"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA ALTERNATIVA (AYURVEDA)</td></tr>
+<tr><td style="white-space:nowrap">890358<a name="CUPS-890358"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA ALTERNATIVA (HOMEOPATICA)</td></tr>
+<tr><td style="white-space:nowrap">890359<a name="CUPS-890359"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA ALTERNATIVA (MEDICINA TRADICIONAL CHINA)</td></tr>
+<tr><td style="white-space:nowrap">890360<a name="CUPS-890360"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA ALTERNATIVA (NATUROPATIA)</td></tr>
+<tr><td style="white-space:nowrap">890361<a name="CUPS-890361"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA DEL DEPORTE</td></tr>
+<tr><td style="white-space:nowrap">890362<a name="CUPS-890362"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA DEL TRABAJO O SEGURIDAD Y SALUD EN EL TRABAJO</td></tr>
+<tr><td style="white-space:nowrap">890363<a name="CUPS-890363"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA FAMILIAR</td></tr>
+<tr><td style="white-space:nowrap">890364<a name="CUPS-890364"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA FISICA Y REHABILITACION</td></tr>
+<tr><td style="white-space:nowrap">890365<a name="CUPS-890365"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA FORENSE</td></tr>
+<tr><td style="white-space:nowrap">890366<a name="CUPS-890366"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA INTERNA</td></tr>
+<tr><td style="white-space:nowrap">890367<a name="CUPS-890367"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA NUCLEAR</td></tr>
+<tr><td style="white-space:nowrap">890368<a name="CUPS-890368"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN NEFROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890369<a name="CUPS-890369"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN NEFROLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890370<a name="CUPS-890370"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN NEONATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890371<a name="CUPS-890371"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN NEUMOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890372<a name="CUPS-890372"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN NEUMOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890373<a name="CUPS-890373"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN NEUROCIRUGIA</td></tr>
+<tr><td style="white-space:nowrap">890374<a name="CUPS-890374"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN NEUROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890375<a name="CUPS-890375"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN NEUROLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890376<a name="CUPS-890376"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN OFTALMOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890377<a name="CUPS-890377"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ONCOHEMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890378<a name="CUPS-890378"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ONCOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890379<a name="CUPS-890379"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ONCOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890380<a name="CUPS-890380"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ORTOPEDIA Y TRAUMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890381<a name="CUPS-890381"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN ORTOPEDIA Y TRAUMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890382<a name="CUPS-890382"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN OTORRINOLARINGOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890383<a name="CUPS-890383"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN PEDIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890384<a name="CUPS-890384"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN PSIQUIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890385<a name="CUPS-890385"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN PSIQUIATRIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890386<a name="CUPS-890386"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN RADIOLOGIA E IMAGENES DIAGNOSTICAS</td></tr>
+<tr><td style="white-space:nowrap">890387<a name="CUPS-890387"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN RADIOTERAPIA</td></tr>
+<tr><td style="white-space:nowrap">890388<a name="CUPS-890388"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN REUMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890389<a name="CUPS-890389"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN REUMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890390<a name="CUPS-890390"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN SEXOLOGIA CLINICA</td></tr>
+<tr><td style="white-space:nowrap">890391<a name="CUPS-890391"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN TOXICOLOGIA CLINICA</td></tr>
+<tr><td style="white-space:nowrap">890392<a name="CUPS-890392"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN TRASPLANTES</td></tr>
+<tr><td style="white-space:nowrap">890394<a name="CUPS-890394"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN UROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890395<a name="CUPS-890395"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA ALTERNATIVA (OSTEOPATICA)</td></tr>
+<tr><td style="white-space:nowrap">890396<a name="CUPS-890396"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA ALTERNATIVA (NEURALTERAPEUTICA)</td></tr>
+<tr><td style="white-space:nowrap">890397<a name="CUPS-890397"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR OTRAS ESPECIALIDADES DE PSICOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890398<a name="CUPS-890398"> </a></td>
+<td>CONSULTA DE CONTROL O DE SEGUIMIENTO POR ESPECIALISTA EN MEDICINA ESTETICA</td></tr>
+<tr><td style="white-space:nowrap">8904<a name="CUPS-8904"> </a></td>
+<td>INTERCONSULTA</td></tr>
+<tr><td style="white-space:nowrap">890401<a name="CUPS-890401"> </a></td>
+<td>INTERCONSULTA POR MEDICINA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890402<a name="CUPS-890402"> </a></td>
+<td>INTERCONSULTA POR OTRAS ESPECIALIDADES MEDICAS</td></tr>
+<tr><td style="white-space:nowrap">890403<a name="CUPS-890403"> </a></td>
+<td>INTERCONSULTA POR ODONTOLOGIA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890404<a name="CUPS-890404"> </a></td>
+<td>INTERCONSULTA POR OTRAS ESPECIALIDADES EN ODONTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890405<a name="CUPS-890405"> </a></td>
+<td>INTERCONSULTA POR ENFERMERIA</td></tr>
+<tr><td style="white-space:nowrap">890406<a name="CUPS-890406"> </a></td>
+<td>INTERCONSULTA POR NUTRICION Y DIETETICA</td></tr>
+<tr><td style="white-space:nowrap">890408<a name="CUPS-890408"> </a></td>
+<td>INTERCONSULTA POR PSICOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890409<a name="CUPS-890409"> </a></td>
+<td>INTERCONSULTA POR TRABAJO SOCIAL</td></tr>
+<tr><td style="white-space:nowrap">890410<a name="CUPS-890410"> </a></td>
+<td>INTERCONSULTA POR FONOAUDIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890411<a name="CUPS-890411"> </a></td>
+<td>INTERCONSULTA POR FISIOTERAPIA</td></tr>
+<tr><td style="white-space:nowrap">890412<a name="CUPS-890412"> </a></td>
+<td>INTERCONSULTA POR TERAPIA RESPIRATORIA</td></tr>
+<tr><td style="white-space:nowrap">890413<a name="CUPS-890413"> </a></td>
+<td>INTERCONSULTA POR TERAPIA OCUPACIONAL</td></tr>
+<tr><td style="white-space:nowrap">890416<a name="CUPS-890416"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN SALUD FAMILIAR Y COMUNITARIA</td></tr>
+<tr><td style="white-space:nowrap">890417<a name="CUPS-890417"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA ORAL</td></tr>
+<tr><td style="white-space:nowrap">890418<a name="CUPS-890418"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ENDODONCIA</td></tr>
+<tr><td style="white-space:nowrap">890419<a name="CUPS-890419"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ESTOMATOLOGIA Y CIRUGIA ORAL</td></tr>
+<tr><td style="white-space:nowrap">890420<a name="CUPS-890420"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ODONTOPEDIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890421<a name="CUPS-890421"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN PERIODONCIA</td></tr>
+<tr><td style="white-space:nowrap">890422<a name="CUPS-890422"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ORTODONCIA</td></tr>
+<tr><td style="white-space:nowrap">890423<a name="CUPS-890423"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN RADIOLOGIA ORAL Y MAXILOFACIAL</td></tr>
+<tr><td style="white-space:nowrap">890424<a name="CUPS-890424"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN REHABILITACION ORAL</td></tr>
+<tr><td style="white-space:nowrap">890425<a name="CUPS-890425"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ALERGOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890426<a name="CUPS-890426"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ANESTESIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890427<a name="CUPS-890427"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ANESTESIOLOGIA CARDIOVASCULAR</td></tr>
+<tr><td style="white-space:nowrap">890428<a name="CUPS-890428"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CARDIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890429<a name="CUPS-890429"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CARDIOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890430<a name="CUPS-890430"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA CARDIOVASCULAR</td></tr>
+<tr><td style="white-space:nowrap">890431<a name="CUPS-890431"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA DE CABEZA Y CUELLO</td></tr>
+<tr><td style="white-space:nowrap">890432<a name="CUPS-890432"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA DE MAMA Y TUMORES DE TEJIDOS BLANDOS</td></tr>
+<tr><td style="white-space:nowrap">890433<a name="CUPS-890433"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA DE TORAX</td></tr>
+<tr><td style="white-space:nowrap">890434<a name="CUPS-890434"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA GASTROINTESTINAL</td></tr>
+<tr><td style="white-space:nowrap">890435<a name="CUPS-890435"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890436<a name="CUPS-890436"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA MAXILOFACIAL</td></tr>
+<tr><td style="white-space:nowrap">890437<a name="CUPS-890437"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA ONCOLOGICA</td></tr>
+<tr><td style="white-space:nowrap">890438<a name="CUPS-890438"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890439<a name="CUPS-890439"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA PLASTICA, ESTETICA Y RECONSTRUCTIVA</td></tr>
+<tr><td style="white-space:nowrap">890440<a name="CUPS-890440"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN CIRUGIA VASCULAR</td></tr>
+<tr><td style="white-space:nowrap">890441<a name="CUPS-890441"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN COLOPROCTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890442<a name="CUPS-890442"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN DERMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890443<a name="CUPS-890443"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN DOLOR Y CUIDADOS PALIATIVOS</td></tr>
+<tr><td style="white-space:nowrap">890444<a name="CUPS-890444"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ENDOCRINOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890445<a name="CUPS-890445"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ENDOCRINOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890446<a name="CUPS-890446"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN GASTROENTEROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890447<a name="CUPS-890447"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN GASTROENTEROLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890448<a name="CUPS-890448"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN GENETICA MEDICA</td></tr>
+<tr><td style="white-space:nowrap">890449<a name="CUPS-890449"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN GERIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890450<a name="CUPS-890450"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN GINECOLOGIA Y OBSTETRICIA</td></tr>
+<tr><td style="white-space:nowrap">890451<a name="CUPS-890451"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN HEMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890452<a name="CUPS-890452"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN HEMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890453<a name="CUPS-890453"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN HEPATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890454<a name="CUPS-890454"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN INFECTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890455<a name="CUPS-890455"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MASTOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890456<a name="CUPS-890456"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA AEROESPACIAL</td></tr>
+<tr><td style="white-space:nowrap">890457<a name="CUPS-890457"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA ALTERNATIVA (AYURVEDA)</td></tr>
+<tr><td style="white-space:nowrap">890458<a name="CUPS-890458"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA ALTERNATIVA (HOMEOPATICA)</td></tr>
+<tr><td style="white-space:nowrap">890459<a name="CUPS-890459"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA ALTERNATIVA (MEDICINA TRADICIONAL CHINA)</td></tr>
+<tr><td style="white-space:nowrap">890460<a name="CUPS-890460"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA ALTERNATIVA (NATUROPATIA)</td></tr>
+<tr><td style="white-space:nowrap">890461<a name="CUPS-890461"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA DEL DEPORTE</td></tr>
+<tr><td style="white-space:nowrap">890462<a name="CUPS-890462"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA DEL TRABAJO O SEGURIDAD Y SALUD EN EL TRABAJO</td></tr>
+<tr><td style="white-space:nowrap">890463<a name="CUPS-890463"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA FAMILIAR</td></tr>
+<tr><td style="white-space:nowrap">890464<a name="CUPS-890464"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA FISICA Y REHABILITACION</td></tr>
+<tr><td style="white-space:nowrap">890465<a name="CUPS-890465"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA FORENSE</td></tr>
+<tr><td style="white-space:nowrap">890466<a name="CUPS-890466"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA INTERNA</td></tr>
+<tr><td style="white-space:nowrap">890467<a name="CUPS-890467"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA NUCLEAR</td></tr>
+<tr><td style="white-space:nowrap">890468<a name="CUPS-890468"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN NEFROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890469<a name="CUPS-890469"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN NEFROLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890470<a name="CUPS-890470"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN NEONATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890471<a name="CUPS-890471"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN NEUMOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890472<a name="CUPS-890472"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN NEUMOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890473<a name="CUPS-890473"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN NEUROCIRUGIA</td></tr>
+<tr><td style="white-space:nowrap">890474<a name="CUPS-890474"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN NEUROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890475<a name="CUPS-890475"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN NEUROLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890476<a name="CUPS-890476"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN OFTALMOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890477<a name="CUPS-890477"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ONCOHEMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890478<a name="CUPS-890478"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ONCOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890479<a name="CUPS-890479"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ONCOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890480<a name="CUPS-890480"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ORTOPEDIA Y TRAUMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890481<a name="CUPS-890481"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN ORTOPEDIA Y TRAUMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890482<a name="CUPS-890482"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN OTORRINOLARINGOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890483<a name="CUPS-890483"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN PEDIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890484<a name="CUPS-890484"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN PSIQUIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890485<a name="CUPS-890485"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN PSIQUIATRIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890486<a name="CUPS-890486"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN RADIOLOGIA E IMAGENES DIAGNOSTICAS</td></tr>
+<tr><td style="white-space:nowrap">890487<a name="CUPS-890487"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN RADIOTERAPIA</td></tr>
+<tr><td style="white-space:nowrap">890488<a name="CUPS-890488"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN REUMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890489<a name="CUPS-890489"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN REUMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890490<a name="CUPS-890490"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN SEXOLOGIA CLINICA</td></tr>
+<tr><td style="white-space:nowrap">890491<a name="CUPS-890491"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN TOXICOLOGIA CLINICA</td></tr>
+<tr><td style="white-space:nowrap">890492<a name="CUPS-890492"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN TRASPLANTES</td></tr>
+<tr><td style="white-space:nowrap">890494<a name="CUPS-890494"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN UROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890495<a name="CUPS-890495"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA ALTERNATIVA (OSTEOPATICA)</td></tr>
+<tr><td style="white-space:nowrap">890496<a name="CUPS-890496"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA ALTERNATIVA (NEURALTERAPEUTICA)</td></tr>
+<tr><td style="white-space:nowrap">890497<a name="CUPS-890497"> </a></td>
+<td>INTERCONSULTA POR ESPECIALISTA EN MEDICINA ESTETICA</td></tr>
+<tr><td style="white-space:nowrap">8905<a name="CUPS-8905"> </a></td>
+<td>JUNTA MEDICA O EQUIPO INTERDISCIPLINARIO</td></tr>
+<tr><td style="white-space:nowrap">890501<a name="CUPS-890501"> </a></td>
+<td>PARTICIPACION EN JUNTA MEDICA O EQUIPO INTERDISCIPLINARIO POR MEDICINA GENERAL Y CASO (PACIENTE)</td></tr>
+<tr><td style="white-space:nowrap">890502<a name="CUPS-890502"> </a></td>
+<td>PARTICIPACION EN JUNTA MEDICA O EQUIPO INTERDISCIPLINARIO POR MEDICINA ESPECIALIZADA Y CASO (PACIENTE)</td></tr>
+<tr><td style="white-space:nowrap">890503<a name="CUPS-890503"> </a></td>
+<td>PARTICIPACION EN JUNTA MEDICA O EQUIPO INTERDISCIPLINARIO POR OTRO PROFESIONAL DE LA SALUD Y CASO (PACIENTE)</td></tr>
+<tr><td style="white-space:nowrap">8906<a name="CUPS-8906"> </a></td>
+<td>CUIDADO (MANEJO) Y ASISTENCIA INTRAHOSPITALARIA</td></tr>
+<tr><td style="white-space:nowrap">890601<a name="CUPS-890601"> </a></td>
+<td>CUIDADO (MANEJO) INTRAHOSPITALARIO POR MEDICINA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890602<a name="CUPS-890602"> </a></td>
+<td>CUIDADO (MANEJO) INTRAHOSPITALARIO POR MEDICINA ESPECIALIZADA</td></tr>
+<tr><td style="white-space:nowrap">890603<a name="CUPS-890603"> </a></td>
+<td>DETECCION, VALORACION Y ATENCION INTRAHOSPITALARIA DE DONANTE DE ORGANOS Y TEJIDOS</td></tr>
+<tr><td style="white-space:nowrap">890604<a name="CUPS-890604"> </a></td>
+<td>CUIDADO (MANEJO) INTRAHOSPITALARIO POR ODONTOLOGIA ESPECIALIZADA</td></tr>
+<tr><td style="white-space:nowrap">890605<a name="CUPS-890605"> </a></td>
+<td>ASISTENCIA INTRAHOSPITALARIA POR ENFERMERIA</td></tr>
+<tr><td style="white-space:nowrap">890606<a name="CUPS-890606"> </a></td>
+<td>ASISTENCIA INTRAHOSPITALARIA POR NUTRICION Y DIETETICA</td></tr>
+<tr><td style="white-space:nowrap">890608<a name="CUPS-890608"> </a></td>
+<td>ASISTENCIA INTRAHOSPITALARIA POR PSICOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890609<a name="CUPS-890609"> </a></td>
+<td>ASISTENCIA INTRAHOSPITALARIA POR TRABAJO SOCIAL</td></tr>
+<tr><td style="white-space:nowrap">890610<a name="CUPS-890610"> </a></td>
+<td>ASISTENCIA INTRAHOSPITALARIA POR TERAPIA FONIATRIA Y FONOAUDIOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890611<a name="CUPS-890611"> </a></td>
+<td>ASISTENCIA INTRAHOSPITALARIA POR TERAPIA FISICA</td></tr>
+<tr><td style="white-space:nowrap">890612<a name="CUPS-890612"> </a></td>
+<td>ASISTENCIA INTRAHOSPITALARIA POR TERAPIA RESPIRATORIA</td></tr>
+<tr><td style="white-space:nowrap">890613<a name="CUPS-890613"> </a></td>
+<td>ASISTENCIA INTRAHOSPITALARIA POR TERAPIA OCUPACIONAL</td></tr>
+<tr><td style="white-space:nowrap">890615<a name="CUPS-890615"> </a></td>
+<td>ASISTENCIA INTRAHOSPITALARIA POR EQUIPO INTERDISCIPLINARIO</td></tr>
+<tr><td style="white-space:nowrap">8907<a name="CUPS-8907"> </a></td>
+<td>CONSULTA DE URGENCIAS</td></tr>
+<tr><td style="white-space:nowrap">890701<a name="CUPS-890701"> </a></td>
+<td>CONSULTA DE URGENCIAS POR MEDICINA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890702<a name="CUPS-890702"> </a></td>
+<td>CONSULTA DE URGENCIAS POR OTRAS ESPECIALIDADES MEDICAS</td></tr>
+<tr><td style="white-space:nowrap">890703<a name="CUPS-890703"> </a></td>
+<td>CONSULTA DE URGENCIAS POR ODONTOLOGIA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890704<a name="CUPS-890704"> </a></td>
+<td>CONSULTA DE URGENCIAS POR ODONTOLOGIA ESPECIALIZADA</td></tr>
+<tr><td style="white-space:nowrap">890735<a name="CUPS-890735"> </a></td>
+<td>CONSULTA DE URGENCIAS, POR ESPECIALISTA EN CIRUGIA GENERAL</td></tr>
+<tr><td style="white-space:nowrap">890750<a name="CUPS-890750"> </a></td>
+<td>CONSULTA DE URGENCIAS, POR ESPECIALISTA EN GINECOLOGIA Y OBSTETRICIA</td></tr>
+<tr><td style="white-space:nowrap">890763<a name="CUPS-890763"> </a></td>
+<td>CONSULTA DE URGENCIAS, POR ESPECIALISTA EN MEDICINA FAMILIAR</td></tr>
+<tr><td style="white-space:nowrap">890780<a name="CUPS-890780"> </a></td>
+<td>CONSULTA DE URGENCIAS, POR ESPECIALISTA EN ORTOPEDIA Y TRAUMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">890781<a name="CUPS-890781"> </a></td>
+<td>CONSULTA DE URGENCIAS, POR ESPECIALISTA EN ORTOPEDIA Y TRAUMATOLOGIA PEDIATRICA</td></tr>
+<tr><td style="white-space:nowrap">890783<a name="CUPS-890783"> </a></td>
+<td>CONSULTA DE URGENCIAS, POR ESPECIALISTA EN PEDIATRIA</td></tr>
+<tr><td style="white-space:nowrap">890793<a name="CUPS-890793"> </a></td>
+<td>CONSULTA DE URGENCIAS, POR ESPECIALISTA EN URGENCIAS O EMERGENCIAS</td></tr>
+<tr><td style="white-space:nowrap">902077<a name="CUPS-902077"> </a></td>
+<td>INHIBIDOR DE FACTOR VON WILLEBRAND</td></tr>
+<tr><td style="white-space:nowrap">902078<a name="CUPS-902078"> </a></td>
+<td>INHIBIDOR DE FACTOR XIII</td></tr>
+<tr><td style="white-space:nowrap">902124<a name="CUPS-902124"> </a></td>
+<td>MICROSCOPIA ELECTRONICA PLAQUETARIA</td></tr>
+<tr><td style="white-space:nowrap">903612<a name="CUPS-903612"> </a></td>
+<td>ELECTROLITOS EN SUDOR [IONTOFORESIS] MEDICION DIRECTA</td></tr>
+<tr><td style="white-space:nowrap">903613<a name="CUPS-903613"> </a></td>
+<td>ELECTROLITOS EN SUDOR [IONTOFORESIS] MEDICION INDIRECTA</td></tr>
+<tr><td style="white-space:nowrap">904916<a name="CUPS-904916"> </a></td>
+<td>TIROXINA LIBRE PRE Y POST LEVOTIROXINA</td></tr>
+<tr><td style="white-space:nowrap">905104<a name="CUPS-905104"> </a></td>
+<td>NIVEL DE INHIBIDORES DIRECTOS DEL FACTOR Xa</td></tr>
+<tr><td style="white-space:nowrap">905105<a name="CUPS-905105"> </a></td>
+<td>NIVEL DE INHIBIDORES DIRECTOS DE LA TROMBINA</td></tr>
+<tr><td style="white-space:nowrap">905106<a name="CUPS-905106"> </a></td>
+<td>NIVEL DE INHIBIDORES INDIRECTOS DEL FACTOR Xa (HEPARINA DE BAJO PESO MOLECULAR)</td></tr>
+<tr><td style="white-space:nowrap">906856<a name="CUPS-906856"> </a></td>
+<td>INMUNOGLOBULINAS CADENAS PESADAS SEMIAUTOMATIZADO O AUTOMATIZADO</td></tr>
+<tr><td style="white-space:nowrap">906857<a name="CUPS-906857"> </a></td>
+<td>FACTOR DE CRECIMIENTO ENDOTELIAL</td></tr>
+<tr><td style="white-space:nowrap">906858<a name="CUPS-906858"> </a></td>
+<td>HEMOGLOBINAS (ESPECIFICO) CUALITATIVA O CUANTITATIVA</td></tr>
+<tr><td style="white-space:nowrap">908860<a name="CUPS-908860"> </a></td>
+<td>Plasmodium especies IDENTIFICACION POR PRUEBAS MOLECULARES</td></tr>
+<tr><td style="white-space:nowrap">908890<a name="CUPS-908890"> </a></td>
+<td>DETECCION Virus del Papiloma Humano POR PRUEBAS MOLECULARES (ESPECIFICO)</td></tr>
+<tr><td style="white-space:nowrap">90<a name="CUPS-90"> </a></td>
+<td>LABORATORIO CLINICO</td></tr>
+<tr><td style="white-space:nowrap">901<a name="CUPS-901"> </a></td>
+<td>MICROBIOLOGIA (BACTERIOLOGIA, PARASITOLOGIA, MICOLOGIA Y VIROLOGIA)</td></tr>
+<tr><td style="white-space:nowrap">9010<a name="CUPS-9010"> </a></td>
+<td>ANTIBIOGRAMA Y PRUEBAS DE SENSIBILIDAD</td></tr>
+<tr><td style="white-space:nowrap">9011<a name="CUPS-9011"> </a></td>
+<td>COLORACION</td></tr>
+<tr><td style="white-space:nowrap">9012<a name="CUPS-9012"> </a></td>
+<td>CULTIVOS (AISLAMIENTO Y PRUEBAS DE IDENTIFICACION)</td></tr>
+<tr><td style="white-space:nowrap">9013<a name="CUPS-9013"> </a></td>
+<td>IDENTIFICACION DE MICROORGANISMOS</td></tr>
+<tr><td style="white-space:nowrap">9015<a name="CUPS-9015"> </a></td>
+<td>OTRAS PRUEBAS MICROBIOLOGICAS</td></tr>
+<tr><td style="white-space:nowrap">901501<a name="CUPS-901501"> </a></td>
+<td>PRUEBA DE CONCENTRACION BACTERICIDA EN SUERO O LCR U OTROS</td></tr>
+<tr><td style="white-space:nowrap">901502<a name="CUPS-901502"> </a></td>
+<td>Clostridium TOXINA</td></tr>
+<tr><td style="white-space:nowrap">902<a name="CUPS-902"> </a></td>
+<td>HEMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">9020<a name="CUPS-9020"> </a></td>
+<td>PRUEBAS DE COAGULACION</td></tr>
+<tr><td style="white-space:nowrap">9021<a name="CUPS-9021"> </a></td>
+<td>PRUEBAS HEMATOLOGICAS NO RUTINARIAS</td></tr>
+<tr><td style="white-space:nowrap">9022<a name="CUPS-9022"> </a></td>
+<td>PRUEBAS HEMATOLOGICAS RUTINARIAS</td></tr>
+<tr><td style="white-space:nowrap">902204<a name="CUPS-902204"> </a></td>
+<td>ERITROSEDIMENTACION [VELOCIDAD SEDIMENTACION GLOBULAR - VSG] MANUAL</td></tr>
+<tr><td style="white-space:nowrap">902205<a name="CUPS-902205"> </a></td>
+<td>ERITROSEDIMENTACION [VELOCIDAD SEDIMENTACION GLOBULAR - VSG] AUTOMATIZADA</td></tr>
+<tr><td style="white-space:nowrap">902206<a name="CUPS-902206"> </a></td>
+<td>EXTENDIDO DE SANGRE PERIFERICA ESTUDIO DE MORFOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">902207<a name="CUPS-902207"> </a></td>
+<td>HEMOGRAMA I (HEMOGLOBINA HEMATOCRITO Y LEUCOGRAMA) MANUAL</td></tr>
+<tr><td style="white-space:nowrap">902208<a name="CUPS-902208"> </a></td>
+<td>HEMOGRAMA II (HEMOGLOBINA HEMATOCRITO RECUENTO DE ERITROCITOS INDICES ERITROCITARIOS LEUCOGRAMA RECUENTO DE PLAQUETAS E INDICES PLAQUETARIOS) SEMIAUTOMATIZADO</td></tr>
+<tr><td style="white-space:nowrap">902209<a name="CUPS-902209"> </a></td>
+<td>HEMOGRAMA III (HEMOGLOBINA HEMATOCRITO RECUENTO DE ERITROCITOS INDICES ERITROCITARIOS LEUCOGRAMA RECUENTO DE PLAQUETAS INDICES PLAQUETARIOS Y MORFOLOGIA ELECTRONICA) AUTOMATIZADO</td></tr>
+<tr><td style="white-space:nowrap">902210<a name="CUPS-902210"> </a></td>
+<td>HEMOGRAMA IV (HEMOGLOBINA HEMATOCRITO RECUENTO DE ERITROCITOS INDICES ERITROCITARIOS LEUCOGRAMA RECUENTO DE PLAQUETAS INDICES PLAQUETARIOS Y MORFOLOGIA ELECTRONICA E HISTOGRAMA) AUTOMATIZADO</td></tr>
+<tr><td style="white-space:nowrap">902211<a name="CUPS-902211"> </a></td>
+<td>HEMATOCRITO</td></tr>
+<tr><td style="white-space:nowrap">902213<a name="CUPS-902213"> </a></td>
+<td>HEMOGLOBINA</td></tr>
+<tr><td style="white-space:nowrap">902214<a name="CUPS-902214"> </a></td>
+<td>HEMOPARASITOS EXTENDIDO DE GOTA GRUESA</td></tr>
+<tr><td style="white-space:nowrap">902215<a name="CUPS-902215"> </a></td>
+<td>HEMOPARASITOS EXTENDIDO DE SANGRE PERIFERICA</td></tr>
+<tr><td style="white-space:nowrap">902216<a name="CUPS-902216"> </a></td>
+<td>LEUCOGRAMA (RECUENTO TOTAL Y DIFERENCIAL)</td></tr>
+<tr><td style="white-space:nowrap">902217<a name="CUPS-902217"> </a></td>
+<td>PRUEBA DE TORNIQUETE [FRAGILIDAD CAPILAR]</td></tr>
+<tr><td style="white-space:nowrap">902218<a name="CUPS-902218"> </a></td>
+<td>RECUENTO DE EOSINOFILO EN CUALQUIER MUESTRA</td></tr>
+<tr><td style="white-space:nowrap">902219<a name="CUPS-902219"> </a></td>
+<td>EOSINOFILOS EN MOCO NASAL</td></tr>
+<tr><td style="white-space:nowrap">902220<a name="CUPS-902220"> </a></td>
+<td>RECUENTO DE PLAQUETAS AUTOMATIZADO</td></tr>
+<tr><td style="white-space:nowrap">902221<a name="CUPS-902221"> </a></td>
+<td>RECUENTO DE PLAQUETAS MANUAL</td></tr>
+<tr><td style="white-space:nowrap">902223<a name="CUPS-902223"> </a></td>
+<td>RECUENTO DE RETICULOCITOS METODO MANUAL</td></tr>
+<tr><td style="white-space:nowrap">902224<a name="CUPS-902224"> </a></td>
+<td>RECUENTO DE RETICULOCITOS AUTOMATIZADO</td></tr>
+<tr><td style="white-space:nowrap">902225<a name="CUPS-902225"> </a></td>
+<td>TITULO ANTI D</td></tr>
+<tr><td style="white-space:nowrap">902226<a name="CUPS-902226"> </a></td>
+<td>PRUEBA DE SUCROSA EN ERITROCITOS [TEST DE HARTMAN]</td></tr>
+<tr><td style="white-space:nowrap">903<a name="CUPS-903"> </a></td>
+<td>QUIMICA SANGUINEA Y DE OTROS FLUIDOS CORPORALES</td></tr>
+<tr><td style="white-space:nowrap">9030<a name="CUPS-9030"> </a></td>
+<td>PRUEBAS NO RUTINARIAS</td></tr>
+<tr><td style="white-space:nowrap">904<a name="CUPS-904"> </a></td>
+<td>ENDOCRINOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">905<a name="CUPS-905"> </a></td>
+<td>MONITOREO DE MEDICAMENTOS Y TOXICOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">9050<a name="CUPS-9050"> </a></td>
+<td>MONITOREO ANESTESICO</td></tr>
+<tr><td style="white-space:nowrap">9051<a name="CUPS-9051"> </a></td>
+<td>MONITOREO ANTICOAGULANTES</td></tr>
+<tr><td style="white-space:nowrap">9052<a name="CUPS-9052"> </a></td>
+<td>MONITOREO ANTICONVULSIVANTES</td></tr>
+<tr><td style="white-space:nowrap">9053<a name="CUPS-9053"> </a></td>
+<td>MONITOREO ANTIDEPRESIVOS, ANTIMANIATICOS Y NEUROLEPTICOS</td></tr>
+<tr><td style="white-space:nowrap">9054<a name="CUPS-9054"> </a></td>
+<td>MONITOREO ANTIMICROBIANOS</td></tr>
+<tr><td style="white-space:nowrap">9055<a name="CUPS-9055"> </a></td>
+<td>MONITOREO DE CITOSTATICOS</td></tr>
+<tr><td style="white-space:nowrap">9056<a name="CUPS-9056"> </a></td>
+<td>MONITOREO DIGITALICOS, CARDIOVASCULARES Y BRONCODILATADOR</td></tr>
+<tr><td style="white-space:nowrap">9057<a name="CUPS-9057"> </a></td>
+<td>NIVELES TOXICOLOGICOS</td></tr>
+<tr><td style="white-space:nowrap">9058<a name="CUPS-9058"> </a></td>
+<td>NIVELES DE OTRAS SUSTANCIAS TERAPEUTICAS</td></tr>
+<tr><td style="white-space:nowrap">906<a name="CUPS-906"> </a></td>
+<td>INMUNOLOGIA Y MARCADORES TUMORALES</td></tr>
+<tr><td style="white-space:nowrap">9060<a name="CUPS-9060"> </a></td>
+<td>DETERMINACION DE ANTICUERPOS BACTERIANOS</td></tr>
+<tr><td style="white-space:nowrap">9061<a name="CUPS-9061"> </a></td>
+<td>DETERMINACION DE ANTICUERPOS CONTRA HONGOS Y PARASITOS</td></tr>
+<tr><td style="white-space:nowrap">9062<a name="CUPS-9062"> </a></td>
+<td>DETERMINACION DE ANTICUERPOS CONTRA VIRUS</td></tr>
+<tr><td style="white-space:nowrap">9063<a name="CUPS-9063"> </a></td>
+<td>DETERMINACION DE ANTIGENOS MICROBIOLOGICOS</td></tr>
+<tr><td style="white-space:nowrap">9064<a name="CUPS-9064"> </a></td>
+<td>DETERMINACION DE ANTICUERPOS ESPECIFICOS</td></tr>
+<tr><td style="white-space:nowrap">9065<a name="CUPS-9065"> </a></td>
+<td>PRUEBAS DE HISTOCOMPATIBILIDAD</td></tr>
+<tr><td style="white-space:nowrap">9066<a name="CUPS-9066"> </a></td>
+<td>MARCADORES TUMORALES</td></tr>
+<tr><td style="white-space:nowrap">9067<a name="CUPS-9067"> </a></td>
+<td>DETERMINACION DE POBLACIONES CELULARES</td></tr>
+<tr><td style="white-space:nowrap">9068<a name="CUPS-9068"> </a></td>
+<td>PRUEBAS ESPECIALES</td></tr>
+<tr><td style="white-space:nowrap">9069<a name="CUPS-9069"> </a></td>
+<td>PRUEBAS RUTINARIAS</td></tr>
+<tr><td style="white-space:nowrap">907<a name="CUPS-907"> </a></td>
+<td>MICROSCOPIA</td></tr>
+<tr><td style="white-space:nowrap">9070<a name="CUPS-9070"> </a></td>
+<td>PRUEBAS DE COPROLOGIA</td></tr>
+<tr><td style="white-space:nowrap">9071<a name="CUPS-9071"> </a></td>
+<td>PRUEBAS EN ORINA</td></tr>
+<tr><td style="white-space:nowrap">9072<a name="CUPS-9072"> </a></td>
+<td>OTRAS PRUEBAS</td></tr>
+<tr><td style="white-space:nowrap">908<a name="CUPS-908"> </a></td>
+<td>GENETICA Y ERRORES METABOLICOS</td></tr>
+<tr><td style="white-space:nowrap">9083<a name="CUPS-9083"> </a></td>
+<td>PRUEBAS PARA ERRORES METABOLICOS</td></tr>
+<tr><td style="white-space:nowrap">9084<a name="CUPS-9084"> </a></td>
+<td>PRUEBAS PARA GENETICA</td></tr>
+<tr><td style="white-space:nowrap">9086<a name="CUPS-9086"> </a></td>
+<td>OTRAS PRUEBAS PARA ERRORES INNATOS DEL METABOLISMO</td></tr>
+<tr><td style="white-space:nowrap">9088<a name="CUPS-9088"> </a></td>
+<td>OTRAS PRUEBAS MOLECULARES PARA MICROORGANISMOS</td></tr>
+<tr><td style="white-space:nowrap">911<a name="CUPS-911"> </a></td>
+<td>BANCO DE SANGRE</td></tr>
+<tr><td style="white-space:nowrap">9110<a name="CUPS-9110"> </a></td>
+<td>INMUNOHEMATOLOGIA</td></tr>
+<tr><td style="white-space:nowrap">9111<a name="CUPS-9111"> </a></td>
+<td>SEPARACION DE COMPONENTES</td></tr>
+<tr><td style="white-space:nowrap">9112<a name="CUPS-9112"> </a></td>
+<td>AFERESIS DE DONANTE</td></tr>
+<tr><td style="white-space:nowrap">9113<a name="CUPS-9113"> </a></td>
+<td>AFERESIS TERAPEUTICA</td></tr></table></div>
+
+  <hr/>
+  <p>
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology">Descripción de los cuadros anteriores</a>.
+  </p>
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://medicinaprepagada.coomeva.com.co/">Coomeva Medicina Prepagada</a>.  
+          Paquete salud.coomeva#0.1.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generado 
+  <span title="2026-12-07 08:51:00 -0500">
+    2026-12-07
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Enlaces: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Tabla de contenidos</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Informe de control de calidad</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

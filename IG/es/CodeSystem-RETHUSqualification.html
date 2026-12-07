@@ -1,0 +1,1206 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>CodeSystem: RETHUS Qualification - Guía de Implementación Coomeva v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+<link href="assets/css/coomeva-mp.css" rel="stylesheet" />
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.131"}
+    h3,h4,h5,h6{--heading-prefix:"2.131"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+<div id="project-nav" class="coomeva-brand">
+  <a id="project-logo" href="https://medicinaprepagada.coomeva.com.co/" no-external="true">
+    <img src="assets/images/coomeva-mp-horizontal.png"
+         alt="Coomeva Medicina Prepagada" width="501" height="97" />
+  </a>
+</div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación Coomeva</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Colombia bandera" src="../assets/images/col.svg" height="16" title="Colombia"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Inicio</a>
+  </li>
+  <li>
+    <a href="toc.html">Índice</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artefactos</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Resumen de artefactos</b></a></li><li><b>CodeSystem: RETHUS Qualification</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-codesystem -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Guía de Implementación Coomeva - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://salud.coomeva.com.co/interoperabilidad/IG/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Contenido narrativo</a>
+  </li>
+
+
+
+
+  
+    <li>
+      <a href="CodeSystem-RETHUSqualification.json.html">JSON</a>
+    </li>
+  
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+
+  <h2 id="root">CodeSystem: CodeSystem: RETHUS Qualification
+
+  </h2>
+
+  <table class="colstu" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>URL oficial</i>: <span class="copy-text">https://fhir.minsalud.gov.co/rda/CodeSystem/RETHUSqualification<button title="Haga clic para copiar la URL" class="btn-copy" data-clipboard-text="https://fhir.minsalud.gov.co/rda/CodeSystem/RETHUSqualification"/></span>
+      </td>
+      <td><i>Versión</i>:
+      <span class="copy-text">0.1.0<button title="Haga clic para copiar la URL versionada" class="btn-copy" data-clipboard-text="https://fhir.minsalud.gov.co/rda/CodeSystem/RETHUSqualification|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Habilite esto para ver los cambios desde la última versión oficial">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">¿Resaltar los cambios en el texto?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="4">
+        
+          Active
+          
+
+            a partir de 
+2024-11-19
+.
+          
+        
+      </td>
+
+      <td>
+        <a href="http://hl7.org/fhir/versions.html#maturity">Nivel de madurez</a>: 1
+        
+      </td>
+
+
+
+      <td><i>Nombre computable</i>: <span style="font-family: monospace;">RETHUSqualification</span></td>
+    </tr>
+
+
+
+
+
+    <tr>
+      <td colspan="6" data-fhir="generated"><p><em>Derechos de autor</em>: MinSalud Colombia, CC-BY-4.0 2006+</p>
+</td>
+    </tr>
+
+  </table>
+
+<div data-fhir="generated">
+<p>Code system for qualification of professional or technical competencies of healthcare practitioners.</p>
+
+<p>[ES: Sistema de codificación de cualificación de las competencias de los profesionales de salud.]</p>
+
+</div>
+
+<div data-fhir="generated">
+
+
+</div>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>Se hace referencia a este sistema de códigos en la definición de los siguientes conjuntos de valores:</p>
+
+  
+<ul>
+ <li><a href="ValueSet-RETHUSqualificationCodes.html">ValueSet: RETHUS Qualification Codes</a></li>
+</ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es" data-fhir="generated"><p class="res-header-id"></p><a name="RETHUSqualification"> </a><a name="hcRETHUSqualification"> </a>
+<div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: es</p></div><p>This case-sensitive code system <code>https://fhir.minsalud.gov.co/rda/CodeSystem/RETHUSqualification</code> defines the following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr>
+<tr><td style="white-space:nowrap">000<a name="RETHUSqualification-000"> </a></td>
+<td>Bacteriología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">001<a name="RETHUSqualification-001"> </a></td>
+<td>Enfermería</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">002<a name="RETHUSqualification-002"> </a></td>
+<td>Instrumentación quirúrgica</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">003<a name="RETHUSqualification-003"> </a></td>
+<td>Medicina</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">004<a name="RETHUSqualification-004"> </a></td>
+<td>Nutrición y dietética</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">005<a name="RETHUSqualification-005"> </a></td>
+<td>Odontología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">006<a name="RETHUSqualification-006"> </a></td>
+<td>Optometría</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">007<a name="RETHUSqualification-007"> </a></td>
+<td>Salud ocupacional</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">008<a name="RETHUSqualification-008"> </a></td>
+<td>Fisioterapia</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">009<a name="RETHUSqualification-009"> </a></td>
+<td>Terapia respiratoria</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">010<a name="RETHUSqualification-010"> </a></td>
+<td>Fonoaudiología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">011<a name="RETHUSqualification-011"> </a></td>
+<td>Terapia ocupacional</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">012<a name="RETHUSqualification-012"> </a></td>
+<td>Técnica profesional en fisioterapia</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">013<a name="RETHUSqualification-013"> </a></td>
+<td>Técnica profesional en fonoaudiología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">014<a name="RETHUSqualification-014"> </a></td>
+<td>Tecnología en radiología e imágenes diagnósticas</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">015<a name="RETHUSqualification-015"> </a></td>
+<td>Tecnología en terapia del lenguaje</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">016<a name="RETHUSqualification-016"> </a></td>
+<td>Tecnología en terapia ocupacional</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">017<a name="RETHUSqualification-017"> </a></td>
+<td>Tecnología en terapia respiratoria</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">018<a name="RETHUSqualification-018"> </a></td>
+<td>Técnica profesional en atención prehospitalaria</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">019<a name="RETHUSqualification-019"> </a></td>
+<td>Técnica profesional en enfermería</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">020<a name="RETHUSqualification-020"> </a></td>
+<td>Técnica profesional en salud pública</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">021<a name="RETHUSqualification-021"> </a></td>
+<td>Técnica profesional en salud oral</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">022<a name="RETHUSqualification-022"> </a></td>
+<td>Técnica profesional en citohistología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">024<a name="RETHUSqualification-024"> </a></td>
+<td>Técnica profesional en salud ocupacional</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">025<a name="RETHUSqualification-025"> </a></td>
+<td>Técnica profesional en instrumentación quirúrgica</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">027<a name="RETHUSqualification-027"> </a></td>
+<td>Técnico profesional en mecánica dental</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">030<a name="RETHUSqualification-030"> </a></td>
+<td>Técnica profesional en radiología e imag diag</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">031<a name="RETHUSqualification-031"> </a></td>
+<td>Técnica profesional en saneamiento ambiental</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">037<a name="RETHUSqualification-037"> </a></td>
+<td>Tecnología en mecánica dental</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">039<a name="RETHUSqualification-039"> </a></td>
+<td>Tecnología en instrumentación quirúrgica</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">040<a name="RETHUSqualification-040"> </a></td>
+<td>Tecnología en citohistología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">041<a name="RETHUSqualification-041"> </a></td>
+<td>Tecnología en atención prehospitalaria</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">044<a name="RETHUSqualification-044"> </a></td>
+<td>Tecnología en salud ocupacional</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">045<a name="RETHUSqualification-045"> </a></td>
+<td>Tecnología en regencia de farmacia</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">049<a name="RETHUSqualification-049"> </a></td>
+<td>Auxiliar en enfermería</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">050<a name="RETHUSqualification-050"> </a></td>
+<td>Auxiliar en salud pública</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">051<a name="RETHUSqualification-051"> </a></td>
+<td>Auxiliar en salud oral</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">052<a name="RETHUSqualification-052"> </a></td>
+<td>Auxiliar en servicios farmacéuticos</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">053<a name="RETHUSqualification-053"> </a></td>
+<td>Auxiliar administrativo en salud</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">054<a name="RETHUSqualification-054"> </a></td>
+<td>Auxiliar de droguería</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">055<a name="RETHUSqualification-055"> </a></td>
+<td>Auxiliar de enfermería</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">056<a name="RETHUSqualification-056"> </a></td>
+<td>Auxiliar de consultorio odontológico</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">057<a name="RETHUSqualification-057"> </a></td>
+<td>Auxiliar de higiene oral</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">058<a name="RETHUSqualification-058"> </a></td>
+<td>Promotor de saneamiento ambiental</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">059<a name="RETHUSqualification-059"> </a></td>
+<td>Promotor de salud</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">060<a name="RETHUSqualification-060"> </a></td>
+<td>Auxiliar de salud familiar y comunitaria</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">061<a name="RETHUSqualification-061"> </a></td>
+<td>Auxiliar de gerontología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">062<a name="RETHUSqualification-062"> </a></td>
+<td>Auxiliar de laboratorio clínico</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">064<a name="RETHUSqualification-064"> </a></td>
+<td>Auxiliar de radiología e imágenes diagnósticas</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">065<a name="RETHUSqualification-065"> </a></td>
+<td>Auxiliar en salud ocupacional</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">067<a name="RETHUSqualification-067"> </a></td>
+<td>Auxiliar en urgencias médicas</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">068<a name="RETHUSqualification-068"> </a></td>
+<td>Psicología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">070<a name="RETHUSqualification-070"> </a></td>
+<td>Química farmacéutica</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">076<a name="RETHUSqualification-076"> </a></td>
+<td>Técnica profesional en regencia de farmacia</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">077<a name="RETHUSqualification-077"> </a></td>
+<td>Técnica profesional en terapia ocupacional</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">543<a name="RETHUSqualification-543"> </a></td>
+<td>Tecnología en gerontología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">544<a name="RETHUSqualification-544"> </a></td>
+<td>Gerontología</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">545<a name="RETHUSqualification-545"> </a></td>
+<td>Técnica profesional en saneamiento básico</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">546<a name="RETHUSqualification-546"> </a></td>
+<td>Tecnología en radiodiagnóstico y radioterapia</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">999999<a name="RETHUSqualification-999999"> </a></td>
+<td>NO APLICA</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A01<a name="RETHUSqualification-A01"> </a></td>
+<td>Auxiliar administrativo en salud</td>
+<td>Auxiliar</td></tr>
+<tr><td style="white-space:nowrap">A02<a name="RETHUSqualification-A02"> </a></td>
+<td>Auxiliar en enfermería</td>
+<td>Auxiliar</td></tr>
+<tr><td style="white-space:nowrap">A03<a name="RETHUSqualification-A03"> </a></td>
+<td>Auxiliar en salud oral</td>
+<td>Auxiliar</td></tr>
+<tr><td style="white-space:nowrap">A04<a name="RETHUSqualification-A04"> </a></td>
+<td>Auxiliar en salud publica</td>
+<td>Auxiliar</td></tr>
+<tr><td style="white-space:nowrap">A05<a name="RETHUSqualification-A05"> </a></td>
+<td>Auxiliar en servicios farmacéuticos</td>
+<td>Auxiliar</td></tr>
+<tr><td style="white-space:nowrap">D01<a name="RETHUSqualification-D01"> </a></td>
+<td>Medicina Nuclear</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D02<a name="RETHUSqualification-D02"> </a></td>
+<td>Patología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D0201<a name="RETHUSqualification-D0201"> </a></td>
+<td>Especialización en Hematopatología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D0202<a name="RETHUSqualification-D0202"> </a></td>
+<td>Dermatopatología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D03<a name="RETHUSqualification-D03"> </a></td>
+<td>Radiología e Imágenes Diagnósticas</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D0301<a name="RETHUSqualification-D0301"> </a></td>
+<td>Imagen Corporal</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D0302<a name="RETHUSqualification-D0302"> </a></td>
+<td>Imagenología Oncológica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D0303<a name="RETHUSqualification-D0303"> </a></td>
+<td>Neuroradiología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D0304<a name="RETHUSqualification-D0304"> </a></td>
+<td>Radiología Intervencionista</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D0305<a name="RETHUSqualification-D0305"> </a></td>
+<td>Especialización en Radio Oncologia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">D0306<a name="RETHUSqualification-D0306"> </a></td>
+<td>Especialización en Ultrasonido Diagnostico</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">DA01<a name="RETHUSqualification-DA01"> </a></td>
+<td>DOCTORADO EN CIENCIAS DE LA SALUD</td>
+<td>Doctorado</td></tr>
+<tr><td style="white-space:nowrap">DA99<a name="RETHUSqualification-DA99"> </a></td>
+<td>Doctorado</td>
+<td>Doctorado</td></tr>
+<tr><td style="white-space:nowrap">E01<a name="RETHUSqualification-E01"> </a></td>
+<td>Salud familiar y comunitaria</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">E02<a name="RETHUSqualification-E02"> </a></td>
+<td>Salud ocupacional</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">E03<a name="RETHUSqualification-E03"> </a></td>
+<td>Enfermería en cuidado a las personas con heridas y ostomías</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">E05<a name="RETHUSqualification-E05"> </a></td>
+<td>ESPECIALIZACION EN ENFERMERIA EN CUIDADO CRITICO</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">E06<a name="RETHUSqualification-E06"> </a></td>
+<td>ESPECIALIZACION DE ENFERMERÍA CARDIOVASCULAR</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">E07<a name="RETHUSqualification-E07"> </a></td>
+<td>Especialización de Enfermería Oncologica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M01<a name="RETHUSqualification-M01"> </a></td>
+<td>Alergología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M0101<a name="RETHUSqualification-M0101"> </a></td>
+<td>Alergología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M02<a name="RETHUSqualification-M02"> </a></td>
+<td>Anestesiología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M0201<a name="RETHUSqualification-M0201"> </a></td>
+<td>Anestesiología Cardiovascular</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M0202<a name="RETHUSqualification-M0202"> </a></td>
+<td>Dolor y Cuidados Paliativos</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M0203<a name="RETHUSqualification-M0203"> </a></td>
+<td>Especialización en Anestesiologia Pediatrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M03<a name="RETHUSqualification-M03"> </a></td>
+<td>Dermatología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M0301<a name="RETHUSqualification-M0301"> </a></td>
+<td>Dermatología Oncológica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M0302<a name="RETHUSqualification-M0302"> </a></td>
+<td>Dermatología y Cirugia Dermatologica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M0303<a name="RETHUSqualification-M0303"> </a></td>
+<td>Inmunodermatología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M0304<a name="RETHUSqualification-M0304"> </a></td>
+<td>Dermatología pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M04<a name="RETHUSqualification-M04"> </a></td>
+<td>Genética Médica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M05<a name="RETHUSqualification-M05"> </a></td>
+<td>Medicina Aeroespacial</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M06<a name="RETHUSqualification-M06"> </a></td>
+<td>Medicina de Urgencias</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M07<a name="RETHUSqualification-M07"> </a></td>
+<td>Medicina del Deporte</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M08<a name="RETHUSqualification-M08"> </a></td>
+<td>Medicina del dolor y cuidados paliativos</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M09<a name="RETHUSqualification-M09"> </a></td>
+<td>Medicina del Trabajo</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M10<a name="RETHUSqualification-M10"> </a></td>
+<td>Medicina Estética</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M11<a name="RETHUSqualification-M11"> </a></td>
+<td>Medicina Familiar</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M12<a name="RETHUSqualification-M12"> </a></td>
+<td>Medicina Física y Rehabilitación</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1201<a name="RETHUSqualification-M1201"> </a></td>
+<td>Rehabilitación Oncológica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1202<a name="RETHUSqualification-M1202"> </a></td>
+<td>Rehabilitación pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1203<a name="RETHUSqualification-M1203"> </a></td>
+<td>Especialización en Marcapaso y Electrofisiología Invasiva</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M13<a name="RETHUSqualification-M13"> </a></td>
+<td>Medicina Interna</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1301<a name="RETHUSqualification-M1301"> </a></td>
+<td>Cardiología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M130101<a name="RETHUSqualification-M130101"> </a></td>
+<td>Cardiología Intervencionista y hemodinamia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M13010101<a name="RETHUSqualification-M13010101"> </a></td>
+<td>Especialista en Cardiología Intervencionista Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M13010102<a name="RETHUSqualification-M13010102"> </a></td>
+<td>CARDIOLOGIA INTERVENCIONISTA Y HEMODINAMIA PEDIATRICA</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M130102<a name="RETHUSqualification-M130102"> </a></td>
+<td>Especialización en Electrofisiología Cardiaca</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1302<a name="RETHUSqualification-M1302"> </a></td>
+<td>Cuidados Intensivos</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1303<a name="RETHUSqualification-M1303"> </a></td>
+<td>Endocrinología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1304<a name="RETHUSqualification-M1304"> </a></td>
+<td>Enfermedades infecciosas</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M130401<a name="RETHUSqualification-M130401"> </a></td>
+<td>Especializacion en Microbiologia y Parasitologia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1305<a name="RETHUSqualification-M1305"> </a></td>
+<td>Gastroenterología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1306<a name="RETHUSqualification-M1306"> </a></td>
+<td>Geriatría</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1307<a name="RETHUSqualification-M1307"> </a></td>
+<td>Hematología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M130701<a name="RETHUSqualification-M130701"> </a></td>
+<td>Especialización Hematología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1308<a name="RETHUSqualification-M1308"> </a></td>
+<td>Hematología y Oncología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1309<a name="RETHUSqualification-M1309"> </a></td>
+<td>Medicina Vascular</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1310<a name="RETHUSqualification-M1310"> </a></td>
+<td>Nefrología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1311<a name="RETHUSqualification-M1311"> </a></td>
+<td>Neumología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1312<a name="RETHUSqualification-M1312"> </a></td>
+<td>Oncología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M131201<a name="RETHUSqualification-M131201"> </a></td>
+<td>Especialización en Oncología Radioterápica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M131202<a name="RETHUSqualification-M131202"> </a></td>
+<td>Cirugia Oncologica Pediatrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1313<a name="RETHUSqualification-M1313"> </a></td>
+<td>Reumatología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1314<a name="RETHUSqualification-M1314"> </a></td>
+<td>Hepatología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M14<a name="RETHUSqualification-M14"> </a></td>
+<td>Neurología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1401<a name="RETHUSqualification-M1401"> </a></td>
+<td>Neurofisiología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1402<a name="RETHUSqualification-M1402"> </a></td>
+<td>Neurología Oncologica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1403<a name="RETHUSqualification-M1403"> </a></td>
+<td>EPILEPTOLOGÍA</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M15<a name="RETHUSqualification-M15"> </a></td>
+<td>Pediatría</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1501<a name="RETHUSqualification-M1501"> </a></td>
+<td>Cardiología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1502<a name="RETHUSqualification-M1502"> </a></td>
+<td>Hematología y Oncología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1503<a name="RETHUSqualification-M1503"> </a></td>
+<td>Infectología pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1504<a name="RETHUSqualification-M1504"> </a></td>
+<td>Nefrología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1505<a name="RETHUSqualification-M1505"> </a></td>
+<td>Neonatología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1506<a name="RETHUSqualification-M1506"> </a></td>
+<td>Neumología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1507<a name="RETHUSqualification-M1507"> </a></td>
+<td>Neurología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1508<a name="RETHUSqualification-M1508"> </a></td>
+<td>Oncología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1509<a name="RETHUSqualification-M1509"> </a></td>
+<td>Cuidado Intensivo Pediátrico</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1510<a name="RETHUSqualification-M1510"> </a></td>
+<td>Gastroenterología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1511<a name="RETHUSqualification-M1511"> </a></td>
+<td>Reumatología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1512<a name="RETHUSqualification-M1512"> </a></td>
+<td>Endocrinología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1513<a name="RETHUSqualification-M1513"> </a></td>
+<td>ALERGOLOGIA E INMUNOLOGIA CLINICA PEDIATRICA</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M16<a name="RETHUSqualification-M16"> </a></td>
+<td>Psiquiatría</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1601<a name="RETHUSqualification-M1601"> </a></td>
+<td>Psiquiatría de Enlace</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1602<a name="RETHUSqualification-M1602"> </a></td>
+<td>Psiquiatría pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1603<a name="RETHUSqualification-M1603"> </a></td>
+<td>Psiquiatría geriátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M1604<a name="RETHUSqualification-M1604"> </a></td>
+<td>Neuropsiquiatría</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M17<a name="RETHUSqualification-M17"> </a></td>
+<td>Toxicología Clínica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M18<a name="RETHUSqualification-M18"> </a></td>
+<td>Medicina forense</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M19<a name="RETHUSqualification-M19"> </a></td>
+<td>Radioterapia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M20<a name="RETHUSqualification-M20"> </a></td>
+<td>Medicina Homeopática</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">M21<a name="RETHUSqualification-M21"> </a></td>
+<td>Especialización en Farmacología Clínica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">MA01<a name="RETHUSqualification-MA01"> </a></td>
+<td>Maestría en Medicina Alternativa</td>
+<td>Maestría</td></tr>
+<tr><td style="white-space:nowrap">MA09<a name="RETHUSqualification-MA09"> </a></td>
+<td>MAESTRIA EN SALUD PÚBLICA</td>
+<td>Maestría</td></tr>
+<tr><td style="white-space:nowrap">MA15<a name="RETHUSqualification-MA15"> </a></td>
+<td>MAESTRÍA EN EPIDEMIOLOGÍA</td>
+<td>Maestría</td></tr>
+<tr><td style="white-space:nowrap">MA20<a name="RETHUSqualification-MA20"> </a></td>
+<td>MAESTRÍA EN BIOLOGÍA Y CLINICA DEL CANCER</td>
+<td>Maestría</td></tr>
+<tr><td style="white-space:nowrap">MA99<a name="RETHUSqualification-MA99"> </a></td>
+<td>Maestria</td>
+<td>Maestría</td></tr>
+<tr><td style="white-space:nowrap">OD01<a name="RETHUSqualification-OD01"> </a></td>
+<td>Ortodoncia y Ortopedia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD0101<a name="RETHUSqualification-OD0101"> </a></td>
+<td>Ortopedia Maxilar</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD0102<a name="RETHUSqualification-OD0102"> </a></td>
+<td>Operatoria Dental Estética</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD0103<a name="RETHUSqualification-OD0103"> </a></td>
+<td>Maestría en ciencias en enfasis en ortodoncia</td>
+<td>Maestría</td></tr>
+<tr><td style="white-space:nowrap">OD02<a name="RETHUSqualification-OD02"> </a></td>
+<td>Rehabilitación Oral</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD03<a name="RETHUSqualification-OD03"> </a></td>
+<td>Odontopediatría</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD04<a name="RETHUSqualification-OD04"> </a></td>
+<td>Endodoncia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD05<a name="RETHUSqualification-OD05"> </a></td>
+<td>Periodoncia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD0501<a name="RETHUSqualification-OD0501"> </a></td>
+<td>Periodoncia e Implantologia Oral</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD06<a name="RETHUSqualification-OD06"> </a></td>
+<td>Cirugía Oral</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD07<a name="RETHUSqualification-OD07"> </a></td>
+<td>Cirugía Maxilofacial</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD0701<a name="RETHUSqualification-OD0701"> </a></td>
+<td>Cirugia Oncologica Maxilofacial</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD0702<a name="RETHUSqualification-OD0702"> </a></td>
+<td>Cirugía oral y maxilofacial</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD08<a name="RETHUSqualification-OD08"> </a></td>
+<td>Radiología Oral</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD0801<a name="RETHUSqualification-OD0801"> </a></td>
+<td>Radiología Dento Maxilofacial</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD09<a name="RETHUSqualification-OD09"> </a></td>
+<td>Estomatologia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD0901<a name="RETHUSqualification-OD0901"> </a></td>
+<td>Estomatologia y Cirugia Oral</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD10<a name="RETHUSqualification-OD10"> </a></td>
+<td>Implantologia Oral y Reconstructiva</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD11<a name="RETHUSqualification-OD11"> </a></td>
+<td>Operatoria Dental Estética</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD12<a name="RETHUSqualification-OD12"> </a></td>
+<td>Odontología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD13<a name="RETHUSqualification-OD13"> </a></td>
+<td>Especialista en protesis maxilofacial</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">OD14<a name="RETHUSqualification-OD14"> </a></td>
+<td>Especialista en prostodoncia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">P01<a name="RETHUSqualification-P01"> </a></td>
+<td>Bacteriología</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P02<a name="RETHUSqualification-P02"> </a></td>
+<td>Microbiología y bioanálisis</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P03<a name="RETHUSqualification-P03"> </a></td>
+<td>Enfermería</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P0301<a name="RETHUSqualification-P0301"> </a></td>
+<td>Perfusion y Circulacion Extracorporea</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">P04<a name="RETHUSqualification-P04"> </a></td>
+<td>Fisioterapia</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P0401<a name="RETHUSqualification-P0401"> </a></td>
+<td>Doctora en Fisioterapia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">P05<a name="RETHUSqualification-P05"> </a></td>
+<td>Fonoaudiología</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P0501<a name="RETHUSqualification-P0501"> </a></td>
+<td>Trastorno del Lenguaje y del Habla</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">P06<a name="RETHUSqualification-P06"> </a></td>
+<td>Instrumentación quirúrgica</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P07<a name="RETHUSqualification-P07"> </a></td>
+<td>Medicina</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P08<a name="RETHUSqualification-P08"> </a></td>
+<td>Nutrición y dietética</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P09<a name="RETHUSqualification-P09"> </a></td>
+<td>Odontología</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P0901<a name="RETHUSqualification-P0901"> </a></td>
+<td>Doctor en odontología</td>
+<td>Doctorado</td></tr>
+<tr><td style="white-space:nowrap">P10<a name="RETHUSqualification-P10"> </a></td>
+<td>Optometría</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P11<a name="RETHUSqualification-P11"> </a></td>
+<td>Psicología</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P12<a name="RETHUSqualification-P12"> </a></td>
+<td>Seguridad y salud en el trabajo</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P13<a name="RETHUSqualification-P13"> </a></td>
+<td>Terapia ocupacional</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P14<a name="RETHUSqualification-P14"> </a></td>
+<td>Terapia respiratoria</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P15<a name="RETHUSqualification-P15"> </a></td>
+<td>Terapia psicosocial</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P16<a name="RETHUSqualification-P16"> </a></td>
+<td>Gerontología</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P17<a name="RETHUSqualification-P17"> </a></td>
+<td>Química Farmacéutica</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">P1701<a name="RETHUSqualification-P1701"> </a></td>
+<td>Doctorado en Bioquímica clinica, nutrición y patología molecular</td>
+<td>Doctorado</td></tr>
+<tr><td style="white-space:nowrap">P1702<a name="RETHUSqualification-P1702"> </a></td>
+<td>Especialista en Análisis Clínicos</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">P18<a name="RETHUSqualification-P18"> </a></td>
+<td>ORTOPTISTA</td>
+<td>Universitaria</td></tr>
+<tr><td style="white-space:nowrap">Q01<a name="RETHUSqualification-Q01"> </a></td>
+<td>Cirugía General</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0101<a name="RETHUSqualification-Q0101"> </a></td>
+<td>Cirugía Cardiovascular</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0102<a name="RETHUSqualification-Q0102"> </a></td>
+<td>Cirugía de Cabeza y Cuello</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0103<a name="RETHUSqualification-Q0103"> </a></td>
+<td>Cirugía de Mama y tumores de Tejidos Blandos</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0104<a name="RETHUSqualification-Q0104"> </a></td>
+<td>Cirugía de Tórax</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0105<a name="RETHUSqualification-Q0105"> </a></td>
+<td>Cirugía Gastrointestinal</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0106<a name="RETHUSqualification-Q0106"> </a></td>
+<td>Cirugía Oncológica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q010601<a name="RETHUSqualification-Q010601"> </a></td>
+<td>Cirugía Oncológica de Cabeza y Cuello</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0107<a name="RETHUSqualification-Q0107"> </a></td>
+<td>Coloproctología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0108<a name="RETHUSqualification-Q0108"> </a></td>
+<td>Cirugía de Trasplantes</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0109<a name="RETHUSqualification-Q0109"> </a></td>
+<td>Cirugía vascular y angiología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0110<a name="RETHUSqualification-Q0110"> </a></td>
+<td>Cirugía vascular periférica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0111<a name="RETHUSqualification-Q0111"> </a></td>
+<td>Cirugía Endoscópica Gastrointestinal</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0112<a name="RETHUSqualification-Q0112"> </a></td>
+<td>Cirugía Cardiovascular Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0113<a name="RETHUSqualification-Q0113"> </a></td>
+<td>Cirugía Laparoscópica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q02<a name="RETHUSqualification-Q02"> </a></td>
+<td>Cirugía Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q03<a name="RETHUSqualification-Q03"> </a></td>
+<td>Cirugía Plástica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0301<a name="RETHUSqualification-Q0301"> </a></td>
+<td>Cirugía Plástica Facial</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0302<a name="RETHUSqualification-Q0302"> </a></td>
+<td>Cirugía Plástica Oncológica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0303<a name="RETHUSqualification-Q0303"> </a></td>
+<td>Cirugía plástica de mano</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0304<a name="RETHUSqualification-Q0304"> </a></td>
+<td>Cirugía Plástica Reconstructiva y Estética</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q030401<a name="RETHUSqualification-Q030401"> </a></td>
+<td>Especialista en Microcirugía General y Reconstructiva</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q04<a name="RETHUSqualification-Q04"> </a></td>
+<td>Ginecología y Obstetricia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0401<a name="RETHUSqualification-Q0401"> </a></td>
+<td>Ginecología Oncológica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0402<a name="RETHUSqualification-Q0402"> </a></td>
+<td>Medicina Materno Fetal</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0403<a name="RETHUSqualification-Q0403"> </a></td>
+<td>Medicina reproductiva</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0404<a name="RETHUSqualification-Q0404"> </a></td>
+<td>Mastología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q05<a name="RETHUSqualification-Q05"> </a></td>
+<td>Neurocirugía</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q06<a name="RETHUSqualification-Q06"> </a></td>
+<td>Oftalmología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0601<a name="RETHUSqualification-Q0601"> </a></td>
+<td>Oftalmología Oncológica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0602<a name="RETHUSqualification-Q0602"> </a></td>
+<td>Oftalmología pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0603<a name="RETHUSqualification-Q0603"> </a></td>
+<td>Retina y vitreo</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0604<a name="RETHUSqualification-Q0604"> </a></td>
+<td>Especializacion en Cornea y Cirugia Refractiva</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0605<a name="RETHUSqualification-Q0605"> </a></td>
+<td>Oculoplastia, Orbita y Via Lagrimal</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q07<a name="RETHUSqualification-Q07"> </a></td>
+<td>Ortopedia y Traumatología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0701<a name="RETHUSqualification-Q0701"> </a></td>
+<td>Cirugía de pie y tobillo</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0702<a name="RETHUSqualification-Q0702"> </a></td>
+<td>Cirugía de Columna</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0703<a name="RETHUSqualification-Q0703"> </a></td>
+<td>Cirugía de cadera y rodilla</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0704<a name="RETHUSqualification-Q0704"> </a></td>
+<td>Cirugía de Mano</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0705<a name="RETHUSqualification-Q0705"> </a></td>
+<td>Ortopedia Infantil</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0706<a name="RETHUSqualification-Q0706"> </a></td>
+<td>Ortopedia Oncológica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q08<a name="RETHUSqualification-Q08"> </a></td>
+<td>Otorrinolaringología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0801<a name="RETHUSqualification-Q0801"> </a></td>
+<td>Laringología y Vía Superior</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0802<a name="RETHUSqualification-Q0802"> </a></td>
+<td>Otología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0803<a name="RETHUSqualification-Q0803"> </a></td>
+<td>Especialización en Cirugía Otológica de Cabeza y Cuello</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0804<a name="RETHUSqualification-Q0804"> </a></td>
+<td>Especialización en Otologia y Otoneurologia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0805<a name="RETHUSqualification-Q0805"> </a></td>
+<td>Neurotologia</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0806<a name="RETHUSqualification-Q0806"> </a></td>
+<td>ESPECIALISTA EN OTORRINOLARINGOLOGÍA PEDIÁTRICA</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q09<a name="RETHUSqualification-Q09"> </a></td>
+<td>Urología</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0901<a name="RETHUSqualification-Q0901"> </a></td>
+<td>Urología Pediátrica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">Q0902<a name="RETHUSqualification-Q0902"> </a></td>
+<td>Urología Oncológica</td>
+<td>Especialización</td></tr>
+<tr><td style="white-space:nowrap">T01<a name="RETHUSqualification-T01"> </a></td>
+<td>Tecnología  en mecánica dental</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T02<a name="RETHUSqualification-T02"> </a></td>
+<td>Tecnología en atención prehospitalaria</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T03<a name="RETHUSqualification-T03"> </a></td>
+<td>Tecnología en citohistología</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T04<a name="RETHUSqualification-T04"> </a></td>
+<td>Tecnología en desarrollo y adaptación de prótesis y ortesis</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T05<a name="RETHUSqualification-T05"> </a></td>
+<td>Tecnología en seguridad y salud en el trabajo</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T06<a name="RETHUSqualification-T06"> </a></td>
+<td>Tecnología en laboratorio de prótesis dental</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T07<a name="RETHUSqualification-T07"> </a></td>
+<td>Tecnología en laboratorio de rehabilitación dental</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T08<a name="RETHUSqualification-T08"> </a></td>
+<td>Tecnología en laboratorio dental</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T09<a name="RETHUSqualification-T09"> </a></td>
+<td>Tecnología en manejo de fuentes abiertas de uso diagnóstico y terapéutico</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T10<a name="RETHUSqualification-T10"> </a></td>
+<td>Tecnología en mecánica dental</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T11<a name="RETHUSqualification-T11"> </a></td>
+<td>Tecnología en promoción de la salud</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T12<a name="RETHUSqualification-T12"> </a></td>
+<td>Tecnología en radiodiagnóstico y radioterapia</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T13<a name="RETHUSqualification-T13"> </a></td>
+<td>Tecnología en radiología e imágenes diagnósticas</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T14<a name="RETHUSqualification-T14"> </a></td>
+<td>Tecnología en regencia de farmacia</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T15<a name="RETHUSqualification-T15"> </a></td>
+<td>Tecnología en sanidad naval</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T16<a name="RETHUSqualification-T16"> </a></td>
+<td>Tecnología en radioterapia</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">T17<a name="RETHUSqualification-T17"> </a></td>
+<td>Tecnología en Nutrición y Dietética</td>
+<td>Tecnología</td></tr>
+<tr><td style="white-space:nowrap">TC01<a name="RETHUSqualification-TC01"> </a></td>
+<td>Técnico profesional en atención prehospitalaria</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC02<a name="RETHUSqualification-TC02"> </a></td>
+<td>Técnico profesional en seguridad y salud en el trabajo</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC03<a name="RETHUSqualification-TC03"> </a></td>
+<td>Técnico profesional en laboratorio de prótesis dental</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC04<a name="RETHUSqualification-TC04"> </a></td>
+<td>Técnico profesional en mecánica dental</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC05<a name="RETHUSqualification-TC05"> </a></td>
+<td>Técnico profesional en saneamiento básico</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC06<a name="RETHUSqualification-TC06"> </a></td>
+<td>Técnico profesional en tanatopraxia</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC07<a name="RETHUSqualification-TC07"> </a></td>
+<td>Técnico profesional en citohistología</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC08<a name="RETHUSqualification-TC08"> </a></td>
+<td>Técnico profesional en salud oral</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC09<a name="RETHUSqualification-TC09"> </a></td>
+<td>Tecnico Profesional en Terapia Ocupacional</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC10<a name="RETHUSqualification-TC10"> </a></td>
+<td>Tecnico Profesional en Fisioterapia</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">TC11<a name="RETHUSqualification-TC11"> </a></td>
+<td>Tecnico Profesional en Laboratorio</td>
+<td>Técnico profesional</td></tr>
+<tr><td style="white-space:nowrap">V04<a name="RETHUSqualification-V04"> </a></td>
+<td>ESPECIALIZACIÓN EN SEGURIDAD DEL PACIENTE</td>
+<td>Especialización</td></tr></table></div>
+
+  <hr/>
+  <p>
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology">Descripción de los cuadros anteriores</a>.
+  </p>
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://medicinaprepagada.coomeva.com.co/">Coomeva Medicina Prepagada</a>.  
+          Paquete salud.coomeva#0.1.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generado 
+  <span title="2026-12-07 08:51:00 -0500">
+    2026-12-07
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Enlaces: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Tabla de contenidos</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Informe de control de calidad</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+
