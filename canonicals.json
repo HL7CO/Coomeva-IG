@@ -1,0 +1,973 @@
+[{
+  "id" : "CIUO88AC",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/CIUO88AC",
+  "version" : "0.1.0",
+  "name" : "CIUO88AC"
+},
+{
+  "id" : "CUMS",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/CUMS",
+  "version" : "0.1.0",
+  "name" : "CUMS"
+},
+{
+  "id" : "CUPS",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/CUPS",
+  "version" : "0.1.0",
+  "name" : "CUPS"
+},
+{
+  "id" : "ClaseTriage",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ClaseTriage",
+  "version" : "0.1.0",
+  "name" : "ClaseTriage"
+},
+{
+  "id" : "ColombianDisabilityClassification",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianDisabilityClassification",
+  "version" : "0.1.0",
+  "name" : "ColombianDisabilityClassification"
+},
+{
+  "id" : "ColombianEthnicGroup",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianEthnicGroup",
+  "version" : "0.1.0",
+  "name" : "ColombianEthnicGroup"
+},
+{
+  "id" : "ColombianGenderGroup",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianGenderGroup",
+  "version" : "0.1.0",
+  "name" : "ColombianGenderGroup"
+},
+{
+  "id" : "ColombianGenderIdentity",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianGenderIdentity",
+  "version" : "0.1.0",
+  "name" : "ColombianGenderIdentity"
+},
+{
+  "id" : "ColombianHealthcareLevel",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianHealthcareLevel",
+  "version" : "0.1.0",
+  "name" : "ColombianHealthcareLevel"
+},
+{
+  "id" : "ColombianLegalNatureType",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianLegalNatureType",
+  "version" : "0.1.0",
+  "name" : "ColombianLegalNatureType"
+},
+{
+  "id" : "ColombianPersonIdentifier",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianPersonIdentifier",
+  "version" : "0.1.0",
+  "name" : "ColombianPersonIdentifier"
+},
+{
+  "id" : "ColombianProviderClass",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianProviderClass",
+  "version" : "0.1.0",
+  "name" : "ColombianProviderClass"
+},
+{
+  "id" : "ColombianResidenceZone",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianResidenceZone",
+  "version" : "0.1.0",
+  "name" : "ColombianResidenceZone"
+},
+{
+  "id" : "ColombianTechModality",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianTechModality",
+  "version" : "0.1.0",
+  "name" : "ColombianTechModality"
+},
+{
+  "id" : "DIVIPOLA",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/DIVIPOLA",
+  "version" : "0.1.0",
+  "name" : "DIVIPOLA"
+},
+{
+  "id" : "EntornoAtencion",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/EntornoAtencion",
+  "version" : "0.1.0",
+  "name" : "EntornoAtencion"
+},
+{
+  "id" : "GrupoServicios",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/GrupoServicios",
+  "version" : "0.1.0",
+  "name" : "GrupoServicios"
+},
+{
+  "id" : "ISO31661",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ISO31661",
+  "version" : "0.1.0",
+  "name" : "ISO31661"
+},
+{
+  "id" : "IUM",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/IUM",
+  "version" : "0.1.0",
+  "name" : "IUM"
+},
+{
+  "id" : "IUMPrimerNivel",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/IUMPrimerNivel",
+  "version" : "0.1.0",
+  "name" : "IUMPrimerNivel"
+},
+{
+  "id" : "ParentescoAntecedente",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/ParentescoAntecedente",
+  "version" : "0.1.0",
+  "name" : "ParentescoAntecedente"
+},
+{
+  "id" : "RETHUSqualification",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/RETHUSqualification",
+  "version" : "0.1.0",
+  "name" : "RETHUSqualification"
+},
+{
+  "id" : "VAD",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.minsalud.gov.co/rda/CodeSystem/VAD",
+  "version" : "0.1.0",
+  "name" : "VAD"
+},
+{
+  "id" : "ExtensionBiologicalGender",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionBiologicalGender",
+  "version" : "0.1.0",
+  "name" : "ExtensionBiologicalGender"
+},
+{
+  "id" : "ExtensionCountryCode",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionCountryCode",
+  "version" : "0.1.0",
+  "name" : "CountryCode"
+},
+{
+  "id" : "ExtensionDivipolaDepartment",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionDivipolaDepartment",
+  "version" : "0.1.0",
+  "name" : "ExtensionDivipolaDepartment"
+},
+{
+  "id" : "ExtensionDivipolaMunicipality",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionDivipolaMunicipality",
+  "version" : "0.1.0",
+  "name" : "ExtensionDivipolaMunicipality"
+},
+{
+  "id" : "ExtensionFathersFamilyName",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionFathersFamilyName",
+  "version" : "0.1.0",
+  "name" : "ExtensionFathersFamilyName"
+},
+{
+  "id" : "ExtensionMothersFamilyName",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionMothersFamilyName",
+  "version" : "0.1.0",
+  "name" : "ExtensionMothersFamilyName"
+},
+{
+  "id" : "ExtensionPatientDisability",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionPatientDisability",
+  "version" : "0.1.0",
+  "name" : "ExtensionPatientDisability"
+},
+{
+  "id" : "ExtensionPatientEthnicity",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionPatientEthnicity",
+  "version" : "0.1.0",
+  "name" : "ExtensionPatientEthnicity"
+},
+{
+  "id" : "ExtensionPatientGenderIdentity",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionPatientGenderIdentity",
+  "version" : "0.1.0",
+  "name" : "ExtensionPatientGenderIdentity"
+},
+{
+  "id" : "ExtensionPatientNationality",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionPatientNationality",
+  "version" : "0.1.0",
+  "name" : "ExtensionPatientNationality"
+},
+{
+  "id" : "ExtensionResidenceZone",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionResidenceZone",
+  "version" : "0.1.0",
+  "name" : "ExtensionResidenceZone"
+},
+{
+  "id" : "CIUO88ACCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/CIUO88ACCodes",
+  "version" : "0.1.0",
+  "name" : "CIUO88AC"
+},
+{
+  "id" : "CUPSProcedureCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/CUPSProcedureCodes",
+  "version" : "0.1.0",
+  "name" : "CUPSProcedureCodes"
+},
+{
+  "id" : "ClaseTriageCodigos",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ClaseTriageCodigos",
+  "version" : "0.1.0",
+  "name" : "ClaseTriageCodigos"
+},
+{
+  "id" : "ColombianDisabilityClassificationCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianDisabilityClassificationCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianDisabilityClassificationCodes"
+},
+{
+  "id" : "ColombianEthnicGroupCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianEthnicGroupCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianEthnicGroupCodes"
+},
+{
+  "id" : "ColombianGenderGroupCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianGenderGroupCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianGenderGroupCodes"
+},
+{
+  "id" : "ColombianGenderIdentityCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianGenderIdentityCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianGenderIdentityCodes"
+},
+{
+  "id" : "ColombianHealthcareLevelCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianHealthcareLevelCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianHealthcareLevel"
+},
+{
+  "id" : "ColombianLegalNatureTypeCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianLegalNatureTypeCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianLegalNatureType"
+},
+{
+  "id" : "ColombianPersonIdentifierCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianPersonIdentifierCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianPersonIdentifierCodes"
+},
+{
+  "id" : "ColombianProviderClassCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianProviderClassCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianProviderClass"
+},
+{
+  "id" : "ColombianResidenceZoneCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianResidenceZoneCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianResidenceZoneCodes"
+},
+{
+  "id" : "ColombianTechModalityCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ColombianTechModalityCodes",
+  "version" : "0.1.0",
+  "name" : "ColombianTechModalityCodes"
+},
+{
+  "id" : "DIVIPOLAdepartments",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/DIVIPOLAdepartments",
+  "version" : "0.1.0",
+  "name" : "DIVIPOLAdepartments"
+},
+{
+  "id" : "DIVIPOLAmunicipalities",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/DIVIPOLAmunicipalities",
+  "version" : "0.1.0",
+  "name" : "DIVIPOLAmunicipalities"
+},
+{
+  "id" : "EntornoAtencionCodigos",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/EntornoAtencionCodigos",
+  "version" : "0.1.0",
+  "name" : "EntornoAtencionCodigos"
+},
+{
+  "id" : "GrupoServiciosCodigos",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/GrupoServiciosCodigos",
+  "version" : "0.1.0",
+  "name" : "GrupoServiciosCodigos"
+},
+{
+  "id" : "ICD10Codes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ICD10Codes",
+  "version" : "0.1.0",
+  "name" : "ICD10CO"
+},
+{
+  "id" : "ISO31661N",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ISO31661N",
+  "version" : "0.1.0",
+  "name" : "Iso31661N"
+},
+{
+  "id" : "IUMCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/IUMCodes",
+  "version" : "0.1.0",
+  "name" : "IUMCodes"
+},
+{
+  "id" : "IUMPrimerNivelCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/IUMPrimerNivelCodes",
+  "version" : "0.1.0",
+  "name" : "IUMPrimerNivelCodes"
+},
+{
+  "id" : "ParentescoAntecedenteCodigos",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/ParentescoAntecedenteCodigos",
+  "version" : "0.1.0",
+  "name" : "ParentescoAntecedenteCodigos"
+},
+{
+  "id" : "RETHUSqualificationCodes",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/RETHUSqualificationCodes",
+  "version" : "0.1.0",
+  "name" : "RETHUSqualification"
+},
+{
+  "id" : "VADCodigos",
+  "type" : "ValueSet",
+  "url" : "https://fhir.minsalud.gov.co/rda/ValueSet/VADCodigos",
+  "version" : "0.1.0",
+  "name" : "VADCodigos"
+},
+{
+  "id" : "contact-channel-coomeva",
+  "type" : "CodeSystem",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/CodeSystem/contact-channel-coomeva",
+  "version" : "0.1.0",
+  "name" : "ContactChannelCoomevaCS"
+},
+{
+  "id" : "measurement-quality-coomeva",
+  "type" : "CodeSystem",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/CodeSystem/measurement-quality-coomeva",
+  "version" : "0.1.0",
+  "name" : "MeasurementQualityCoomevaCS"
+},
+{
+  "id" : "network-type-coomeva",
+  "type" : "CodeSystem",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/CodeSystem/network-type-coomeva",
+  "version" : "0.1.0",
+  "name" : "NetworkTypeCoomevaCS"
+},
+{
+  "id" : "service-complexity-coomeva",
+  "type" : "CodeSystem",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/CodeSystem/service-complexity-coomeva",
+  "version" : "0.1.0",
+  "name" : "ServiceComplexityCoomevaCS"
+},
+{
+  "id" : "salud.coomeva",
+  "type" : "ImplementationGuide",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ImplementationGuide/salud.coomeva",
+  "version" : "0.1.0",
+  "name" : "Coomeva"
+},
+{
+  "id" : "questionnaire-ejemplo-1",
+  "type" : "Questionnaire",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/Questionnaire/questionnaire-ejemplo-1",
+  "version" : "0.1.0",
+  "name" : "InstrumentoSintetico1"
+},
+{
+  "id" : "questionnaire-ejemplo-2",
+  "type" : "Questionnaire",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/Questionnaire/questionnaire-ejemplo-2",
+  "version" : "0.1.0",
+  "name" : "InstrumentoSintetico2"
+},
+{
+  "id" : "address-zone-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/address-zone-coomeva",
+  "version" : "0.1.0",
+  "name" : "AddressZoneCoomeva"
+},
+{
+  "id" : "allergy-intolerance-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/allergy-intolerance-coomeva",
+  "version" : "0.1.0",
+  "name" : "AllergyIntoleranceCoomeva"
+},
+{
+  "id" : "appointment-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/appointment-coomeva",
+  "version" : "0.1.0",
+  "name" : "AppointmentCoomeva"
+},
+{
+  "id" : "care-plan-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/care-plan-coomeva",
+  "version" : "0.1.0",
+  "name" : "CarePlanCoomeva"
+},
+{
+  "id" : "claim-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/claim-coomeva",
+  "version" : "0.1.0",
+  "name" : "ClaimCoomeva"
+},
+{
+  "id" : "communication-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/communication-coomeva",
+  "version" : "0.1.0",
+  "name" : "CommunicationCoomeva"
+},
+{
+  "id" : "condition-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/condition-coomeva",
+  "version" : "0.1.0",
+  "name" : "ConditionCoomeva"
+},
+{
+  "id" : "condition-history-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/condition-history-coomeva",
+  "version" : "0.1.0",
+  "name" : "ConditionHistoryCoomeva"
+},
+{
+  "id" : "consent-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/consent-coomeva",
+  "version" : "0.1.0",
+  "name" : "ConsentCoomeva"
+},
+{
+  "id" : "contact-channel-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/contact-channel-coomeva",
+  "version" : "0.1.0",
+  "name" : "ContactChannelCoomeva"
+},
+{
+  "id" : "contract-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/contract-coomeva",
+  "version" : "0.1.0",
+  "name" : "ContractCoomeva"
+},
+{
+  "id" : "coverage-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/coverage-coomeva",
+  "version" : "0.1.0",
+  "name" : "CoverageCoomeva"
+},
+{
+  "id" : "detected-issue-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/detected-issue-coomeva",
+  "version" : "0.1.0",
+  "name" : "DetectedIssueCoomeva"
+},
+{
+  "id" : "device-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/device-coomeva",
+  "version" : "0.1.0",
+  "name" : "DeviceCoomeva"
+},
+{
+  "id" : "device-metric-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/device-metric-coomeva",
+  "version" : "0.1.0",
+  "name" : "DeviceMetricCoomeva"
+},
+{
+  "id" : "diagnostic-report-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/diagnostic-report-coomeva",
+  "version" : "0.1.0",
+  "name" : "DiagnosticReportCoomeva"
+},
+{
+  "id" : "diagnostic-report-imaging-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/diagnostic-report-imaging-coomeva",
+  "version" : "0.1.0",
+  "name" : "DiagnosticReportImagingCoomeva"
+},
+{
+  "id" : "encounter-ambulatory-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/encounter-ambulatory-coomeva",
+  "version" : "0.1.0",
+  "name" : "EncounterAmbulatoryCoomeva"
+},
+{
+  "id" : "encounter-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/encounter-coomeva",
+  "version" : "0.1.0",
+  "name" : "EncounterCoomeva"
+},
+{
+  "id" : "encounter-emergency-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/encounter-emergency-coomeva",
+  "version" : "0.1.0",
+  "name" : "EncounterEmergencyCoomeva"
+},
+{
+  "id" : "encounter-hospitalization-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/encounter-hospitalization-coomeva",
+  "version" : "0.1.0",
+  "name" : "EncounterHospitalizationCoomeva"
+},
+{
+  "id" : "episode-of-care-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/episode-of-care-coomeva",
+  "version" : "0.1.0",
+  "name" : "EpisodeOfCareCoomeva"
+},
+{
+  "id" : "family-member-history-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/family-member-history-coomeva",
+  "version" : "0.1.0",
+  "name" : "FamilyMemberHistoryCoomeva"
+},
+{
+  "id" : "flag-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/flag-coomeva",
+  "version" : "0.1.0",
+  "name" : "FlagCoomeva"
+},
+{
+  "id" : "healthcare-service-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/healthcare-service-coomeva",
+  "version" : "0.1.0",
+  "name" : "HealthcareServiceCoomeva"
+},
+{
+  "id" : "imaging-study-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/imaging-study-coomeva",
+  "version" : "0.1.0",
+  "name" : "ImagingStudyCoomeva"
+},
+{
+  "id" : "immunization-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/immunization-coomeva",
+  "version" : "0.1.0",
+  "name" : "ImmunizationCoomeva"
+},
+{
+  "id" : "location-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/location-coomeva",
+  "version" : "0.1.0",
+  "name" : "LocationCoomeva"
+},
+{
+  "id" : "location-operation-period-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/location-operation-period-coomeva",
+  "version" : "0.1.0",
+  "name" : "LocationOperationPeriodCoomeva"
+},
+{
+  "id" : "measurement-quality-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/measurement-quality-coomeva",
+  "version" : "0.1.0",
+  "name" : "MeasurementQualityCoomeva"
+},
+{
+  "id" : "medication-administration-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/medication-administration-coomeva",
+  "version" : "0.1.0",
+  "name" : "MedicationAdministrationCoomeva"
+},
+{
+  "id" : "medication-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/medication-coomeva",
+  "version" : "0.1.0",
+  "name" : "MedicationCoomeva"
+},
+{
+  "id" : "medication-dispense-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/medication-dispense-coomeva",
+  "version" : "0.1.0",
+  "name" : "MedicationDispenseCoomeva"
+},
+{
+  "id" : "medication-request-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/medication-request-coomeva",
+  "version" : "0.1.0",
+  "name" : "MedicationRequestCoomeva"
+},
+{
+  "id" : "observation-blood-group-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-blood-group-coomeva",
+  "version" : "0.1.0",
+  "name" : "ObservationBloodGroupCoomeva"
+},
+{
+  "id" : "observation-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-coomeva",
+  "version" : "0.1.0",
+  "name" : "ObservationCoomeva"
+},
+{
+  "id" : "observation-laboratory-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-laboratory-coomeva",
+  "version" : "0.1.0",
+  "name" : "ObservationLaboratoryCoomeva"
+},
+{
+  "id" : "observation-lifestyle-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-lifestyle-coomeva",
+  "version" : "0.1.0",
+  "name" : "ObservationLifestyleCoomeva"
+},
+{
+  "id" : "observation-occupation-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-occupation-coomeva",
+  "version" : "0.1.0",
+  "name" : "ObservationOccupationCoomeva"
+},
+{
+  "id" : "observation-promcoomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-promcoomeva",
+  "version" : "0.1.0",
+  "name" : "ObservationPROMCoomeva"
+},
+{
+  "id" : "observation-remote-monitoring-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-remote-monitoring-coomeva",
+  "version" : "0.1.0",
+  "name" : "ObservationRemoteMonitoringCoomeva"
+},
+{
+  "id" : "observation-triage-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-triage-coomeva",
+  "version" : "0.1.0",
+  "name" : "ObservationTriageCoomeva"
+},
+{
+  "id" : "organization-affiliation-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/organization-affiliation-coomeva",
+  "version" : "0.1.0",
+  "name" : "OrganizationAffiliationCoomeva"
+},
+{
+  "id" : "organization-payer-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/organization-payer-coomeva",
+  "version" : "0.1.0",
+  "name" : "OrganizationPayerCoomeva"
+},
+{
+  "id" : "organization-provider-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/organization-provider-coomeva",
+  "version" : "0.1.0",
+  "name" : "OrganizationProviderCoomeva"
+},
+{
+  "id" : "patient-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/patient-coomeva",
+  "version" : "0.1.0",
+  "name" : "PatientCoomeva"
+},
+{
+  "id" : "practitioner-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/practitioner-coomeva",
+  "version" : "0.1.0",
+  "name" : "PractitionerCoomeva"
+},
+{
+  "id" : "practitioner-nationality-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/practitioner-nationality-coomeva",
+  "version" : "0.1.0",
+  "name" : "PractitionerNationalityCoomeva"
+},
+{
+  "id" : "practitioner-role-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/practitioner-role-coomeva",
+  "version" : "0.1.0",
+  "name" : "PractitionerRoleCoomeva"
+},
+{
+  "id" : "procedure-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/procedure-coomeva",
+  "version" : "0.1.0",
+  "name" : "ProcedureCoomeva"
+},
+{
+  "id" : "promalgorithm-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/promalgorithm-coomeva",
+  "version" : "0.1.0",
+  "name" : "PROMAlgorithmCoomeva"
+},
+{
+  "id" : "provenance-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/provenance-coomeva",
+  "version" : "0.1.0",
+  "name" : "ProvenanceCoomeva"
+},
+{
+  "id" : "questionnaire-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/questionnaire-coomeva",
+  "version" : "0.1.0",
+  "name" : "QuestionnaireCoomeva"
+},
+{
+  "id" : "questionnaire-response-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/questionnaire-response-coomeva",
+  "version" : "0.1.0",
+  "name" : "QuestionnaireResponseCoomeva"
+},
+{
+  "id" : "related-person-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/related-person-coomeva",
+  "version" : "0.1.0",
+  "name" : "RelatedPersonCoomeva"
+},
+{
+  "id" : "requires-authorization-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/requires-authorization-coomeva",
+  "version" : "0.1.0",
+  "name" : "RequiresAuthorizationCoomeva"
+},
+{
+  "id" : "requires-order-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/requires-order-coomeva",
+  "version" : "0.1.0",
+  "name" : "RequiresOrderCoomeva"
+},
+{
+  "id" : "service-complexity-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/service-complexity-coomeva",
+  "version" : "0.1.0",
+  "name" : "ServiceComplexityCoomeva"
+},
+{
+  "id" : "service-modality-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/service-modality-coomeva",
+  "version" : "0.1.0",
+  "name" : "ServiceModalityCoomeva"
+},
+{
+  "id" : "service-request-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/service-request-coomeva",
+  "version" : "0.1.0",
+  "name" : "ServiceRequestCoomeva"
+},
+{
+  "id" : "service-setting-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/service-setting-coomeva",
+  "version" : "0.1.0",
+  "name" : "ServiceSettingCoomeva"
+},
+{
+  "id" : "specimen-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/specimen-coomeva",
+  "version" : "0.1.0",
+  "name" : "SpecimenCoomeva"
+},
+{
+  "id" : "task-result-review-coomeva",
+  "type" : "StructureDefinition",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/task-result-review-coomeva",
+  "version" : "0.1.0",
+  "name" : "TaskResultReviewCoomeva"
+},
+{
+  "id" : "blood-group-result-coomeva-vs",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/blood-group-result-coomeva-vs",
+  "version" : "0.1.0",
+  "name" : "BloodGroupResultCoomevaVS"
+},
+{
+  "id" : "blood-group-test-coomeva-vs",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/blood-group-test-coomeva-vs",
+  "version" : "0.1.0",
+  "name" : "BloodGroupTestCoomevaVS"
+},
+{
+  "id" : "contact-channel-coomeva",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/contact-channel-coomeva",
+  "version" : "0.1.0",
+  "name" : "ContactChannelCoomevaVS"
+},
+{
+  "id" : "laboratory-test-coomeva-vs",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/laboratory-test-coomeva-vs",
+  "version" : "0.1.0",
+  "name" : "LaboratoryTestCoomevaVS"
+},
+{
+  "id" : "lifestyle-observation-coomeva-vs",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/lifestyle-observation-coomeva-vs",
+  "version" : "0.1.0",
+  "name" : "LifestyleObservationCoomevaVS"
+},
+{
+  "id" : "measurement-quality-coomeva",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/measurement-quality-coomeva",
+  "version" : "0.1.0",
+  "name" : "MeasurementQualityCoomevaVS"
+},
+{
+  "id" : "medication-codes-coomeva-vs",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/medication-codes-coomeva-vs",
+  "version" : "0.1.0",
+  "name" : "MedicationCodesCoomevaVS"
+},
+{
+  "id" : "network-type-coomeva",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/network-type-coomeva",
+  "version" : "0.1.0",
+  "name" : "NetworkTypeCoomevaVS"
+},
+{
+  "id" : "promscore-coomeva-vs",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/promscore-coomeva-vs",
+  "version" : "0.1.0",
+  "name" : "PROMScoreCoomevaVS"
+},
+{
+  "id" : "remote-measurement-coomeva-vs",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/remote-measurement-coomeva-vs",
+  "version" : "0.1.0",
+  "name" : "RemoteMeasurementCoomevaVS"
+},
+{
+  "id" : "service-complexity-coomeva",
+  "type" : "ValueSet",
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/service-complexity-coomeva",
+  "version" : "0.1.0",
+  "name" : "ServiceComplexityCoomevaVS"
+}]

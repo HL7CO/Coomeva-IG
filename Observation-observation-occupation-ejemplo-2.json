@@ -1,0 +1,33 @@
+{
+  "resourceType" : "Observation",
+  "id" : "observation-occupation-ejemplo-2",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-occupation-coomeva"]
+  },
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: Observación observation-occupation-ejemplo-2</b></p><a name=\"observation-occupation-ejemplo-2\"> </a><a name=\"hcobservation-occupation-ejemplo-2\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-observation-occupation-coomeva.html\">Ocupación del paciente - Coomeva</a></p></div><p><b>identifier</b>: <code>https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/observation</code>/observation-occupation-coomeva-002</p><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 184104002}\">Patient occupation</span></p><p><b>subject</b>: <a href=\"Patient-patient-ejemplo-2.html\">Carlos Ejemplo Prueba (official) Male, DoB: 1980-06-15 ( Cédula ciudadanía)</a></p><p><b>effective</b>: 2026-12-01 09:20:00-0500</p><p><b>value</b>: <span title=\"Codes:{https://fhir.minsalud.gov.co/rda/CodeSystem/CIUO88AC 2221}\">Médicos</span></p></div>"
+  },
+  "identifier" : [{
+    "system" : "https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/observation",
+    "value" : "observation-occupation-coomeva-002"
+  }],
+  "status" : "final",
+  "code" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "184104002"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/patient-ejemplo-2"
+  },
+  "effectiveDateTime" : "2026-12-01T09:20:00-05:00",
+  "valueCodeableConcept" : {
+    "coding" : [{
+      "system" : "https://fhir.minsalud.gov.co/rda/CodeSystem/CIUO88AC",
+      "code" : "2221"
+    }]
+  }
+}

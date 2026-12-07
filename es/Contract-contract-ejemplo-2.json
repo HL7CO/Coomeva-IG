@@ -1,0 +1,25 @@
+{
+  "resourceType" : "Contract",
+  "id" : "contract-ejemplo-2",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/contract-coomeva"]
+  },
+  "language" : "es",
+  "text" : {
+    "status" : "generated"
+  },
+  "identifier" : [{
+    "system" : "https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/organization",
+    "value" : "SYN-CONTRATO-002"
+  }],
+  "status" : "executed",
+  "issued" : "2026-01-01",
+  "applies" : {
+    "start" : "2026-01-01",
+    "end" : "2026-12-31"
+  },
+  "subject" : [{
+    "reference" : "Organization/organization-provider-ejemplo-2"
+  }],
+  "title" : "Contrato sintético de prestación"
+}

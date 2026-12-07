@@ -1,0 +1,55 @@
+{
+  "resourceType" : "Observation",
+  "id" : "observation-laboratory-ejemplo-1",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/observation-laboratory-coomeva"]
+  },
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: Observación observation-laboratory-ejemplo-1</b></p><a name=\"observation-laboratory-ejemplo-1\"> </a><a name=\"hcobservation-laboratory-ejemplo-1\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-observation-laboratory-coomeva.html\">Resultado de laboratorio - Coomeva</a></p></div><p><b>identifier</b>: <code>https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/observation</code>/observation-laboratory-coomeva-001</p><p><b>basedOn</b>: <a href=\"ServiceRequest-service-request-ejemplo-1.html\">ServiceRequest 903841</a></p><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 2339-0}\">Glucosa en sangre</span></p><p><b>subject</b>: <a href=\"Patient-patient-ejemplo-1.html\">Ana Ejemplo Prueba (official) Female, DoB: 1980-06-15 ( Cédula ciudadanía)</a></p><p><b>effective</b>: 2026-12-01 09:10:00-0500</p><p><b>issued</b>: 2026-12-01 09:30:00-0500</p><p><b>performer</b>: <a href=\"Organization-organization-provider-ejemplo-1.html\">Organization IPS Ejemplo 1</a></p><p><b>value</b>: 95 mg/dL<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemg/dL = 'mg/dL')</span></p><p><b>specimen</b>: <a href=\"Specimen-specimen-ejemplo-1.html\">Specimen: status = available; type = Serum specimen</a></p><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Low</b></td><td><b>High</b></td></tr><tr><td style=\"display: none\">*</td><td>70 mg/dL<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemg/dL = 'mg/dL')</span></td><td>100 mg/dL<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemg/dL = 'mg/dL')</span></td></tr></table></div>"
+  },
+  "identifier" : [{
+    "system" : "https://salud.coomeva.com.co/interoperabilidad/IG/NamingSystem/observation",
+    "value" : "observation-laboratory-coomeva-001"
+  }],
+  "basedOn" : [{
+    "reference" : "ServiceRequest/service-request-ejemplo-1"
+  }],
+  "status" : "final",
+  "code" : {
+    "coding" : [{
+      "system" : "http://loinc.org",
+      "code" : "2339-0"
+    }],
+    "text" : "Glucosa en sangre"
+  },
+  "subject" : {
+    "reference" : "Patient/patient-ejemplo-1"
+  },
+  "effectiveDateTime" : "2026-12-01T09:10:00-05:00",
+  "issued" : "2026-12-01T09:30:00-05:00",
+  "performer" : [{
+    "reference" : "Organization/organization-provider-ejemplo-1"
+  }],
+  "valueQuantity" : {
+    "value" : 95,
+    "system" : "http://unitsofmeasure.org",
+    "code" : "mg/dL"
+  },
+  "specimen" : {
+    "reference" : "Specimen/specimen-ejemplo-1"
+  },
+  "referenceRange" : [{
+    "low" : {
+      "value" : 70,
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mg/dL"
+    },
+    "high" : {
+      "value" : 100,
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mg/dL"
+    }
+  }]
+}

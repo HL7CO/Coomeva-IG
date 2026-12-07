@@ -1,0 +1,503 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="es" xmlns="http://www.w3.org/1999/xhtml" lang="es" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>CodeSystem: Codificación de medicamentos MIPRES - Guía de Implementación Coomeva v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+<link href="assets/css/coomeva-mp.css" rel="stylesheet" />
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.114"}
+    h3,h4,h5,h6{--heading-prefix:"2.114"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+<div id="project-nav" class="coomeva-brand">
+  <a id="project-logo" href="https://medicinaprepagada.coomeva.com.co/" no-external="true">
+    <img src="assets/images/coomeva-mp-horizontal.png"
+         alt="Coomeva Medicina Prepagada" width="501" height="97" />
+  </a>
+</div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Guía de Implementación Coomeva</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Colombia bandera" src="../assets/images/col.svg" height="16" title="Colombia"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Inicio</a>
+  </li>
+  <li>
+    <a href="toc.html">Índice</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artefactos</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Resumen de artefactos</b></a></li><li><b>CodeSystem: Codificación de medicamentos MIPRES</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-codesystem -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Guía de Implementación Coomeva - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://salud.coomeva.com.co/interoperabilidad/IG/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Contenido narrativo</a>
+  </li>
+
+
+
+
+  
+    <li>
+      <a href="CodeSystem-IUMPrimerNivel.json.html">JSON</a>
+    </li>
+  
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+
+  <h2 id="root">CodeSystem: CodeSystem: Codificación de medicamentos MIPRES
+
+  </h2>
+
+  <table class="colstu" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>URL oficial</i>: <span class="copy-text">https://fhir.minsalud.gov.co/rda/CodeSystem/IUMPrimerNivel<button title="Haga clic para copiar la URL" class="btn-copy" data-clipboard-text="https://fhir.minsalud.gov.co/rda/CodeSystem/IUMPrimerNivel"/></span>
+      </td>
+      <td><i>Versión</i>:
+      <span class="copy-text">0.1.0<button title="Haga clic para copiar la URL versionada" class="btn-copy" data-clipboard-text="https://fhir.minsalud.gov.co/rda/CodeSystem/IUMPrimerNivel|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Habilite esto para ver los cambios desde la última versión oficial">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">¿Resaltar los cambios en el texto?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="4">
+        
+          Active
+          
+
+            a partir de 
+2023-07-30
+.
+          
+        
+      </td>
+
+      <td>
+        <a href="http://hl7.org/fhir/versions.html#maturity">Nivel de madurez</a>: 1
+        
+      </td>
+
+
+
+      <td><i>Nombre computable</i>: <span style="font-family: monospace;">IUMPrimerNivel</span></td>
+    </tr>
+
+
+
+
+
+    <tr>
+      <td colspan="6" data-fhir="generated"><p><em>Derechos de autor</em>: MinSalud Colombia, CCBY4.0 2021+</p>
+</td>
+    </tr>
+
+  </table>
+
+<div data-fhir="generated">
+<p>Sistema de codificación de Medicamentos IUM Primer Nivel</p>
+
+</div>
+
+<div data-fhir="generated">
+
+
+</div>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>Se hace referencia a este sistema de códigos en la definición de los siguientes conjuntos de valores:</p>
+
+  
+<ul>
+ <li><a href="ValueSet-IUMPrimerNivelCodes.html">ValueSet: IUM Primer Nivel Codes</a></li>
+</ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es" data-fhir="generated"><p class="res-header-id"></p><a name="IUMPrimerNivel"> </a><a name="hcIUMPrimerNivel"> </a>
+<div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: es</p></div><p>This case-sensitive code system <code>https://fhir.minsalud.gov.co/rda/CodeSystem/IUMPrimerNivel</code> provides <b>a fragment</b> that includes following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr>
+<tr><td style="white-space:nowrap">1A102244<a name="IUMPrimerNivel-1A102244"> </a></td>
+<td>AGUA ESTERIL 1-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1A103593<a name="IUMPrimerNivel-1A103593"> </a></td>
+<td>AMIKACINA 250-mg/1- ml OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1A105281<a name="IUMPrimerNivel-1A105281"> </a></td>
+<td>ALBUMINA 2-mg/1- U POLVOS PARA RECONSTITUIR</td></tr>
+<tr><td style="white-space:nowrap">1B103311<a name="IUMPrimerNivel-1B103311"> </a></td>
+<td>BROMURO DE ROCURONIO 10-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1B105613<a name="IUMPrimerNivel-1B105613"> </a></td>
+<td>BETIATIDA 1-mg/1- U POLVOS PARA RECONSTITUIR</td></tr>
+<tr><td style="white-space:nowrap">1C100130<a name="IUMPrimerNivel-1C100130"> </a></td>
+<td>CEFRADINA 5000-mg/100- ml POLVOS PARA RECONSTITUIR ORAL </td></tr>
+<tr><td style="white-space:nowrap">1C100132<a name="IUMPrimerNivel-1C100132"> </a></td>
+<td>CLINDAMICINA 150-mg/1- ml OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1C101308<a name="IUMPrimerNivel-1C101308"> </a></td>
+<td>CITRATO DE GALIO </td></tr>
+<tr><td style="white-space:nowrap">1C101586<a name="IUMPrimerNivel-1C101586"> </a></td>
+<td>CALCIO GLUCONATO 10-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1C102649<a name="IUMPrimerNivel-1C102649"> </a></td>
+<td>ACIDO CROMOGLICICO 40-mg/1- ml OTRAS SOLUCIONES OFTALMICA </td></tr>
+<tr><td style="white-space:nowrap">1C104785<a name="IUMPrimerNivel-1C104785"> </a></td>
+<td>CEFRADINA 1000-mg/1- U POLVOS PARA RECONSTITUIR INTRAMUSCULAR INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1C104947<a name="IUMPrimerNivel-1C104947"> </a></td>
+<td>CASSIA ANGUSTIFOLIA HOJA 200-mg/100- ml OTRAS SOLUCIONES</td></tr>
+<tr><td style="white-space:nowrap">1D100087<a name="IUMPrimerNivel-1D100087"> </a></td>
+<td>DOCETAXEL 10-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1D100888<a name="IUMPrimerNivel-1D100888"> </a></td>
+<td>DOPAMINA 40-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1D102547<a name="IUMPrimerNivel-1D102547"> </a></td>
+<td>DEXTROSA 50-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1D104391<a name="IUMPrimerNivel-1D104391"> </a></td>
+<td>DEXTROSA 100-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1D105553<a name="IUMPrimerNivel-1D105553"> </a></td>
+<td>DOXOFILINA 2000-mg/100- ml OTRAS SOLUCIONES</td></tr>
+<tr><td style="white-space:nowrap">1E104099<a name="IUMPrimerNivel-1E104099"> </a></td>
+<td>ERITROMICINA 500-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1F101591<a name="IUMPrimerNivel-1F101591"> </a></td>
+<td>FUROSEMIDA 10-mg/1- ml OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1F102055<a name="IUMPrimerNivel-1F102055"> </a></td>
+<td>FACTOR IX 50-UI/1- ml POLVOS PARA RECONSTITUIR INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1F103778<a name="IUMPrimerNivel-1F103778"> </a></td>
+<td>FIEBRE TIFOIDEA, ANTIGENO DE POLISACARIDO PURIFICADO 0.0500-mg/1- ml OTRAS SOLUCIONES INTRAMUSCULAR SUBCUTANEA </td></tr>
+<tr><td style="white-space:nowrap">1G104303<a name="IUMPrimerNivel-1G104303"> </a></td>
+<td>GUAIFENESINA 2000-mg/100- ml OTRAS SOLUCIONES ORAL </td></tr>
+<tr><td style="white-space:nowrap">1G105713<a name="IUMPrimerNivel-1G105713"> </a></td>
+<td>GINKGO BILOBA HOJAS 40-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA</td></tr>
+<tr><td style="white-space:nowrap">1H102210<a name="IUMPrimerNivel-1H102210"> </a></td>
+<td>HIDROCLOROTIAZIDA 25-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1H104622<a name="IUMPrimerNivel-1H104622"> </a></td>
+<td>HIDROXICARBAMIDA 500-mg/1- U CAPSULAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1I101203<a name="IUMPrimerNivel-1I101203"> </a></td>
+<td>ITRACONAZOL 1000-mg/100- ml OTRAS SOLUCIONES ORAL </td></tr>
+<tr><td style="white-space:nowrap">1I101770<a name="IUMPrimerNivel-1I101770"> </a></td>
+<td>ISOTRETINOINA 20-mg/1- U CAPSULAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1I101796<a name="IUMPrimerNivel-1I101796"> </a></td>
+<td>IODURO </td></tr>
+<tr><td style="white-space:nowrap">1I106252<a name="IUMPrimerNivel-1I106252"> </a></td>
+<td>INTERFERON BETA-1A 0.0880-mg/1- ml OTRAS SOLUCIONES SUBCUTANEA </td></tr>
+<tr><td style="white-space:nowrap">1K103325<a name="IUMPrimerNivel-1K103325"> </a></td>
+<td>KETOPROFENO 50-mg/1- ml OTRAS SOLUCIONES INTRAMUSCULAR </td></tr>
+<tr><td style="white-space:nowrap">1L100565<a name="IUMPrimerNivel-1L100565"> </a></td>
+<td>LIDOCAINA 10-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1M100215<a name="IUMPrimerNivel-1M100215"> </a></td>
+<td>METOPROLOL 100-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1M100295<a name="IUMPrimerNivel-1M100295"> </a></td>
+<td>MINOXIDIL 5000-mg/100- ml OTRAS SOLUCIONES TOPICA </td></tr>
+<tr><td style="white-space:nowrap">1M100526<a name="IUMPrimerNivel-1M100526"> </a></td>
+<td>MEBEVERINA 200-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1M100606<a name="IUMPrimerNivel-1M100606"> </a></td>
+<td>MIDAZOLAM 5-mg/1- ml OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1M101422<a name="IUMPrimerNivel-1M101422"> </a></td>
+<td>METAMIZOL 400-mg/1- ml OTRAS SOLUCIONES INTRAMUSCULAR INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1M103584<a name="IUMPrimerNivel-1M103584"> </a></td>
+<td>METRONIDAZOL 5000-mg/100- ml SUSPENSION ORAL </td></tr>
+<tr><td style="white-space:nowrap">1M103845<a name="IUMPrimerNivel-1M103845"> </a></td>
+<td>MISOPROSTOL 200-µg/1- U TABLETAS DE LIBERACION NO MODIFICADA VAGINAL </td></tr>
+<tr><td style="white-space:nowrap">1N100236<a name="IUMPrimerNivel-1N100236"> </a></td>
+<td>NIMESULIDA 1000-mg/100- ml SUSPENSION ORAL </td></tr>
+<tr><td style="white-space:nowrap">1N101470<a name="IUMPrimerNivel-1N101470"> </a></td>
+<td>NITROFURAZONA 0.2000-g/100- g UNGÜENTO TOPICA </td></tr>
+<tr><td style="white-space:nowrap">1O103225<a name="IUMPrimerNivel-1O103225"> </a></td>
+<td>OXACILINA 1000-mg/1- U POLVOS PARA RECONSTITUIR INTRAMUSCULAR INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1O104757<a name="IUMPrimerNivel-1O104757"> </a></td>
+<td>OXCARBAZEPINA 6000-mg/100- ml SUSPENSION ORAL </td></tr>
+<tr><td style="white-space:nowrap">1O105823<a name="IUMPrimerNivel-1O105823"> </a></td>
+<td>ORNITINA 3-g/1- U GRANULOS DE LIBERACION MODIFICADA</td></tr>
+<tr><td style="white-space:nowrap">1O105824<a name="IUMPrimerNivel-1O105824"> </a></td>
+<td>ORNITINA 500-g/1- ml OTRAS SOLUCIONES</td></tr>
+<tr><td style="white-space:nowrap">1P102378<a name="IUMPrimerNivel-1P102378"> </a></td>
+<td>PENTOBARBITAL 50-mg/1- ml OTRAS SOLUCIONES</td></tr>
+<tr><td style="white-space:nowrap">1P103103<a name="IUMPrimerNivel-1P103103"> </a></td>
+<td>PROXIMETACAINA 5-mg/1- ml OTRAS SOLUCIONES OFTALMICA </td></tr>
+<tr><td style="white-space:nowrap">1P104819<a name="IUMPrimerNivel-1P104819"> </a></td>
+<td>PERMETRINA 1000-mg/100- ml JABONES Y CHAMPU</td></tr>
+<tr><td style="white-space:nowrap">1P105005<a name="IUMPrimerNivel-1P105005"> </a></td>
+<td>PIRANTEL 250-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA</td></tr>
+<tr><td style="white-space:nowrap">1P105032<a name="IUMPrimerNivel-1P105032"> </a></td>
+<td>PIPERACINA 20000-mg/100- ml OTRAS SOLUCIONES</td></tr>
+<tr><td style="white-space:nowrap">1P105048<a name="IUMPrimerNivel-1P105048"> </a></td>
+<td>PODOFILINA 20000-mg/100- ml OTRAS SOLUCIONES</td></tr>
+<tr><td style="white-space:nowrap">1P105084<a name="IUMPrimerNivel-1P105084"> </a></td>
+<td>POTASIO CLORURO 2-mEq/1- ml OTRAS SOLUCIONES</td></tr>
+<tr><td style="white-space:nowrap">1R100920<a name="IUMPrimerNivel-1R100920"> </a></td>
+<td>RANITIDINA 150-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1S100707<a name="IUMPrimerNivel-1S100707"> </a></td>
+<td>SERTRALINA 50-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1S102255<a name="IUMPrimerNivel-1S102255"> </a></td>
+<td>SULFADIAZINA 1000-mg/100- g CREMA TOPICA </td></tr>
+<tr><td style="white-space:nowrap">1S102502<a name="IUMPrimerNivel-1S102502"> </a></td>
+<td>SALBUTAMOL 100-µg/1- Dosis AEROSOL INHALATORIA </td></tr>
+<tr><td style="white-space:nowrap">1S104003<a name="IUMPrimerNivel-1S104003"> </a></td>
+<td>SUCRALFATO 20000-mg/100- ml SUSPENSION ORAL </td></tr>
+<tr><td style="white-space:nowrap">1T100818<a name="IUMPrimerNivel-1T100818"> </a></td>
+<td>TIMOLOL 5-mg/1- ml OTRAS SOLUCIONES CONJUNTIVAL </td></tr>
+<tr><td style="white-space:nowrap">1T101449<a name="IUMPrimerNivel-1T101449"> </a></td>
+<td>TECNECIO</td></tr>
+<tr><td style="white-space:nowrap">1T103389<a name="IUMPrimerNivel-1T103389"> </a></td>
+<td>TOCOFEROL ALFA 400-UI/1- U CAPSULAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1T104879<a name="IUMPrimerNivel-1T104879"> </a></td>
+<td>TRICLOSAN 200-mg/100- g POLVOS PARA NO RECONSTITUIR TOPICA </td></tr>
+<tr><td style="white-space:nowrap">1T104886<a name="IUMPrimerNivel-1T104886"> </a></td>
+<td>TRIMEBUTINA 1333-mg/100- ml POLVOS PARA RECONSTITUIR</td></tr>
+<tr><td style="white-space:nowrap">1T104930<a name="IUMPrimerNivel-1T104930"> </a></td>
+<td>TIOMERSAL 100-mg/100- ml OTRAS SOLUCIONES</td></tr>
+<tr><td style="white-space:nowrap">1T104938<a name="IUMPrimerNivel-1T104938"> </a></td>
+<td>TOCOFEROL ALFA 100-UI/1- U CAPSULAS DE LIBERACION NO MODIFICADA</td></tr>
+<tr><td style="white-space:nowrap">1V104238<a name="IUMPrimerNivel-1V104238"> </a></td>
+<td>VALERATO DE ESTRADIOL 2-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">1Z104640<a name="IUMPrimerNivel-1Z104640"> </a></td>
+<td>ZIDOVUDINA 10-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">1Z104841<a name="IUMPrimerNivel-1Z104841"> </a></td>
+<td>ZIDOVUDINA 1000-mg/100- ml OTRAS SOLUCIONES</td></tr>
+<tr><td style="white-space:nowrap">2A100352<a name="IUMPrimerNivel-2A100352"> </a></td>
+<td>ALUMINIO HIDROXIDO 4000-mg/100- ml/MAGNESIO HIDROXIDO 4000-mg/100- ml/SIMETICONA 400-mg/100- ml SUSPENSION ORAL </td></tr>
+<tr><td style="white-space:nowrap">2A101966<a name="IUMPrimerNivel-2A101966"> </a></td>
+<td>ALCANFOR 5-g/100- g/EUCALIPTOL 1.5000-g/100- g/MENTOL 2.9000-g/100- g UNGÜENTO TOPICA </td></tr>
+<tr><td style="white-space:nowrap">2A102283<a name="IUMPrimerNivel-2A102283"> </a></td>
+<td>ALCOHOL ISOPROPILICO 63.6400-mg/100- ml/YODO 602-mg/100- ml OTRAS SOLUCIONES TOPICA </td></tr>
+<tr><td style="white-space:nowrap">2A103302<a name="IUMPrimerNivel-2A103302"> </a></td>
+<td>ALCANFOR 3-g/100- g/MENTOL 4-g/100- g/METILO SALICILATO 14-g/100- g UNGÜENTO TOPICA </td></tr>
+<tr><td style="white-space:nowrap">2A105189<a name="IUMPrimerNivel-2A105189"> </a></td>
+<td>AMLODIPINO 5-mg/1- U/HIDROCLOROTIAZIDA 12.5000-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA</td></tr>
+<tr><td style="white-space:nowrap">2A105204<a name="IUMPrimerNivel-2A105204"> </a></td>
+<td>AMLODIPINO 10-mg/1- U/HIDROCLOROTIAZIDA 25-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA</td></tr>
+<tr><td style="white-space:nowrap">2A105934<a name="IUMPrimerNivel-2A105934"> </a></td>
+<td>AMBROXOL 300-mg/100- ml/CLENBUTEROL 0.2000-mg/100- ml OTRAS SOLUCIONES ORAL </td></tr>
+<tr><td style="white-space:nowrap">2C100051<a name="IUMPrimerNivel-2C100051"> </a></td>
+<td>CLOTRIMAZOL 1-g/100- g/DEXAMETASONA 0.0400-g/100- g/NEOMICINA 0.5000-g/100- g CREMA TOPICA </td></tr>
+<tr><td style="white-space:nowrap">2C101130<a name="IUMPrimerNivel-2C101130"> </a></td>
+<td>CARBIDOPA 25-mg/1- U/LEVODOPA 250-mg/1- U TABLETAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">2C105214<a name="IUMPrimerNivel-2C105214"> </a></td>
+<td>CALCIO 315-mg/1- U/COLECALCIFEROL 200-UI/1- U TABLETAS DE LIBERACION NO MODIFICADA ORAL </td></tr>
+<tr><td style="white-space:nowrap">2C105507<a name="IUMPrimerNivel-2C105507"> </a></td>
+<td>CLORFENAMINA 2-mg/1- U/FENILEFRINA 10-mg/1- U/PARACETAMOL 500-mg/1- U GRANULOS DE LIBERACION NO MODIFICADA</td></tr>
+<tr><td style="white-space:nowrap">2D104398<a name="IUMPrimerNivel-2D104398"> </a></td>
+<td>DEXTROSA 50-mg/1- ml/SODIO CLORURO 3.3000-mg/1- ml OTRAS SOLUCIONES INTRAVENOSA </td></tr>
+<tr><td style="white-space:nowrap">2F103194<a name="IUMPrimerNivel-2F103194"> </a></td>
+<td>FLUTICASONA 500-µg/1- U/SALMETEROL 50-µg/1- U POLVOS PARA NO RECONSTITUIR INHALATORIA BUCAL </td></tr>
+<tr><td style="white-space:nowrap">2F105694<a name="IUMPrimerNivel-2F105694"> </a></td>
+<td>FLUTICASONA 100-µg/1- Dosis/SALMEFAMOL 50-µg/1- Dosis POLVOS PARA RECONSTITUIR</td></tr>
+<tr><td style="white-space:nowrap">2M101124<a name="IUMPrimerNivel-2M101124"> </a></td>
+<td>MENTOL 10-g/100- g/METILO SALICILATO 15-g/100- g CREMA TOPICA </td></tr>
+<tr><td style="white-space:nowrap">3A104241<a name="IUMPrimerNivel-3A104241"> </a></td>
+<td>APROTININA 3000-UI/1- U/CALCIO CLORURO 17.7000-mg/1- U/FACTOR XIII 180-UI/1- U/FIBRINOGENO 270-mg/1- U/TROMBINA 1500-UI/1- U POLVOS PARA RECONSTITUIR TOPICA </td></tr>
+<tr><td style="white-space:nowrap">3A104242<a name="IUMPrimerNivel-3A104242"> </a></td>
+<td>APROTININA 1000-UI/1- U/CALCIO CLORURO 5.9000-mg/1- U/FACTOR XIII 60-UI/1- U/FIBRINOGENO 90-mg/1- U/TROMBINA 500-UI/1- U POLVOS PARA RECONSTITUIR TOPICA </td></tr></table></div>
+
+  <hr/>
+  <p>
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology">Descripción de los cuadros anteriores</a>.
+  </p>
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+. <a style="color:var(--footer-hyperlink-text-color)" href="https://medicinaprepagada.coomeva.com.co/">Coomeva Medicina Prepagada</a>.  
+          Paquete salud.coomeva#0.1.0 basado en <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generado 
+  <span title="2026-12-07 08:51:00 -0500">
+    2026-12-07
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Enlaces: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Tabla de contenidos</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Informe de control de calidad</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

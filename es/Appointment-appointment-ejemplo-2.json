@@ -1,0 +1,26 @@
+{
+  "resourceType" : "Appointment",
+  "id" : "appointment-ejemplo-2",
+  "meta" : {
+    "profile" : ["https://salud.coomeva.com.co/interoperabilidad/IG/StructureDefinition/appointment-coomeva"]
+  },
+  "language" : "es",
+  "text" : {
+    "status" : "generated"
+  },
+  "status" : "booked",
+  "start" : "2026-12-10T08:00:00-05:00",
+  "end" : "2026-12-10T08:30:00-05:00",
+  "participant" : [{
+    "actor" : {
+      "reference" : "Patient/patient-ejemplo-2"
+    },
+    "status" : "accepted"
+  },
+  {
+    "actor" : {
+      "reference" : "PractitionerRole/practitioner-role-ejemplo-2"
+    },
+    "status" : "accepted"
+  }]
+}

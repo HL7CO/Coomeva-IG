@@ -1,0 +1,60 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "contact-channel-coomeva",
+  "language" : "es-CO",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-CO\" lang=\"es-CO\"><p class=\"res-header-id\"><b>Generated Narrative: ConjuntoValores / ConjuntoDeValores contact-channel-coomeva</b></p><a name=\"contact-channel-coomeva\"> </a><a name=\"hccontact-channel-coomeva\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: es-CO</p></div><ul><li>Include all codes defined in <a href=\"CodeSystem-contact-channel-coomeva.html\"><code>https://salud.coomeva.com.co/interoperabilidad/IG/CodeSystem/contact-channel-coomeva</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.1.0</span></li></ul></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm",
+    "valueInteger" : 1
+  }],
+  "url" : "https://salud.coomeva.com.co/interoperabilidad/IG/ValueSet/contact-channel-coomeva",
+  "version" : "0.1.0",
+  "name" : "ContactChannelCoomevaVS",
+  "title" : "Canal preferido de contacto - Coomeva",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-07T08:51:37-05:00",
+  "publisher" : "Coomeva Medicina Prepagada",
+  "contact" : [{
+    "name" : "Coomeva Medicina Prepagada",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://medicinaprepagada.coomeva.com.co/"
+    }]
+  },
+  {
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://medicinaprepagada.coomeva.com.co"
+    }]
+  },
+  {
+    "name" : "HL7 Colombia",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://hl7co.org"
+    },
+    {
+      "system" : "email",
+      "value" : "info@hl7co.org"
+    }]
+  }],
+  "description" : "Catálogo propuesto para canal preferido de contacto. Sus códigos son institucionales de este borrador; requieren homologación antes de su uso productivo.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "CO",
+      "display" : "Colombia"
+    }]
+  }],
+  "purpose" : "### Propósito\nCatálogo propuesto para canal preferido de contacto. Sus códigos son institucionales de este borrador; requieren homologación antes de su uso productivo.",
+  "copyright" : "Coomeva Medicina Prepagada, CC BY-NC-SA 4.0, 2026+",
+  "compose" : {
+    "include" : [{
+      "system" : "https://salud.coomeva.com.co/interoperabilidad/IG/CodeSystem/contact-channel-coomeva"
+    }]
+  }
+}
